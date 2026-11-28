@@ -1,0 +1,3854 @@
+{
+  "shorts": [
+    {
+      "id": "Short1Hook",
+      "title": "THE TUNNEL CANNON",
+      "shortLabel": "SHORT 01 // THE PARADOX",
+      "titleLines": [
+        {
+          "text": "THE TUNNEL",
+          "color": "white"
+        },
+        {
+          "text": "CANNON",
+          "color": "orange"
+        }
+      ],
+      "audio": "audio/shorts/short_1.wav",
+      "duration": 32.175,
+      "ctaStart": 28.175,
+      "ctaText": "FULL BREAKDOWN BELOW",
+      "words": [
+        {
+          "word": "At",
+          "start": 0.813,
+          "end": 1.113,
+          "segment": "s1_01"
+        },
+        {
+          "word": "350",
+          "start": 1.153,
+          "end": 1.373,
+          "segment": "s1_01"
+        },
+        {
+          "word": "kilometers",
+          "start": 1.694,
+          "end": 2.194,
+          "segment": "s1_01"
+        },
+        {
+          "word": "per",
+          "start": 2.234,
+          "end": 2.374,
+          "segment": "s1_01"
+        },
+        {
+          "word": "hour,",
+          "start": 2.394,
+          "end": 2.654,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 2.914,
+          "end": 2.954,
+          "segment": "s1_01"
+        },
+        {
+          "word": "bullet",
+          "start": 2.994,
+          "end": 3.254,
+          "segment": "s1_01"
+        },
+        {
+          "word": "train",
+          "start": 3.295,
+          "end": 3.595,
+          "segment": "s1_01"
+        },
+        {
+          "word": "turns",
+          "start": 3.675,
+          "end": 3.915,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 3.975,
+          "end": 3.995,
+          "segment": "s1_01"
+        },
+        {
+          "word": "tunnel",
+          "start": 4.035,
+          "end": 4.295,
+          "segment": "s1_01"
+        },
+        {
+          "word": "into",
+          "start": 4.335,
+          "end": 4.495,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 4.515,
+          "end": 4.555,
+          "segment": "s1_01"
+        },
+        {
+          "word": "cannon.",
+          "start": 4.595,
+          "end": 4.956,
+          "segment": "s1_01"
+        },
+        {
+          "word": "The",
+          "start": 5.436,
+          "end": 5.516,
+          "segment": "s1_01"
+        },
+        {
+          "word": "air",
+          "start": 5.596,
+          "end": 5.696,
+          "segment": "s1_01"
+        },
+        {
+          "word": "ahead",
+          "start": 5.716,
+          "end": 5.956,
+          "segment": "s1_01"
+        },
+        {
+          "word": "cannot",
+          "start": 5.996,
+          "end": 6.216,
+          "segment": "s1_01"
+        },
+        {
+          "word": "escape",
+          "start": 6.256,
+          "end": 6.556,
+          "segment": "s1_01"
+        },
+        {
+          "word": "through",
+          "start": 6.596,
+          "end": 6.757,
+          "segment": "s1_01"
+        },
+        {
+          "word": "the",
+          "start": 6.777,
+          "end": 6.857,
+          "segment": "s1_01"
+        },
+        {
+          "word": "narrow",
+          "start": 6.897,
+          "end": 7.137,
+          "segment": "s1_01"
+        },
+        {
+          "word": "gap.",
+          "start": 7.177,
+          "end": 7.417,
+          "segment": "s1_01"
+        },
+        {
+          "word": "It",
+          "start": 7.797,
+          "end": 7.857,
+          "segment": "s1_01"
+        },
+        {
+          "word": "compresses",
+          "start": 7.897,
+          "end": 8.378,
+          "segment": "s1_01"
+        },
+        {
+          "word": "into",
+          "start": 8.418,
+          "end": 8.578,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 8.598,
+          "end": 8.638,
+          "segment": "s1_01"
+        },
+        {
+          "word": "moving",
+          "start": 8.678,
+          "end": 8.958,
+          "segment": "s1_01"
+        },
+        {
+          "word": "wall,",
+          "start": 8.998,
+          "end": 9.258,
+          "segment": "s1_01"
+        },
+        {
+          "word": "then",
+          "start": 9.518,
+          "end": 9.658,
+          "segment": "s1_01"
+        },
+        {
+          "word": "fires",
+          "start": 9.738,
+          "end": 10.059,
+          "segment": "s1_01"
+        },
+        {
+          "word": "out",
+          "start": 10.099,
+          "end": 10.199,
+          "segment": "s1_01"
+        },
+        {
+          "word": "of",
+          "start": 10.239,
+          "end": 10.279,
+          "segment": "s1_01"
+        },
+        {
+          "word": "the",
+          "start": 10.299,
+          "end": 10.379,
+          "segment": "s1_01"
+        },
+        {
+          "word": "far",
+          "start": 10.419,
+          "end": 10.639,
+          "segment": "s1_01"
+        },
+        {
+          "word": "portal.",
+          "start": 10.699,
+          "end": 11.079,
+          "segment": "s1_01"
+        },
+        {
+          "word": "400",
+          "start": 11.7,
+          "end": 11.9,
+          "segment": "s1_01"
+        },
+        {
+          "word": "meters",
+          "start": 11.96,
+          "end": 12.2,
+          "segment": "s1_01"
+        },
+        {
+          "word": "away,",
+          "start": 12.26,
+          "end": 12.52,
+          "segment": "s1_01"
+        },
+        {
+          "word": "windows",
+          "start": 12.68,
+          "end": 13.02,
+          "segment": "s1_01"
+        },
+        {
+          "word": "rattle",
+          "start": 13.1,
+          "end": 13.341,
+          "segment": "s1_01"
+        },
+        {
+          "word": "and",
+          "start": 13.381,
+          "end": 13.461,
+          "segment": "s1_01"
+        },
+        {
+          "word": "glass",
+          "start": 13.501,
+          "end": 13.821,
+          "segment": "s1_01"
+        },
+        {
+          "word": "can",
+          "start": 13.861,
+          "end": 14.021,
+          "segment": "s1_01"
+        },
+        {
+          "word": "crack.",
+          "start": 14.081,
+          "end": 14.381,
+          "segment": "s1_01"
+        },
+        {
+          "word": "The",
+          "start": 14.741,
+          "end": 14.841,
+          "segment": "s1_01"
+        },
+        {
+          "word": "train",
+          "start": 14.861,
+          "end": 15.102,
+          "segment": "s1_01"
+        },
+        {
+          "word": "never",
+          "start": 15.162,
+          "end": 15.342,
+          "segment": "s1_01"
+        },
+        {
+          "word": "touches",
+          "start": 15.402,
+          "end": 15.742,
+          "segment": "s1_01"
+        },
+        {
+          "word": "anything.",
+          "start": 15.842,
+          "end": 16.182,
+          "segment": "s1_01"
+        },
+        {
+          "word": "The",
+          "start": 16.542,
+          "end": 16.643,
+          "segment": "s1_01"
+        },
+        {
+          "word": "air",
+          "start": 16.743,
+          "end": 16.863,
+          "segment": "s1_01"
+        },
+        {
+          "word": "does",
+          "start": 16.923,
+          "end": 17.103,
+          "segment": "s1_01"
+        },
+        {
+          "word": "all",
+          "start": 17.203,
+          "end": 17.343,
+          "segment": "s1_01"
+        },
+        {
+          "word": "of",
+          "start": 17.363,
+          "end": 17.423,
+          "segment": "s1_01"
+        },
+        {
+          "word": "it.",
+          "start": 17.483,
+          "end": 17.563,
+          "segment": "s1_01"
+        },
+        {
+          "word": "Engineers",
+          "start": 18.023,
+          "end": 18.544,
+          "segment": "s1_01"
+        },
+        {
+          "word": "call",
+          "start": 18.604,
+          "end": 18.824,
+          "segment": "s1_01"
+        },
+        {
+          "word": "this",
+          "start": 18.844,
+          "end": 18.984,
+          "segment": "s1_01"
+        },
+        {
+          "word": "tunnel",
+          "start": 19.044,
+          "end": 19.324,
+          "segment": "s1_01"
+        },
+        {
+          "word": "boom.",
+          "start": 19.364,
+          "end": 19.624,
+          "segment": "s1_01"
+        },
+        {
+          "word": "The",
+          "start": 20.065,
+          "end": 20.165,
+          "segment": "s1_01"
+        },
+        {
+          "word": "obvious",
+          "start": 20.245,
+          "end": 20.605,
+          "segment": "s1_01"
+        },
+        {
+          "word": "fix",
+          "start": 20.665,
+          "end": 20.905,
+          "segment": "s1_01"
+        },
+        {
+          "word": "is",
+          "start": 20.965,
+          "end": 21.045,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 21.085,
+          "end": 21.145,
+          "segment": "s1_01"
+        },
+        {
+          "word": "sharper",
+          "start": 21.185,
+          "end": 21.545,
+          "segment": "s1_01"
+        },
+        {
+          "word": "nose,",
+          "start": 21.606,
+          "end": 21.906,
+          "segment": "s1_01"
+        },
+        {
+          "word": "but",
+          "start": 22.246,
+          "end": 22.366,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 22.386,
+          "end": 22.426,
+          "segment": "s1_01"
+        },
+        {
+          "word": "needle",
+          "start": 22.466,
+          "end": 22.766,
+          "segment": "s1_01"
+        },
+        {
+          "word": "shape",
+          "start": 22.806,
+          "end": 23.066,
+          "segment": "s1_01"
+        },
+        {
+          "word": "adds",
+          "start": 23.206,
+          "end": 23.407,
+          "segment": "s1_01"
+        },
+        {
+          "word": "weight",
+          "start": 23.467,
+          "end": 23.727,
+          "segment": "s1_01"
+        },
+        {
+          "word": "and",
+          "start": 23.927,
+          "end": 24.007,
+          "segment": "s1_01"
+        },
+        {
+          "word": "crosswind",
+          "start": 24.067,
+          "end": 24.487,
+          "segment": "s1_01"
+        },
+        {
+          "word": "instability.",
+          "start": 24.587,
+          "end": 25.208,
+          "segment": "s1_01"
+        },
+        {
+          "word": "The",
+          "start": 26.008,
+          "end": 26.088,
+          "segment": "s1_01"
+        },
+        {
+          "word": "real",
+          "start": 26.129,
+          "end": 26.349,
+          "segment": "s1_01"
+        },
+        {
+          "word": "fix",
+          "start": 26.45,
+          "end": 26.731,
+          "segment": "s1_01"
+        },
+        {
+          "word": "came",
+          "start": 27.012,
+          "end": 27.213,
+          "segment": "s1_01"
+        },
+        {
+          "word": "from",
+          "start": 27.253,
+          "end": 27.394,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 27.434,
+          "end": 27.474,
+          "segment": "s1_01"
+        },
+        {
+          "word": "bird",
+          "start": 27.534,
+          "end": 27.855,
+          "segment": "s1_01"
+        },
+        {
+          "word": "that",
+          "start": 27.895,
+          "end": 28.016,
+          "segment": "s1_01"
+        },
+        {
+          "word": "dives",
+          "start": 28.076,
+          "end": 28.538,
+          "segment": "s1_01"
+        },
+        {
+          "word": "without",
+          "start": 28.578,
+          "end": 28.879,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 28.919,
+          "end": 28.96,
+          "segment": "s1_01"
+        },
+        {
+          "word": "splash.",
+          "start": 29.0,
+          "end": 29.462,
+          "segment": "s1_01"
+        },
+        {
+          "word": "A",
+          "start": 29.943,
+          "end": 30.004,
+          "segment": "s1_01"
+        },
+        {
+          "word": "beak",
+          "start": 30.064,
+          "end": 30.345,
+          "segment": "s1_01"
+        },
+        {
+          "word": "solved",
+          "start": 30.425,
+          "end": 30.807,
+          "segment": "s1_01"
+        },
+        {
+          "word": "a",
+          "start": 30.847,
+          "end": 30.867,
+          "segment": "s1_01"
+        },
+        {
+          "word": "pressure",
+          "start": 30.927,
+          "end": 31.249,
+          "segment": "s1_01"
+        },
+        {
+          "word": "problem.",
+          "start": 31.289,
+          "end": 31.65,
+          "segment": "s1_01"
+        }
+      ],
+      "captions": [
+        {
+          "text": "At 350 kilometers per hour, a bullet train",
+          "start": 0.813,
+          "end": 3.595,
+          "words": [
+            {
+              "word": "At",
+              "start": 0.813,
+              "end": 1.113,
+              "segment": "s1_01"
+            },
+            {
+              "word": "350",
+              "start": 1.153,
+              "end": 1.373,
+              "segment": "s1_01"
+            },
+            {
+              "word": "kilometers",
+              "start": 1.694,
+              "end": 2.194,
+              "segment": "s1_01"
+            },
+            {
+              "word": "per",
+              "start": 2.234,
+              "end": 2.374,
+              "segment": "s1_01"
+            },
+            {
+              "word": "hour,",
+              "start": 2.394,
+              "end": 2.654,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 2.914,
+              "end": 2.954,
+              "segment": "s1_01"
+            },
+            {
+              "word": "bullet",
+              "start": 2.994,
+              "end": 3.254,
+              "segment": "s1_01"
+            },
+            {
+              "word": "train",
+              "start": 3.295,
+              "end": 3.595,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "turns a tunnel into a cannon. The air",
+          "start": 3.675,
+          "end": 5.696,
+          "words": [
+            {
+              "word": "turns",
+              "start": 3.675,
+              "end": 3.915,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 3.975,
+              "end": 3.995,
+              "segment": "s1_01"
+            },
+            {
+              "word": "tunnel",
+              "start": 4.035,
+              "end": 4.295,
+              "segment": "s1_01"
+            },
+            {
+              "word": "into",
+              "start": 4.335,
+              "end": 4.495,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 4.515,
+              "end": 4.555,
+              "segment": "s1_01"
+            },
+            {
+              "word": "cannon.",
+              "start": 4.595,
+              "end": 4.956,
+              "segment": "s1_01"
+            },
+            {
+              "word": "The",
+              "start": 5.436,
+              "end": 5.516,
+              "segment": "s1_01"
+            },
+            {
+              "word": "air",
+              "start": 5.596,
+              "end": 5.696,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "ahead cannot escape through the narrow gap. It",
+          "start": 5.716,
+          "end": 7.857,
+          "words": [
+            {
+              "word": "ahead",
+              "start": 5.716,
+              "end": 5.956,
+              "segment": "s1_01"
+            },
+            {
+              "word": "cannot",
+              "start": 5.996,
+              "end": 6.216,
+              "segment": "s1_01"
+            },
+            {
+              "word": "escape",
+              "start": 6.256,
+              "end": 6.556,
+              "segment": "s1_01"
+            },
+            {
+              "word": "through",
+              "start": 6.596,
+              "end": 6.757,
+              "segment": "s1_01"
+            },
+            {
+              "word": "the",
+              "start": 6.777,
+              "end": 6.857,
+              "segment": "s1_01"
+            },
+            {
+              "word": "narrow",
+              "start": 6.897,
+              "end": 7.137,
+              "segment": "s1_01"
+            },
+            {
+              "word": "gap.",
+              "start": 7.177,
+              "end": 7.417,
+              "segment": "s1_01"
+            },
+            {
+              "word": "It",
+              "start": 7.797,
+              "end": 7.857,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "compresses into a moving wall, then fires out",
+          "start": 7.897,
+          "end": 10.199,
+          "words": [
+            {
+              "word": "compresses",
+              "start": 7.897,
+              "end": 8.378,
+              "segment": "s1_01"
+            },
+            {
+              "word": "into",
+              "start": 8.418,
+              "end": 8.578,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 8.598,
+              "end": 8.638,
+              "segment": "s1_01"
+            },
+            {
+              "word": "moving",
+              "start": 8.678,
+              "end": 8.958,
+              "segment": "s1_01"
+            },
+            {
+              "word": "wall,",
+              "start": 8.998,
+              "end": 9.258,
+              "segment": "s1_01"
+            },
+            {
+              "word": "then",
+              "start": 9.518,
+              "end": 9.658,
+              "segment": "s1_01"
+            },
+            {
+              "word": "fires",
+              "start": 9.738,
+              "end": 10.059,
+              "segment": "s1_01"
+            },
+            {
+              "word": "out",
+              "start": 10.099,
+              "end": 10.199,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "of the far portal.",
+          "start": 10.239,
+          "end": 11.079,
+          "words": [
+            {
+              "word": "of",
+              "start": 10.239,
+              "end": 10.279,
+              "segment": "s1_01"
+            },
+            {
+              "word": "the",
+              "start": 10.299,
+              "end": 10.379,
+              "segment": "s1_01"
+            },
+            {
+              "word": "far",
+              "start": 10.419,
+              "end": 10.639,
+              "segment": "s1_01"
+            },
+            {
+              "word": "portal.",
+              "start": 10.699,
+              "end": 11.079,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "400 meters away, windows rattle and glass can",
+          "start": 11.7,
+          "end": 14.021,
+          "words": [
+            {
+              "word": "400",
+              "start": 11.7,
+              "end": 11.9,
+              "segment": "s1_01"
+            },
+            {
+              "word": "meters",
+              "start": 11.96,
+              "end": 12.2,
+              "segment": "s1_01"
+            },
+            {
+              "word": "away,",
+              "start": 12.26,
+              "end": 12.52,
+              "segment": "s1_01"
+            },
+            {
+              "word": "windows",
+              "start": 12.68,
+              "end": 13.02,
+              "segment": "s1_01"
+            },
+            {
+              "word": "rattle",
+              "start": 13.1,
+              "end": 13.341,
+              "segment": "s1_01"
+            },
+            {
+              "word": "and",
+              "start": 13.381,
+              "end": 13.461,
+              "segment": "s1_01"
+            },
+            {
+              "word": "glass",
+              "start": 13.501,
+              "end": 13.821,
+              "segment": "s1_01"
+            },
+            {
+              "word": "can",
+              "start": 13.861,
+              "end": 14.021,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "crack. The train never touches anything. The air",
+          "start": 14.081,
+          "end": 16.863,
+          "words": [
+            {
+              "word": "crack.",
+              "start": 14.081,
+              "end": 14.381,
+              "segment": "s1_01"
+            },
+            {
+              "word": "The",
+              "start": 14.741,
+              "end": 14.841,
+              "segment": "s1_01"
+            },
+            {
+              "word": "train",
+              "start": 14.861,
+              "end": 15.102,
+              "segment": "s1_01"
+            },
+            {
+              "word": "never",
+              "start": 15.162,
+              "end": 15.342,
+              "segment": "s1_01"
+            },
+            {
+              "word": "touches",
+              "start": 15.402,
+              "end": 15.742,
+              "segment": "s1_01"
+            },
+            {
+              "word": "anything.",
+              "start": 15.842,
+              "end": 16.182,
+              "segment": "s1_01"
+            },
+            {
+              "word": "The",
+              "start": 16.542,
+              "end": 16.643,
+              "segment": "s1_01"
+            },
+            {
+              "word": "air",
+              "start": 16.743,
+              "end": 16.863,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "does all of it. Engineers call this tunnel",
+          "start": 16.923,
+          "end": 19.324,
+          "words": [
+            {
+              "word": "does",
+              "start": 16.923,
+              "end": 17.103,
+              "segment": "s1_01"
+            },
+            {
+              "word": "all",
+              "start": 17.203,
+              "end": 17.343,
+              "segment": "s1_01"
+            },
+            {
+              "word": "of",
+              "start": 17.363,
+              "end": 17.423,
+              "segment": "s1_01"
+            },
+            {
+              "word": "it.",
+              "start": 17.483,
+              "end": 17.563,
+              "segment": "s1_01"
+            },
+            {
+              "word": "Engineers",
+              "start": 18.023,
+              "end": 18.544,
+              "segment": "s1_01"
+            },
+            {
+              "word": "call",
+              "start": 18.604,
+              "end": 18.824,
+              "segment": "s1_01"
+            },
+            {
+              "word": "this",
+              "start": 18.844,
+              "end": 18.984,
+              "segment": "s1_01"
+            },
+            {
+              "word": "tunnel",
+              "start": 19.044,
+              "end": 19.324,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "boom. The obvious fix is a sharper nose,",
+          "start": 19.364,
+          "end": 21.906,
+          "words": [
+            {
+              "word": "boom.",
+              "start": 19.364,
+              "end": 19.624,
+              "segment": "s1_01"
+            },
+            {
+              "word": "The",
+              "start": 20.065,
+              "end": 20.165,
+              "segment": "s1_01"
+            },
+            {
+              "word": "obvious",
+              "start": 20.245,
+              "end": 20.605,
+              "segment": "s1_01"
+            },
+            {
+              "word": "fix",
+              "start": 20.665,
+              "end": 20.905,
+              "segment": "s1_01"
+            },
+            {
+              "word": "is",
+              "start": 20.965,
+              "end": 21.045,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 21.085,
+              "end": 21.145,
+              "segment": "s1_01"
+            },
+            {
+              "word": "sharper",
+              "start": 21.185,
+              "end": 21.545,
+              "segment": "s1_01"
+            },
+            {
+              "word": "nose,",
+              "start": 21.606,
+              "end": 21.906,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "but a needle shape adds weight and crosswind",
+          "start": 22.246,
+          "end": 24.487,
+          "words": [
+            {
+              "word": "but",
+              "start": 22.246,
+              "end": 22.366,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 22.386,
+              "end": 22.426,
+              "segment": "s1_01"
+            },
+            {
+              "word": "needle",
+              "start": 22.466,
+              "end": 22.766,
+              "segment": "s1_01"
+            },
+            {
+              "word": "shape",
+              "start": 22.806,
+              "end": 23.066,
+              "segment": "s1_01"
+            },
+            {
+              "word": "adds",
+              "start": 23.206,
+              "end": 23.407,
+              "segment": "s1_01"
+            },
+            {
+              "word": "weight",
+              "start": 23.467,
+              "end": 23.727,
+              "segment": "s1_01"
+            },
+            {
+              "word": "and",
+              "start": 23.927,
+              "end": 24.007,
+              "segment": "s1_01"
+            },
+            {
+              "word": "crosswind",
+              "start": 24.067,
+              "end": 24.487,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "instability.",
+          "start": 24.587,
+          "end": 25.208,
+          "words": [
+            {
+              "word": "instability.",
+              "start": 24.587,
+              "end": 25.208,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "The real fix came from a bird that",
+          "start": 26.008,
+          "end": 28.016,
+          "words": [
+            {
+              "word": "The",
+              "start": 26.008,
+              "end": 26.088,
+              "segment": "s1_01"
+            },
+            {
+              "word": "real",
+              "start": 26.129,
+              "end": 26.349,
+              "segment": "s1_01"
+            },
+            {
+              "word": "fix",
+              "start": 26.45,
+              "end": 26.731,
+              "segment": "s1_01"
+            },
+            {
+              "word": "came",
+              "start": 27.012,
+              "end": 27.213,
+              "segment": "s1_01"
+            },
+            {
+              "word": "from",
+              "start": 27.253,
+              "end": 27.394,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 27.434,
+              "end": 27.474,
+              "segment": "s1_01"
+            },
+            {
+              "word": "bird",
+              "start": 27.534,
+              "end": 27.855,
+              "segment": "s1_01"
+            },
+            {
+              "word": "that",
+              "start": 27.895,
+              "end": 28.016,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "dives without a splash. A beak solved a",
+          "start": 28.076,
+          "end": 30.867,
+          "words": [
+            {
+              "word": "dives",
+              "start": 28.076,
+              "end": 28.538,
+              "segment": "s1_01"
+            },
+            {
+              "word": "without",
+              "start": 28.578,
+              "end": 28.879,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 28.919,
+              "end": 28.96,
+              "segment": "s1_01"
+            },
+            {
+              "word": "splash.",
+              "start": 29.0,
+              "end": 29.462,
+              "segment": "s1_01"
+            },
+            {
+              "word": "A",
+              "start": 29.943,
+              "end": 30.004,
+              "segment": "s1_01"
+            },
+            {
+              "word": "beak",
+              "start": 30.064,
+              "end": 30.345,
+              "segment": "s1_01"
+            },
+            {
+              "word": "solved",
+              "start": 30.425,
+              "end": 30.807,
+              "segment": "s1_01"
+            },
+            {
+              "word": "a",
+              "start": 30.847,
+              "end": 30.867,
+              "segment": "s1_01"
+            }
+          ]
+        },
+        {
+          "text": "pressure problem.",
+          "start": 30.927,
+          "end": 31.65,
+          "words": [
+            {
+              "word": "pressure",
+              "start": 30.927,
+              "end": 31.249,
+              "segment": "s1_01"
+            },
+            {
+              "word": "problem.",
+              "start": 31.289,
+              "end": 31.65,
+              "segment": "s1_01"
+            }
+          ]
+        }
+      ],
+      "visuals": [
+        {
+          "type": "component",
+          "start": 0,
+          "end": 32.175,
+          "component": "HudOverlay",
+          "variant": null,
+          "beat": 0,
+          "label": "HIGH-VOLTAGE LAB // HudOverlay"
+        }
+      ]
+    },
+    {
+      "id": "Short2Tech",
+      "title": "THE PRESSURE SPIKE",
+      "shortLabel": "SHORT 02 // THE MECHANISM",
+      "titleLines": [
+        {
+          "text": "THE PRESSURE",
+          "color": "white"
+        },
+        {
+          "text": "SPIKE",
+          "color": "cyan"
+        }
+      ],
+      "audio": "audio/shorts/short_2.wav",
+      "duration": 33.675,
+      "ctaStart": 29.675,
+      "ctaText": "FULL BREAKDOWN BELOW",
+      "words": [
+        {
+          "word": "Inside",
+          "start": 0.793,
+          "end": 1.113,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 1.153,
+          "end": 1.193,
+          "segment": "s2_01"
+        },
+        {
+          "word": "long",
+          "start": 1.233,
+          "end": 1.433,
+          "segment": "s2_01"
+        },
+        {
+          "word": "tunnel,",
+          "start": 1.493,
+          "end": 1.813,
+          "segment": "s2_01"
+        },
+        {
+          "word": "the",
+          "start": 1.953,
+          "end": 2.053,
+          "segment": "s2_01"
+        },
+        {
+          "word": "pressure",
+          "start": 2.094,
+          "end": 2.394,
+          "segment": "s2_01"
+        },
+        {
+          "word": "ahead",
+          "start": 2.434,
+          "end": 2.614,
+          "segment": "s2_01"
+        },
+        {
+          "word": "of",
+          "start": 2.634,
+          "end": 2.694,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 2.734,
+          "end": 2.774,
+          "segment": "s2_01"
+        },
+        {
+          "word": "fast",
+          "start": 2.814,
+          "end": 3.114,
+          "segment": "s2_01"
+        },
+        {
+          "word": "train",
+          "start": 3.174,
+          "end": 3.474,
+          "segment": "s2_01"
+        },
+        {
+          "word": "can",
+          "start": 3.514,
+          "end": 3.654,
+          "segment": "s2_01"
+        },
+        {
+          "word": "climb",
+          "start": 3.694,
+          "end": 3.914,
+          "segment": "s2_01"
+        },
+        {
+          "word": "to",
+          "start": 3.934,
+          "end": 4.014,
+          "segment": "s2_01"
+        },
+        {
+          "word": "several",
+          "start": 4.074,
+          "end": 4.374,
+          "segment": "s2_01"
+        },
+        {
+          "word": "kilopascals.",
+          "start": 4.394,
+          "end": 5.095,
+          "segment": "s2_01"
+        },
+        {
+          "word": "That",
+          "start": 5.535,
+          "end": 5.655,
+          "segment": "s2_01"
+        },
+        {
+          "word": "is",
+          "start": 5.715,
+          "end": 5.795,
+          "segment": "s2_01"
+        },
+        {
+          "word": "enough",
+          "start": 5.855,
+          "end": 6.055,
+          "segment": "s2_01"
+        },
+        {
+          "word": "force",
+          "start": 6.115,
+          "end": 6.395,
+          "segment": "s2_01"
+        },
+        {
+          "word": "to",
+          "start": 6.415,
+          "end": 6.495,
+          "segment": "s2_01"
+        },
+        {
+          "word": "flex",
+          "start": 6.535,
+          "end": 6.795,
+          "segment": "s2_01"
+        },
+        {
+          "word": "steel",
+          "start": 6.835,
+          "end": 7.175,
+          "segment": "s2_01"
+        },
+        {
+          "word": "and",
+          "start": 7.235,
+          "end": 7.315,
+          "segment": "s2_01"
+        },
+        {
+          "word": "shake",
+          "start": 7.376,
+          "end": 7.596,
+          "segment": "s2_01"
+        },
+        {
+          "word": "concrete.",
+          "start": 7.676,
+          "end": 8.156,
+          "segment": "s2_01"
+        },
+        {
+          "word": "The",
+          "start": 8.536,
+          "end": 8.616,
+          "segment": "s2_01"
+        },
+        {
+          "word": "pressure",
+          "start": 8.676,
+          "end": 8.976,
+          "segment": "s2_01"
+        },
+        {
+          "word": "wave",
+          "start": 9.016,
+          "end": 9.236,
+          "segment": "s2_01"
+        },
+        {
+          "word": "steepens",
+          "start": 9.276,
+          "end": 9.656,
+          "segment": "s2_01"
+        },
+        {
+          "word": "as",
+          "start": 9.736,
+          "end": 9.796,
+          "segment": "s2_01"
+        },
+        {
+          "word": "it",
+          "start": 9.856,
+          "end": 9.916,
+          "segment": "s2_01"
+        },
+        {
+          "word": "runs,",
+          "start": 9.977,
+          "end": 10.297,
+          "segment": "s2_01"
+        },
+        {
+          "word": "then",
+          "start": 10.617,
+          "end": 10.757,
+          "segment": "s2_01"
+        },
+        {
+          "word": "reaches",
+          "start": 10.837,
+          "end": 11.157,
+          "segment": "s2_01"
+        },
+        {
+          "word": "the",
+          "start": 11.217,
+          "end": 11.297,
+          "segment": "s2_01"
+        },
+        {
+          "word": "portal",
+          "start": 11.337,
+          "end": 11.637,
+          "segment": "s2_01"
+        },
+        {
+          "word": "and",
+          "start": 11.697,
+          "end": 11.777,
+          "segment": "s2_01"
+        },
+        {
+          "word": "radiates",
+          "start": 11.837,
+          "end": 12.277,
+          "segment": "s2_01"
+        },
+        {
+          "word": "into",
+          "start": 12.337,
+          "end": 12.517,
+          "segment": "s2_01"
+        },
+        {
+          "word": "open",
+          "start": 12.618,
+          "end": 12.838,
+          "segment": "s2_01"
+        },
+        {
+          "word": "air.",
+          "start": 13.018,
+          "end": 13.158,
+          "segment": "s2_01"
+        },
+        {
+          "word": "Low",
+          "start": 13.598,
+          "end": 13.758,
+          "segment": "s2_01"
+        },
+        {
+          "word": "frequencies",
+          "start": 13.818,
+          "end": 14.338,
+          "segment": "s2_01"
+        },
+        {
+          "word": "bend",
+          "start": 14.398,
+          "end": 14.618,
+          "segment": "s2_01"
+        },
+        {
+          "word": "around",
+          "start": 14.658,
+          "end": 14.918,
+          "segment": "s2_01"
+        },
+        {
+          "word": "buildings,",
+          "start": 14.978,
+          "end": 15.359,
+          "segment": "s2_01"
+        },
+        {
+          "word": "so",
+          "start": 15.639,
+          "end": 15.759,
+          "segment": "s2_01"
+        },
+        {
+          "word": "the",
+          "start": 15.779,
+          "end": 15.859,
+          "segment": "s2_01"
+        },
+        {
+          "word": "boom",
+          "start": 15.879,
+          "end": 16.119,
+          "segment": "s2_01"
+        },
+        {
+          "word": "arrives",
+          "start": 16.139,
+          "end": 16.459,
+          "segment": "s2_01"
+        },
+        {
+          "word": "hundreds",
+          "start": 16.539,
+          "end": 16.859,
+          "segment": "s2_01"
+        },
+        {
+          "word": "of",
+          "start": 16.899,
+          "end": 16.959,
+          "segment": "s2_01"
+        },
+        {
+          "word": "meters",
+          "start": 16.999,
+          "end": 17.259,
+          "segment": "s2_01"
+        },
+        {
+          "word": "away.",
+          "start": 17.319,
+          "end": 17.599,
+          "segment": "s2_01"
+        },
+        {
+          "word": "Sound",
+          "start": 18.02,
+          "end": 18.32,
+          "segment": "s2_01"
+        },
+        {
+          "word": "crosses",
+          "start": 18.4,
+          "end": 18.76,
+          "segment": "s2_01"
+        },
+        {
+          "word": "that",
+          "start": 18.82,
+          "end": 18.96,
+          "segment": "s2_01"
+        },
+        {
+          "word": "distance",
+          "start": 19.02,
+          "end": 19.44,
+          "segment": "s2_01"
+        },
+        {
+          "word": "in",
+          "start": 19.52,
+          "end": 19.58,
+          "segment": "s2_01"
+        },
+        {
+          "word": "about",
+          "start": 19.62,
+          "end": 19.84,
+          "segment": "s2_01"
+        },
+        {
+          "word": "one",
+          "start": 19.98,
+          "end": 20.1,
+          "segment": "s2_01"
+        },
+        {
+          "word": "second.",
+          "start": 20.16,
+          "end": 20.541,
+          "segment": "s2_01"
+        },
+        {
+          "word": "Residents",
+          "start": 20.981,
+          "end": 21.421,
+          "segment": "s2_01"
+        },
+        {
+          "word": "hear",
+          "start": 21.441,
+          "end": 21.621,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 21.661,
+          "end": 21.701,
+          "segment": "s2_01"
+        },
+        {
+          "word": "thud,",
+          "start": 21.781,
+          "end": 22.081,
+          "segment": "s2_01"
+        },
+        {
+          "word": "then",
+          "start": 22.241,
+          "end": 22.381,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 22.401,
+          "end": 22.441,
+          "segment": "s2_01"
+        },
+        {
+          "word": "crack.",
+          "start": 22.521,
+          "end": 22.841,
+          "segment": "s2_01"
+        },
+        {
+          "word": "The",
+          "start": 23.262,
+          "end": 23.362,
+          "segment": "s2_01"
+        },
+        {
+          "word": "engine",
+          "start": 23.462,
+          "end": 23.762,
+          "segment": "s2_01"
+        },
+        {
+          "word": "is",
+          "start": 23.862,
+          "end": 23.942,
+          "segment": "s2_01"
+        },
+        {
+          "word": "innocent.",
+          "start": 24.062,
+          "end": 24.482,
+          "segment": "s2_01"
+        },
+        {
+          "word": "The",
+          "start": 24.882,
+          "end": 24.962,
+          "segment": "s2_01"
+        },
+        {
+          "word": "tunnel",
+          "start": 25.002,
+          "end": 25.302,
+          "segment": "s2_01"
+        },
+        {
+          "word": "mouth",
+          "start": 25.362,
+          "end": 25.622,
+          "segment": "s2_01"
+        },
+        {
+          "word": "is",
+          "start": 25.923,
+          "end": 26.003,
+          "segment": "s2_01"
+        },
+        {
+          "word": "the",
+          "start": 26.043,
+          "end": 26.143,
+          "segment": "s2_01"
+        },
+        {
+          "word": "weapon.",
+          "start": 26.223,
+          "end": 26.503,
+          "segment": "s2_01"
+        },
+        {
+          "word": "The",
+          "start": 27.324,
+          "end": 27.404,
+          "segment": "s2_01"
+        },
+        {
+          "word": "pressure",
+          "start": 27.464,
+          "end": 27.805,
+          "segment": "s2_01"
+        },
+        {
+          "word": "does",
+          "start": 27.865,
+          "end": 28.006,
+          "segment": "s2_01"
+        },
+        {
+          "word": "not",
+          "start": 28.066,
+          "end": 28.186,
+          "segment": "s2_01"
+        },
+        {
+          "word": "need",
+          "start": 28.246,
+          "end": 28.406,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 28.446,
+          "end": 28.466,
+          "segment": "s2_01"
+        },
+        {
+          "word": "crash",
+          "start": 28.547,
+          "end": 28.867,
+          "segment": "s2_01"
+        },
+        {
+          "word": "to",
+          "start": 28.927,
+          "end": 29.028,
+          "segment": "s2_01"
+        },
+        {
+          "word": "cause",
+          "start": 29.068,
+          "end": 29.368,
+          "segment": "s2_01"
+        },
+        {
+          "word": "damage.",
+          "start": 29.429,
+          "end": 29.829,
+          "segment": "s2_01"
+        },
+        {
+          "word": "It",
+          "start": 30.29,
+          "end": 30.35,
+          "segment": "s2_01"
+        },
+        {
+          "word": "only",
+          "start": 30.431,
+          "end": 30.611,
+          "segment": "s2_01"
+        },
+        {
+          "word": "needs",
+          "start": 30.671,
+          "end": 30.912,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 30.952,
+          "end": 30.972,
+          "segment": "s2_01"
+        },
+        {
+          "word": "fast",
+          "start": 31.052,
+          "end": 31.332,
+          "segment": "s2_01"
+        },
+        {
+          "word": "train",
+          "start": 31.413,
+          "end": 31.773,
+          "segment": "s2_01"
+        },
+        {
+          "word": "and",
+          "start": 32.074,
+          "end": 32.174,
+          "segment": "s2_01"
+        },
+        {
+          "word": "a",
+          "start": 32.194,
+          "end": 32.234,
+          "segment": "s2_01"
+        },
+        {
+          "word": "narrow",
+          "start": 32.315,
+          "end": 32.655,
+          "segment": "s2_01"
+        },
+        {
+          "word": "tube.",
+          "start": 32.735,
+          "end": 33.076,
+          "segment": "s2_01"
+        }
+      ],
+      "captions": [
+        {
+          "text": "Inside a long tunnel, the pressure ahead of",
+          "start": 0.793,
+          "end": 2.694,
+          "words": [
+            {
+              "word": "Inside",
+              "start": 0.793,
+              "end": 1.113,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 1.153,
+              "end": 1.193,
+              "segment": "s2_01"
+            },
+            {
+              "word": "long",
+              "start": 1.233,
+              "end": 1.433,
+              "segment": "s2_01"
+            },
+            {
+              "word": "tunnel,",
+              "start": 1.493,
+              "end": 1.813,
+              "segment": "s2_01"
+            },
+            {
+              "word": "the",
+              "start": 1.953,
+              "end": 2.053,
+              "segment": "s2_01"
+            },
+            {
+              "word": "pressure",
+              "start": 2.094,
+              "end": 2.394,
+              "segment": "s2_01"
+            },
+            {
+              "word": "ahead",
+              "start": 2.434,
+              "end": 2.614,
+              "segment": "s2_01"
+            },
+            {
+              "word": "of",
+              "start": 2.634,
+              "end": 2.694,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "a fast train can climb to several kilopascals.",
+          "start": 2.734,
+          "end": 5.095,
+          "words": [
+            {
+              "word": "a",
+              "start": 2.734,
+              "end": 2.774,
+              "segment": "s2_01"
+            },
+            {
+              "word": "fast",
+              "start": 2.814,
+              "end": 3.114,
+              "segment": "s2_01"
+            },
+            {
+              "word": "train",
+              "start": 3.174,
+              "end": 3.474,
+              "segment": "s2_01"
+            },
+            {
+              "word": "can",
+              "start": 3.514,
+              "end": 3.654,
+              "segment": "s2_01"
+            },
+            {
+              "word": "climb",
+              "start": 3.694,
+              "end": 3.914,
+              "segment": "s2_01"
+            },
+            {
+              "word": "to",
+              "start": 3.934,
+              "end": 4.014,
+              "segment": "s2_01"
+            },
+            {
+              "word": "several",
+              "start": 4.074,
+              "end": 4.374,
+              "segment": "s2_01"
+            },
+            {
+              "word": "kilopascals.",
+              "start": 4.394,
+              "end": 5.095,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "That is enough force to flex steel and",
+          "start": 5.535,
+          "end": 7.315,
+          "words": [
+            {
+              "word": "That",
+              "start": 5.535,
+              "end": 5.655,
+              "segment": "s2_01"
+            },
+            {
+              "word": "is",
+              "start": 5.715,
+              "end": 5.795,
+              "segment": "s2_01"
+            },
+            {
+              "word": "enough",
+              "start": 5.855,
+              "end": 6.055,
+              "segment": "s2_01"
+            },
+            {
+              "word": "force",
+              "start": 6.115,
+              "end": 6.395,
+              "segment": "s2_01"
+            },
+            {
+              "word": "to",
+              "start": 6.415,
+              "end": 6.495,
+              "segment": "s2_01"
+            },
+            {
+              "word": "flex",
+              "start": 6.535,
+              "end": 6.795,
+              "segment": "s2_01"
+            },
+            {
+              "word": "steel",
+              "start": 6.835,
+              "end": 7.175,
+              "segment": "s2_01"
+            },
+            {
+              "word": "and",
+              "start": 7.235,
+              "end": 7.315,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "shake concrete. The pressure wave steepens as it",
+          "start": 7.376,
+          "end": 9.916,
+          "words": [
+            {
+              "word": "shake",
+              "start": 7.376,
+              "end": 7.596,
+              "segment": "s2_01"
+            },
+            {
+              "word": "concrete.",
+              "start": 7.676,
+              "end": 8.156,
+              "segment": "s2_01"
+            },
+            {
+              "word": "The",
+              "start": 8.536,
+              "end": 8.616,
+              "segment": "s2_01"
+            },
+            {
+              "word": "pressure",
+              "start": 8.676,
+              "end": 8.976,
+              "segment": "s2_01"
+            },
+            {
+              "word": "wave",
+              "start": 9.016,
+              "end": 9.236,
+              "segment": "s2_01"
+            },
+            {
+              "word": "steepens",
+              "start": 9.276,
+              "end": 9.656,
+              "segment": "s2_01"
+            },
+            {
+              "word": "as",
+              "start": 9.736,
+              "end": 9.796,
+              "segment": "s2_01"
+            },
+            {
+              "word": "it",
+              "start": 9.856,
+              "end": 9.916,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "runs, then reaches the portal and radiates into",
+          "start": 9.977,
+          "end": 12.517,
+          "words": [
+            {
+              "word": "runs,",
+              "start": 9.977,
+              "end": 10.297,
+              "segment": "s2_01"
+            },
+            {
+              "word": "then",
+              "start": 10.617,
+              "end": 10.757,
+              "segment": "s2_01"
+            },
+            {
+              "word": "reaches",
+              "start": 10.837,
+              "end": 11.157,
+              "segment": "s2_01"
+            },
+            {
+              "word": "the",
+              "start": 11.217,
+              "end": 11.297,
+              "segment": "s2_01"
+            },
+            {
+              "word": "portal",
+              "start": 11.337,
+              "end": 11.637,
+              "segment": "s2_01"
+            },
+            {
+              "word": "and",
+              "start": 11.697,
+              "end": 11.777,
+              "segment": "s2_01"
+            },
+            {
+              "word": "radiates",
+              "start": 11.837,
+              "end": 12.277,
+              "segment": "s2_01"
+            },
+            {
+              "word": "into",
+              "start": 12.337,
+              "end": 12.517,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "open air. Low frequencies bend around buildings, so",
+          "start": 12.618,
+          "end": 15.759,
+          "words": [
+            {
+              "word": "open",
+              "start": 12.618,
+              "end": 12.838,
+              "segment": "s2_01"
+            },
+            {
+              "word": "air.",
+              "start": 13.018,
+              "end": 13.158,
+              "segment": "s2_01"
+            },
+            {
+              "word": "Low",
+              "start": 13.598,
+              "end": 13.758,
+              "segment": "s2_01"
+            },
+            {
+              "word": "frequencies",
+              "start": 13.818,
+              "end": 14.338,
+              "segment": "s2_01"
+            },
+            {
+              "word": "bend",
+              "start": 14.398,
+              "end": 14.618,
+              "segment": "s2_01"
+            },
+            {
+              "word": "around",
+              "start": 14.658,
+              "end": 14.918,
+              "segment": "s2_01"
+            },
+            {
+              "word": "buildings,",
+              "start": 14.978,
+              "end": 15.359,
+              "segment": "s2_01"
+            },
+            {
+              "word": "so",
+              "start": 15.639,
+              "end": 15.759,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "the boom arrives hundreds of meters away. Sound",
+          "start": 15.779,
+          "end": 18.32,
+          "words": [
+            {
+              "word": "the",
+              "start": 15.779,
+              "end": 15.859,
+              "segment": "s2_01"
+            },
+            {
+              "word": "boom",
+              "start": 15.879,
+              "end": 16.119,
+              "segment": "s2_01"
+            },
+            {
+              "word": "arrives",
+              "start": 16.139,
+              "end": 16.459,
+              "segment": "s2_01"
+            },
+            {
+              "word": "hundreds",
+              "start": 16.539,
+              "end": 16.859,
+              "segment": "s2_01"
+            },
+            {
+              "word": "of",
+              "start": 16.899,
+              "end": 16.959,
+              "segment": "s2_01"
+            },
+            {
+              "word": "meters",
+              "start": 16.999,
+              "end": 17.259,
+              "segment": "s2_01"
+            },
+            {
+              "word": "away.",
+              "start": 17.319,
+              "end": 17.599,
+              "segment": "s2_01"
+            },
+            {
+              "word": "Sound",
+              "start": 18.02,
+              "end": 18.32,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "crosses that distance in about one second. Residents",
+          "start": 18.4,
+          "end": 21.421,
+          "words": [
+            {
+              "word": "crosses",
+              "start": 18.4,
+              "end": 18.76,
+              "segment": "s2_01"
+            },
+            {
+              "word": "that",
+              "start": 18.82,
+              "end": 18.96,
+              "segment": "s2_01"
+            },
+            {
+              "word": "distance",
+              "start": 19.02,
+              "end": 19.44,
+              "segment": "s2_01"
+            },
+            {
+              "word": "in",
+              "start": 19.52,
+              "end": 19.58,
+              "segment": "s2_01"
+            },
+            {
+              "word": "about",
+              "start": 19.62,
+              "end": 19.84,
+              "segment": "s2_01"
+            },
+            {
+              "word": "one",
+              "start": 19.98,
+              "end": 20.1,
+              "segment": "s2_01"
+            },
+            {
+              "word": "second.",
+              "start": 20.16,
+              "end": 20.541,
+              "segment": "s2_01"
+            },
+            {
+              "word": "Residents",
+              "start": 20.981,
+              "end": 21.421,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "hear a thud, then a crack. The engine",
+          "start": 21.441,
+          "end": 23.762,
+          "words": [
+            {
+              "word": "hear",
+              "start": 21.441,
+              "end": 21.621,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 21.661,
+              "end": 21.701,
+              "segment": "s2_01"
+            },
+            {
+              "word": "thud,",
+              "start": 21.781,
+              "end": 22.081,
+              "segment": "s2_01"
+            },
+            {
+              "word": "then",
+              "start": 22.241,
+              "end": 22.381,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 22.401,
+              "end": 22.441,
+              "segment": "s2_01"
+            },
+            {
+              "word": "crack.",
+              "start": 22.521,
+              "end": 22.841,
+              "segment": "s2_01"
+            },
+            {
+              "word": "The",
+              "start": 23.262,
+              "end": 23.362,
+              "segment": "s2_01"
+            },
+            {
+              "word": "engine",
+              "start": 23.462,
+              "end": 23.762,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "is innocent. The tunnel mouth is the weapon.",
+          "start": 23.862,
+          "end": 26.503,
+          "words": [
+            {
+              "word": "is",
+              "start": 23.862,
+              "end": 23.942,
+              "segment": "s2_01"
+            },
+            {
+              "word": "innocent.",
+              "start": 24.062,
+              "end": 24.482,
+              "segment": "s2_01"
+            },
+            {
+              "word": "The",
+              "start": 24.882,
+              "end": 24.962,
+              "segment": "s2_01"
+            },
+            {
+              "word": "tunnel",
+              "start": 25.002,
+              "end": 25.302,
+              "segment": "s2_01"
+            },
+            {
+              "word": "mouth",
+              "start": 25.362,
+              "end": 25.622,
+              "segment": "s2_01"
+            },
+            {
+              "word": "is",
+              "start": 25.923,
+              "end": 26.003,
+              "segment": "s2_01"
+            },
+            {
+              "word": "the",
+              "start": 26.043,
+              "end": 26.143,
+              "segment": "s2_01"
+            },
+            {
+              "word": "weapon.",
+              "start": 26.223,
+              "end": 26.503,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "The pressure does not need a crash to",
+          "start": 27.324,
+          "end": 29.028,
+          "words": [
+            {
+              "word": "The",
+              "start": 27.324,
+              "end": 27.404,
+              "segment": "s2_01"
+            },
+            {
+              "word": "pressure",
+              "start": 27.464,
+              "end": 27.805,
+              "segment": "s2_01"
+            },
+            {
+              "word": "does",
+              "start": 27.865,
+              "end": 28.006,
+              "segment": "s2_01"
+            },
+            {
+              "word": "not",
+              "start": 28.066,
+              "end": 28.186,
+              "segment": "s2_01"
+            },
+            {
+              "word": "need",
+              "start": 28.246,
+              "end": 28.406,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 28.446,
+              "end": 28.466,
+              "segment": "s2_01"
+            },
+            {
+              "word": "crash",
+              "start": 28.547,
+              "end": 28.867,
+              "segment": "s2_01"
+            },
+            {
+              "word": "to",
+              "start": 28.927,
+              "end": 29.028,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "cause damage. It only needs a fast train",
+          "start": 29.068,
+          "end": 31.773,
+          "words": [
+            {
+              "word": "cause",
+              "start": 29.068,
+              "end": 29.368,
+              "segment": "s2_01"
+            },
+            {
+              "word": "damage.",
+              "start": 29.429,
+              "end": 29.829,
+              "segment": "s2_01"
+            },
+            {
+              "word": "It",
+              "start": 30.29,
+              "end": 30.35,
+              "segment": "s2_01"
+            },
+            {
+              "word": "only",
+              "start": 30.431,
+              "end": 30.611,
+              "segment": "s2_01"
+            },
+            {
+              "word": "needs",
+              "start": 30.671,
+              "end": 30.912,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 30.952,
+              "end": 30.972,
+              "segment": "s2_01"
+            },
+            {
+              "word": "fast",
+              "start": 31.052,
+              "end": 31.332,
+              "segment": "s2_01"
+            },
+            {
+              "word": "train",
+              "start": 31.413,
+              "end": 31.773,
+              "segment": "s2_01"
+            }
+          ]
+        },
+        {
+          "text": "and a narrow tube.",
+          "start": 32.074,
+          "end": 33.076,
+          "words": [
+            {
+              "word": "and",
+              "start": 32.074,
+              "end": 32.174,
+              "segment": "s2_01"
+            },
+            {
+              "word": "a",
+              "start": 32.194,
+              "end": 32.234,
+              "segment": "s2_01"
+            },
+            {
+              "word": "narrow",
+              "start": 32.315,
+              "end": 32.655,
+              "segment": "s2_01"
+            },
+            {
+              "word": "tube.",
+              "start": 32.735,
+              "end": 33.076,
+              "segment": "s2_01"
+            }
+          ]
+        }
+      ],
+      "visuals": [
+        {
+          "type": "component",
+          "start": 0,
+          "end": 33.675,
+          "component": "StressGauge",
+          "variant": null,
+          "beat": 0,
+          "label": "HIGH-VOLTAGE LAB // StressGauge"
+        }
+      ]
+    },
+    {
+      "id": "Short3Monopoly",
+      "title": "THE KINGFISHER FIX",
+      "shortLabel": "SHORT 03 // THE HACK",
+      "titleLines": [
+        {
+          "text": "THE KINGFISHER",
+          "color": "white"
+        },
+        {
+          "text": "FIX",
+          "color": "orange"
+        }
+      ],
+      "audio": "audio/shorts/short_3.wav",
+      "duration": 35.6,
+      "ctaStart": 31.6,
+      "ctaText": "FULL BREAKDOWN BELOW",
+      "words": [
+        {
+          "word": "A",
+          "start": 0.792,
+          "end": 0.832,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Kingfisher",
+          "start": 0.852,
+          "end": 1.332,
+          "segment": "s3_01"
+        },
+        {
+          "word": "enters",
+          "start": 1.392,
+          "end": 1.612,
+          "segment": "s3_01"
+        },
+        {
+          "word": "water",
+          "start": 1.672,
+          "end": 1.933,
+          "segment": "s3_01"
+        },
+        {
+          "word": "without",
+          "start": 1.973,
+          "end": 2.253,
+          "segment": "s3_01"
+        },
+        {
+          "word": "a",
+          "start": 2.293,
+          "end": 2.313,
+          "segment": "s3_01"
+        },
+        {
+          "word": "splash",
+          "start": 2.373,
+          "end": 2.753,
+          "segment": "s3_01"
+        },
+        {
+          "word": "because",
+          "start": 3.013,
+          "end": 3.234,
+          "segment": "s3_01"
+        },
+        {
+          "word": "its",
+          "start": 3.274,
+          "end": 3.374,
+          "segment": "s3_01"
+        },
+        {
+          "word": "beak",
+          "start": 3.454,
+          "end": 3.654,
+          "segment": "s3_01"
+        },
+        {
+          "word": "changes",
+          "start": 3.714,
+          "end": 4.134,
+          "segment": "s3_01"
+        },
+        {
+          "word": "shape",
+          "start": 4.234,
+          "end": 4.495,
+          "segment": "s3_01"
+        },
+        {
+          "word": "gradually.",
+          "start": 4.555,
+          "end": 5.015,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Engineer",
+          "start": 5.515,
+          "end": 5.936,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Ijinakatsu",
+          "start": 6.016,
+          "end": 6.676,
+          "segment": "s3_01"
+        },
+        {
+          "word": "copied",
+          "start": 6.696,
+          "end": 6.956,
+          "segment": "s3_01"
+        },
+        {
+          "word": "that",
+          "start": 6.976,
+          "end": 7.097,
+          "segment": "s3_01"
+        },
+        {
+          "word": "curve",
+          "start": 7.197,
+          "end": 7.517,
+          "segment": "s3_01"
+        },
+        {
+          "word": "and",
+          "start": 7.557,
+          "end": 7.657,
+          "segment": "s3_01"
+        },
+        {
+          "word": "stretched",
+          "start": 7.717,
+          "end": 8.017,
+          "segment": "s3_01"
+        },
+        {
+          "word": "a",
+          "start": 8.057,
+          "end": 8.077,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Sheen",
+          "start": 8.137,
+          "end": 8.378,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Khan",
+          "start": 8.398,
+          "end": 8.618,
+          "segment": "s3_01"
+        },
+        {
+          "word": "Sen",
+          "start": 8.658,
+          "end": 8.858,
+          "segment": "s3_01"
+        },
+        {
+          "word": "nose",
+          "start": 8.898,
+          "end": 9.158,
+          "segment": "s3_01"
+        },
+        {
+          "word": "to",
+          "start": 9.218,
+          "end": 9.318,
+          "segment": "s3_01"
+        },
+        {
+          "word": "about",
+          "start": 9.358,
+          "end": 9.559,
+          "segment": "s3_01"
+        },
+        {
+          "word": "15",
+          "start": 9.839,
+          "end": 9.999,
+          "segment": "s3_01"
+        },
+        {
+          "word": "meters.",
+          "start": 10.059,
+          "end": 10.399,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 10.86,
+          "end": 10.94,
+          "segment": "s3_01"
+        },
+        {
+          "word": "air",
+          "start": 11.0,
+          "end": 11.1,
+          "segment": "s3_01"
+        },
+        {
+          "word": "no",
+          "start": 11.16,
+          "end": 11.28,
+          "segment": "s3_01"
+        },
+        {
+          "word": "longer",
+          "start": 11.32,
+          "end": 11.58,
+          "segment": "s3_01"
+        },
+        {
+          "word": "meets",
+          "start": 11.62,
+          "end": 11.8,
+          "segment": "s3_01"
+        },
+        {
+          "word": "a",
+          "start": 11.86,
+          "end": 11.9,
+          "segment": "s3_01"
+        },
+        {
+          "word": "wall.",
+          "start": 11.94,
+          "end": 12.221,
+          "segment": "s3_01"
+        },
+        {
+          "word": "It",
+          "start": 12.561,
+          "end": 12.601,
+          "segment": "s3_01"
+        },
+        {
+          "word": "meets",
+          "start": 12.641,
+          "end": 12.821,
+          "segment": "s3_01"
+        },
+        {
+          "word": "a",
+          "start": 12.861,
+          "end": 12.901,
+          "segment": "s3_01"
+        },
+        {
+          "word": "gentle",
+          "start": 12.941,
+          "end": 13.261,
+          "segment": "s3_01"
+        },
+        {
+          "word": "squeeze.",
+          "start": 13.301,
+          "end": 13.702,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 14.102,
+          "end": 14.182,
+          "segment": "s3_01"
+        },
+        {
+          "word": "pressure",
+          "start": 14.222,
+          "end": 14.502,
+          "segment": "s3_01"
+        },
+        {
+          "word": "peak",
+          "start": 14.542,
+          "end": 14.743,
+          "segment": "s3_01"
+        },
+        {
+          "word": "drops,",
+          "start": 14.823,
+          "end": 15.143,
+          "segment": "s3_01"
+        },
+        {
+          "word": "and",
+          "start": 15.443,
+          "end": 15.523,
+          "segment": "s3_01"
+        },
+        {
+          "word": "the",
+          "start": 15.543,
+          "end": 15.623,
+          "segment": "s3_01"
+        },
+        {
+          "word": "tunnel",
+          "start": 15.663,
+          "end": 15.944,
+          "segment": "s3_01"
+        },
+        {
+          "word": "boom",
+          "start": 15.984,
+          "end": 16.244,
+          "segment": "s3_01"
+        },
+        {
+          "word": "softens.",
+          "start": 16.304,
+          "end": 16.764,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 17.205,
+          "end": 17.285,
+          "segment": "s3_01"
+        },
+        {
+          "word": "500",
+          "start": 17.325,
+          "end": 17.845,
+          "segment": "s3_01"
+        },
+        {
+          "word": "series",
+          "start": 17.925,
+          "end": 18.345,
+          "segment": "s3_01"
+        },
+        {
+          "word": "cut",
+          "start": 18.426,
+          "end": 18.586,
+          "segment": "s3_01"
+        },
+        {
+          "word": "energy",
+          "start": 18.666,
+          "end": 18.926,
+          "segment": "s3_01"
+        },
+        {
+          "word": "use",
+          "start": 19.026,
+          "end": 19.146,
+          "segment": "s3_01"
+        },
+        {
+          "word": "and",
+          "start": 19.206,
+          "end": 19.286,
+          "segment": "s3_01"
+        },
+        {
+          "word": "noise",
+          "start": 19.346,
+          "end": 19.647,
+          "segment": "s3_01"
+        },
+        {
+          "word": "with",
+          "start": 19.967,
+          "end": 20.107,
+          "segment": "s3_01"
+        },
+        {
+          "word": "reports",
+          "start": 20.147,
+          "end": 20.547,
+          "segment": "s3_01"
+        },
+        {
+          "word": "of",
+          "start": 20.587,
+          "end": 20.647,
+          "segment": "s3_01"
+        },
+        {
+          "word": "about",
+          "start": 20.687,
+          "end": 20.908,
+          "segment": "s3_01"
+        },
+        {
+          "word": "30%",
+          "start": 21.508,
+          "end": 21.688,
+          "segment": "s3_01"
+        },
+        {
+          "word": "less",
+          "start": 21.728,
+          "end": 21.928,
+          "segment": "s3_01"
+        },
+        {
+          "word": "noise.",
+          "start": 21.988,
+          "end": 22.269,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 22.729,
+          "end": 22.809,
+          "segment": "s3_01"
+        },
+        {
+          "word": "train",
+          "start": 22.849,
+          "end": 23.149,
+          "segment": "s3_01"
+        },
+        {
+          "word": "still",
+          "start": 23.209,
+          "end": 23.429,
+          "segment": "s3_01"
+        },
+        {
+          "word": "compresses",
+          "start": 23.47,
+          "end": 23.97,
+          "segment": "s3_01"
+        },
+        {
+          "word": "the",
+          "start": 24.03,
+          "end": 24.13,
+          "segment": "s3_01"
+        },
+        {
+          "word": "air.",
+          "start": 24.29,
+          "end": 24.43,
+          "segment": "s3_01"
+        },
+        {
+          "word": "It",
+          "start": 24.791,
+          "end": 24.851,
+          "segment": "s3_01"
+        },
+        {
+          "word": "just",
+          "start": 24.871,
+          "end": 25.031,
+          "segment": "s3_01"
+        },
+        {
+          "word": "stops",
+          "start": 25.051,
+          "end": 25.331,
+          "segment": "s3_01"
+        },
+        {
+          "word": "fighting",
+          "start": 25.411,
+          "end": 25.771,
+          "segment": "s3_01"
+        },
+        {
+          "word": "it.",
+          "start": 25.811,
+          "end": 25.871,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 26.712,
+          "end": 26.812,
+          "segment": "s3_01"
+        },
+        {
+          "word": "invisible",
+          "start": 26.852,
+          "end": 27.352,
+          "segment": "s3_01"
+        },
+        {
+          "word": "wall",
+          "start": 27.392,
+          "end": 27.713,
+          "segment": "s3_01"
+        },
+        {
+          "word": "was",
+          "start": 27.773,
+          "end": 27.913,
+          "segment": "s3_01"
+        },
+        {
+          "word": "reshaped,",
+          "start": 27.993,
+          "end": 28.553,
+          "segment": "s3_01"
+        },
+        {
+          "word": "not",
+          "start": 28.913,
+          "end": 29.053,
+          "segment": "s3_01"
+        },
+        {
+          "word": "removed.",
+          "start": 29.133,
+          "end": 29.654,
+          "segment": "s3_01"
+        },
+        {
+          "word": "The",
+          "start": 30.114,
+          "end": 30.194,
+          "segment": "s3_01"
+        },
+        {
+          "word": "next",
+          "start": 30.234,
+          "end": 30.454,
+          "segment": "s3_01"
+        },
+        {
+          "word": "wall",
+          "start": 30.514,
+          "end": 30.794,
+          "segment": "s3_01"
+        },
+        {
+          "word": "is",
+          "start": 30.874,
+          "end": 30.975,
+          "segment": "s3_01"
+        },
+        {
+          "word": "underwater,",
+          "start": 31.095,
+          "end": 31.715,
+          "segment": "s3_01"
+        },
+        {
+          "word": "where",
+          "start": 32.035,
+          "end": 32.175,
+          "segment": "s3_01"
+        },
+        {
+          "word": "bubbles",
+          "start": 32.215,
+          "end": 32.555,
+          "segment": "s3_01"
+        },
+        {
+          "word": "collapse",
+          "start": 32.615,
+          "end": 33.036,
+          "segment": "s3_01"
+        },
+        {
+          "word": "at",
+          "start": 33.076,
+          "end": 33.116,
+          "segment": "s3_01"
+        },
+        {
+          "word": "1,100",
+          "start": 33.136,
+          "end": 33.316,
+          "segment": "s3_01"
+        },
+        {
+          "word": "atmospheres.",
+          "start": 33.336,
+          "end": 33.736,
+          "segment": "s3_01"
+        }
+      ],
+      "captions": [
+        {
+          "text": "A Kingfisher enters water without a splash because",
+          "start": 0.792,
+          "end": 3.234,
+          "words": [
+            {
+              "word": "A",
+              "start": 0.792,
+              "end": 0.832,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Kingfisher",
+              "start": 0.852,
+              "end": 1.332,
+              "segment": "s3_01"
+            },
+            {
+              "word": "enters",
+              "start": 1.392,
+              "end": 1.612,
+              "segment": "s3_01"
+            },
+            {
+              "word": "water",
+              "start": 1.672,
+              "end": 1.933,
+              "segment": "s3_01"
+            },
+            {
+              "word": "without",
+              "start": 1.973,
+              "end": 2.253,
+              "segment": "s3_01"
+            },
+            {
+              "word": "a",
+              "start": 2.293,
+              "end": 2.313,
+              "segment": "s3_01"
+            },
+            {
+              "word": "splash",
+              "start": 2.373,
+              "end": 2.753,
+              "segment": "s3_01"
+            },
+            {
+              "word": "because",
+              "start": 3.013,
+              "end": 3.234,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "its beak changes shape gradually. Engineer Ijinakatsu copied",
+          "start": 3.274,
+          "end": 6.956,
+          "words": [
+            {
+              "word": "its",
+              "start": 3.274,
+              "end": 3.374,
+              "segment": "s3_01"
+            },
+            {
+              "word": "beak",
+              "start": 3.454,
+              "end": 3.654,
+              "segment": "s3_01"
+            },
+            {
+              "word": "changes",
+              "start": 3.714,
+              "end": 4.134,
+              "segment": "s3_01"
+            },
+            {
+              "word": "shape",
+              "start": 4.234,
+              "end": 4.495,
+              "segment": "s3_01"
+            },
+            {
+              "word": "gradually.",
+              "start": 4.555,
+              "end": 5.015,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Engineer",
+              "start": 5.515,
+              "end": 5.936,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Ijinakatsu",
+              "start": 6.016,
+              "end": 6.676,
+              "segment": "s3_01"
+            },
+            {
+              "word": "copied",
+              "start": 6.696,
+              "end": 6.956,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "that curve and stretched a Sheen Khan Sen",
+          "start": 6.976,
+          "end": 8.858,
+          "words": [
+            {
+              "word": "that",
+              "start": 6.976,
+              "end": 7.097,
+              "segment": "s3_01"
+            },
+            {
+              "word": "curve",
+              "start": 7.197,
+              "end": 7.517,
+              "segment": "s3_01"
+            },
+            {
+              "word": "and",
+              "start": 7.557,
+              "end": 7.657,
+              "segment": "s3_01"
+            },
+            {
+              "word": "stretched",
+              "start": 7.717,
+              "end": 8.017,
+              "segment": "s3_01"
+            },
+            {
+              "word": "a",
+              "start": 8.057,
+              "end": 8.077,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Sheen",
+              "start": 8.137,
+              "end": 8.378,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Khan",
+              "start": 8.398,
+              "end": 8.618,
+              "segment": "s3_01"
+            },
+            {
+              "word": "Sen",
+              "start": 8.658,
+              "end": 8.858,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "nose to about 15 meters. The air no",
+          "start": 8.898,
+          "end": 11.28,
+          "words": [
+            {
+              "word": "nose",
+              "start": 8.898,
+              "end": 9.158,
+              "segment": "s3_01"
+            },
+            {
+              "word": "to",
+              "start": 9.218,
+              "end": 9.318,
+              "segment": "s3_01"
+            },
+            {
+              "word": "about",
+              "start": 9.358,
+              "end": 9.559,
+              "segment": "s3_01"
+            },
+            {
+              "word": "15",
+              "start": 9.839,
+              "end": 9.999,
+              "segment": "s3_01"
+            },
+            {
+              "word": "meters.",
+              "start": 10.059,
+              "end": 10.399,
+              "segment": "s3_01"
+            },
+            {
+              "word": "The",
+              "start": 10.86,
+              "end": 10.94,
+              "segment": "s3_01"
+            },
+            {
+              "word": "air",
+              "start": 11.0,
+              "end": 11.1,
+              "segment": "s3_01"
+            },
+            {
+              "word": "no",
+              "start": 11.16,
+              "end": 11.28,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "longer meets a wall. It meets a gentle",
+          "start": 11.32,
+          "end": 13.261,
+          "words": [
+            {
+              "word": "longer",
+              "start": 11.32,
+              "end": 11.58,
+              "segment": "s3_01"
+            },
+            {
+              "word": "meets",
+              "start": 11.62,
+              "end": 11.8,
+              "segment": "s3_01"
+            },
+            {
+              "word": "a",
+              "start": 11.86,
+              "end": 11.9,
+              "segment": "s3_01"
+            },
+            {
+              "word": "wall.",
+              "start": 11.94,
+              "end": 12.221,
+              "segment": "s3_01"
+            },
+            {
+              "word": "It",
+              "start": 12.561,
+              "end": 12.601,
+              "segment": "s3_01"
+            },
+            {
+              "word": "meets",
+              "start": 12.641,
+              "end": 12.821,
+              "segment": "s3_01"
+            },
+            {
+              "word": "a",
+              "start": 12.861,
+              "end": 12.901,
+              "segment": "s3_01"
+            },
+            {
+              "word": "gentle",
+              "start": 12.941,
+              "end": 13.261,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "squeeze. The pressure peak drops, and the tunnel",
+          "start": 13.301,
+          "end": 15.944,
+          "words": [
+            {
+              "word": "squeeze.",
+              "start": 13.301,
+              "end": 13.702,
+              "segment": "s3_01"
+            },
+            {
+              "word": "The",
+              "start": 14.102,
+              "end": 14.182,
+              "segment": "s3_01"
+            },
+            {
+              "word": "pressure",
+              "start": 14.222,
+              "end": 14.502,
+              "segment": "s3_01"
+            },
+            {
+              "word": "peak",
+              "start": 14.542,
+              "end": 14.743,
+              "segment": "s3_01"
+            },
+            {
+              "word": "drops,",
+              "start": 14.823,
+              "end": 15.143,
+              "segment": "s3_01"
+            },
+            {
+              "word": "and",
+              "start": 15.443,
+              "end": 15.523,
+              "segment": "s3_01"
+            },
+            {
+              "word": "the",
+              "start": 15.543,
+              "end": 15.623,
+              "segment": "s3_01"
+            },
+            {
+              "word": "tunnel",
+              "start": 15.663,
+              "end": 15.944,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "boom softens. The 500 series cut energy use",
+          "start": 15.984,
+          "end": 19.146,
+          "words": [
+            {
+              "word": "boom",
+              "start": 15.984,
+              "end": 16.244,
+              "segment": "s3_01"
+            },
+            {
+              "word": "softens.",
+              "start": 16.304,
+              "end": 16.764,
+              "segment": "s3_01"
+            },
+            {
+              "word": "The",
+              "start": 17.205,
+              "end": 17.285,
+              "segment": "s3_01"
+            },
+            {
+              "word": "500",
+              "start": 17.325,
+              "end": 17.845,
+              "segment": "s3_01"
+            },
+            {
+              "word": "series",
+              "start": 17.925,
+              "end": 18.345,
+              "segment": "s3_01"
+            },
+            {
+              "word": "cut",
+              "start": 18.426,
+              "end": 18.586,
+              "segment": "s3_01"
+            },
+            {
+              "word": "energy",
+              "start": 18.666,
+              "end": 18.926,
+              "segment": "s3_01"
+            },
+            {
+              "word": "use",
+              "start": 19.026,
+              "end": 19.146,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "and noise with reports of about 30% less",
+          "start": 19.206,
+          "end": 21.928,
+          "words": [
+            {
+              "word": "and",
+              "start": 19.206,
+              "end": 19.286,
+              "segment": "s3_01"
+            },
+            {
+              "word": "noise",
+              "start": 19.346,
+              "end": 19.647,
+              "segment": "s3_01"
+            },
+            {
+              "word": "with",
+              "start": 19.967,
+              "end": 20.107,
+              "segment": "s3_01"
+            },
+            {
+              "word": "reports",
+              "start": 20.147,
+              "end": 20.547,
+              "segment": "s3_01"
+            },
+            {
+              "word": "of",
+              "start": 20.587,
+              "end": 20.647,
+              "segment": "s3_01"
+            },
+            {
+              "word": "about",
+              "start": 20.687,
+              "end": 20.908,
+              "segment": "s3_01"
+            },
+            {
+              "word": "30%",
+              "start": 21.508,
+              "end": 21.688,
+              "segment": "s3_01"
+            },
+            {
+              "word": "less",
+              "start": 21.728,
+              "end": 21.928,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "noise. The train still compresses the air. It",
+          "start": 21.988,
+          "end": 24.851,
+          "words": [
+            {
+              "word": "noise.",
+              "start": 21.988,
+              "end": 22.269,
+              "segment": "s3_01"
+            },
+            {
+              "word": "The",
+              "start": 22.729,
+              "end": 22.809,
+              "segment": "s3_01"
+            },
+            {
+              "word": "train",
+              "start": 22.849,
+              "end": 23.149,
+              "segment": "s3_01"
+            },
+            {
+              "word": "still",
+              "start": 23.209,
+              "end": 23.429,
+              "segment": "s3_01"
+            },
+            {
+              "word": "compresses",
+              "start": 23.47,
+              "end": 23.97,
+              "segment": "s3_01"
+            },
+            {
+              "word": "the",
+              "start": 24.03,
+              "end": 24.13,
+              "segment": "s3_01"
+            },
+            {
+              "word": "air.",
+              "start": 24.29,
+              "end": 24.43,
+              "segment": "s3_01"
+            },
+            {
+              "word": "It",
+              "start": 24.791,
+              "end": 24.851,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "just stops fighting it.",
+          "start": 24.871,
+          "end": 25.871,
+          "words": [
+            {
+              "word": "just",
+              "start": 24.871,
+              "end": 25.031,
+              "segment": "s3_01"
+            },
+            {
+              "word": "stops",
+              "start": 25.051,
+              "end": 25.331,
+              "segment": "s3_01"
+            },
+            {
+              "word": "fighting",
+              "start": 25.411,
+              "end": 25.771,
+              "segment": "s3_01"
+            },
+            {
+              "word": "it.",
+              "start": 25.811,
+              "end": 25.871,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "The invisible wall was reshaped, not removed. The",
+          "start": 26.712,
+          "end": 30.194,
+          "words": [
+            {
+              "word": "The",
+              "start": 26.712,
+              "end": 26.812,
+              "segment": "s3_01"
+            },
+            {
+              "word": "invisible",
+              "start": 26.852,
+              "end": 27.352,
+              "segment": "s3_01"
+            },
+            {
+              "word": "wall",
+              "start": 27.392,
+              "end": 27.713,
+              "segment": "s3_01"
+            },
+            {
+              "word": "was",
+              "start": 27.773,
+              "end": 27.913,
+              "segment": "s3_01"
+            },
+            {
+              "word": "reshaped,",
+              "start": 27.993,
+              "end": 28.553,
+              "segment": "s3_01"
+            },
+            {
+              "word": "not",
+              "start": 28.913,
+              "end": 29.053,
+              "segment": "s3_01"
+            },
+            {
+              "word": "removed.",
+              "start": 29.133,
+              "end": 29.654,
+              "segment": "s3_01"
+            },
+            {
+              "word": "The",
+              "start": 30.114,
+              "end": 30.194,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "next wall is underwater, where bubbles collapse at",
+          "start": 30.234,
+          "end": 33.116,
+          "words": [
+            {
+              "word": "next",
+              "start": 30.234,
+              "end": 30.454,
+              "segment": "s3_01"
+            },
+            {
+              "word": "wall",
+              "start": 30.514,
+              "end": 30.794,
+              "segment": "s3_01"
+            },
+            {
+              "word": "is",
+              "start": 30.874,
+              "end": 30.975,
+              "segment": "s3_01"
+            },
+            {
+              "word": "underwater,",
+              "start": 31.095,
+              "end": 31.715,
+              "segment": "s3_01"
+            },
+            {
+              "word": "where",
+              "start": 32.035,
+              "end": 32.175,
+              "segment": "s3_01"
+            },
+            {
+              "word": "bubbles",
+              "start": 32.215,
+              "end": 32.555,
+              "segment": "s3_01"
+            },
+            {
+              "word": "collapse",
+              "start": 32.615,
+              "end": 33.036,
+              "segment": "s3_01"
+            },
+            {
+              "word": "at",
+              "start": 33.076,
+              "end": 33.116,
+              "segment": "s3_01"
+            }
+          ]
+        },
+        {
+          "text": "1,100 atmospheres.",
+          "start": 33.136,
+          "end": 33.736,
+          "words": [
+            {
+              "word": "1,100",
+              "start": 33.136,
+              "end": 33.316,
+              "segment": "s3_01"
+            },
+            {
+              "word": "atmospheres.",
+              "start": 33.336,
+              "end": 33.736,
+              "segment": "s3_01"
+            }
+          ]
+        }
+      ],
+      "visuals": [
+        {
+          "type": "component",
+          "start": 0,
+          "end": 35.6,
+          "component": "MechanismBreakdown",
+          "variant": null,
+          "beat": 0,
+          "label": "HIGH-VOLTAGE LAB // MechanismBreakdown"
+        }
+      ]
+    }
+  ]
+}
