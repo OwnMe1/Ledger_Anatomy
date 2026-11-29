@@ -16,3 +16,6 @@ Additional legal gate:
 - `$265M` labelled `REMAINING` / `REMAINING TRIAL BALANCE`; no “frozen” in voice or labels.
 - `Evolve denies theft` removed; real line `Yotta does not come close to alleging fraud.` + plaque `Evolve’s position: denies the allegations`.
 - Recursion uses real Doc 485 clause and real Doc 77 sale-price line.
+
+
+Full render status: **success** — Actions run 46306659182, `out/episode_synapse.mp4` 353.5 MB, 25,200 frames / 840 s. See `render_report.md`.

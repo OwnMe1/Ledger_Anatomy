@@ -79,7 +79,7 @@ def main():
         lines.append(f"    terms: {', '.join(hits)}")
     lines.append("")
     lines.append("Notes: non-blocking report. Manual review required. "
-                 "All accusations in this teaser are attributed to CFPB, the "
+                 "All accusations in this release are attributed to CFPB, the "
                  "Chapter 11 Trustee, Yotta's complaint, or Evolve's defense filing.")
 
     out = Path(args.out)

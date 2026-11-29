@@ -9,3 +9,5 @@
 
 Full render is produced by `.github/workflows/render.yml` (GitHub Actions).
 Local smoke render: `out/episode_smoke_30s.mp4` (30 s, 960×540, AAC).
+
+- `render_report.md` — successful GitHub Actions run, MP4/audio/legal status.
