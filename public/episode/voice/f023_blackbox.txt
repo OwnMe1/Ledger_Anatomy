@@ -1,0 +1,1 @@
+Evolve held the deposits. Synapse held the ledger. The ledger was a black box.

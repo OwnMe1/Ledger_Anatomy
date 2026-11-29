@@ -1,0 +1,2679 @@
+{
+  "title": "Synapse / Ledger Collapse",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 840,
+  "frames": [
+    {
+      "id": "f001_hook_docket",
+      "from": 0,
+      "to": 6,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "This is a bankruptcy docket.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          36,
+          260,
+          595,
+          440
+        ],
+        "focusTo": [
+          36,
+          300,
+          595,
+          420
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "RECAP / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f002_hook_cfpb",
+      "from": 6,
+      "to": 14,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The CFPB says sixty to ninety million dollars are missing.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.08,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red",
+            "pulse": true
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f003_card_status1",
+      "from": 14,
+      "to": 20,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "Ledger. Unreconciled.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "status",
+        "lines": [
+          "LEDGER",
+          "UNRECONCILED."
+        ]
+      }
+    },
+    {
+      "id": "f004_sankey_hook",
+      "from": 20,
+      "to": 30,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The banks held the money. The ledger said: not yours.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "sankey",
+        "variant": "hook",
+        "caption": "MONEY IN. LEDGER OUT."
+      }
+    },
+    {
+      "id": "f005_defense",
+      "from": 30,
+      "to": 38,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Evolve denies the allegations. The trustee says Evolve couldn't reconcile the ledger.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p6.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          100,
+          560,
+          590,
+          660
+        ],
+        "focusTo": [
+          140,
+          590,
+          590,
+          630
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              601.43,
+              579.0,
+              614.71
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.6 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": "Evolve's position: denies the allegations",
+        "plaqueColor": "cyan",
+        "inset": {
+          "image": "documents/synapse-collapse/pages_full/evolve_p11.png",
+          "focusFrom": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "focusTo": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "highlights": [
+            {
+              "rect": [
+                104.39,
+                353.15,
+                311.4,
+                366.43
+              ],
+              "color": "red"
+            }
+          ],
+          "tag": "DOC 27 / P.11",
+          "caseNumber": "3:24-cv-06456-TLT"
+        },
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f006_card_number1",
+      "from": 38,
+      "to": 45,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "Two hundred sixty five million. Remaining.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "number",
+        "value": "$265,000,000",
+        "sub": "REMAINING"
+      }
+    },
+    {
+      "id": "f007_cfpb_detail",
+      "from": 45,
+      "to": 60,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The complaint is specific. Page nine. Paragraph fifty.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f008_numbergap",
+      "from": 60,
+      "to": 72,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Two hundred sixty five million remaining. Sixty to ninety million gone. The numbers don't meet.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "numberGap",
+        "leftValue": "$265,000,000",
+        "leftLabel": "REMAINING",
+        "rightValue": "$60,000,000\u2013$90,000,000",
+        "rightLabel": "MISSING",
+        "caption": "THE NUMBERS DON'T MEET"
+      }
+    },
+    {
+      "id": "f009_block",
+      "from": 72,
+      "to": 84,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Synapse didn't keep records of where the money was. The banks held it. The ledger didn't say whose it was.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "block",
+        "variant": "synapse",
+        "caption": "THE LEDGER IS NOT CONNECTED"
+      }
+    },
+    {
+      "id": "f010_cfpb_again",
+      "from": 84,
+      "to": 100,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "This is the only number the regulator will commit to. Sixty to ninety. Missing.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f011_timeline1",
+      "from": 100,
+      "to": 115,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Synapse is bankrupt. There is no one left to ask.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "timeline",
+        "variant": "origin",
+        "caption": "NO ONE LEFT TO ASK"
+      }
+    },
+    {
+      "id": "f012_yotta",
+      "from": 115,
+      "to": 136,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Yotta sued Evolve. The complaint says the bank took the money. Evolve denies the allegations.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/yotta_p3.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          590,
+          710
+        ],
+        "focusTo": [
+          80,
+          650,
+          580,
+          700
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              669.9,
+              571.8,
+              686.06
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "YOTTA COMPLAINT / ALLEGED",
+        "caseNumber": "4:24-cv-06456-DMR",
+        "plaque": "Evolve's position: denies the allegations",
+        "plaqueColor": "cyan",
+        "inset": {
+          "image": "documents/synapse-collapse/pages_full/evolve_p11.png",
+          "focusFrom": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "focusTo": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "highlights": [
+            {
+              "rect": [
+                104.39,
+                353.15,
+                311.4,
+                366.43
+              ],
+              "color": "red"
+            }
+          ],
+          "tag": "DOC 27 / P.11",
+          "caseNumber": "3:24-cv-06456-TLT"
+        },
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f013_card_docline1",
+      "from": 136,
+      "to": 140,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "Sixty to ninety million. Missing.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "docline",
+        "text": "shortfall of End User funds is between $60 and $90 million",
+        "source": "CFPB Complaint, \u00b650, p.9"
+      }
+    },
+    {
+      "id": "f014_yotta_question",
+      "from": 140,
+      "to": 158,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The bank held the money. The app says the bank took it. The bank says Synapse kept the ledger.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/yotta_p3.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          590,
+          710
+        ],
+        "focusTo": [
+          80,
+          650,
+          580,
+          700
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              669.9,
+              571.8,
+              686.06
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "YOTTA COMPLAINT / ALLEGED",
+        "caseNumber": "4:24-cv-06456-DMR",
+        "plaque": "Synapse was responsible for maintaining the accounting sub-deposit ledger",
+        "plaqueColor": "cyan",
+        "inset": {
+          "image": "documents/synapse-collapse/pages_full/evolve_p10.png",
+          "focusFrom": [
+            90,
+            655,
+            590,
+            688
+          ],
+          "focusTo": [
+            90,
+            655,
+            590,
+            688
+          ],
+          "highlights": [
+            {
+              "rect": [
+                104.39,
+                665.15,
+                579.0,
+                678.43
+              ],
+              "color": "red"
+            }
+          ],
+          "tag": "DOC 27 / P.10",
+          "caseNumber": "3:24-cv-06456-TLT"
+        },
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f015_scheme",
+      "from": 158,
+      "to": 174,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Evolve held the charter. Synapse held the customers. When Synapse died, Evolve said: not our ledger.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "block",
+        "variant": "charter",
+        "caption": "CHARTER / LEDGER / CUSTOMERS"
+      }
+    },
+    {
+      "id": "f016_chapter11",
+      "from": 174,
+      "to": 189,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Chapter eleven. The company is a shell. The ledger is all that's left.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          36,
+          260,
+          595,
+          440
+        ],
+        "focusTo": [
+          36,
+          300,
+          595,
+          420
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "DEBTOR: SYNAPSE",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f017_timeline2",
+      "from": 189,
+      "to": 198,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The trustee filed a report. It says the ledger can't be read.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "timeline",
+        "variant": "trustee",
+        "caption": "THE REPORT"
+      }
+    },
+    {
+      "id": "f018_trustee_intro",
+      "from": 198,
+      "to": 210,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "This is the document that changes the question.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p6.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          100,
+          560,
+          590,
+          660
+        ],
+        "focusTo": [
+          140,
+          590,
+          590,
+          630
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [],
+        "tag": "DOC 268 / P.6 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f019_reconcile",
+      "from": 210,
+      "to": 225,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The trustee asked Evolve to reconcile. Evolve couldn't.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p6.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          100,
+          560,
+          590,
+          660
+        ],
+        "focusTo": [
+          140,
+          590,
+          590,
+          630
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              601.43,
+              579.0,
+              614.71
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.6 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 268, p.6",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f020_265",
+      "from": 225,
+      "to": 240,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Two hundred sixty five million. Remaining trial balance.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          },
+          {
+            "rect": [
+              411.36,
+              598.68,
+              545.4,
+              614.84
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f021_numbergap2",
+      "from": 240,
+      "to": 252,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "If two hundred sixty five million is the balance, where is the shortfall?",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "numberGap",
+        "leftValue": "$265,000,000",
+        "leftLabel": "REMAINING TRIAL BALANCE",
+        "rightValue": "$60\u201390M",
+        "rightLabel": "SHORTFALL",
+        "caption": "WHERE IS THE SHORTFALL?"
+      }
+    },
+    {
+      "id": "f022_expertise",
+      "from": 252,
+      "to": 264,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The report says the ledger is difficult to interpret without expertise.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p7.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          140,
+          590,
+          230
+        ],
+        "focusTo": [
+          80,
+          160,
+          590,
+          215
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              168.47,
+              579.0,
+              205.75
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.7 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 268, p.7",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f023_blackbox",
+      "from": 264,
+      "to": 276,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Evolve held the deposits. Synapse held the ledger. The ledger was a black box.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "block",
+        "variant": "blackbox",
+        "caption": "THE LEDGER IS A BLACK BOX"
+      }
+    },
+    {
+      "id": "f024_evolve_defense",
+      "from": 276,
+      "to": 288,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Evolve denies the allegations. The trustee says Evolve hasn't reconciled. Both can be true.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/evolve_p11.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          320,
+          590,
+          390
+        ],
+        "focusTo": [
+          90,
+          340,
+          500,
+          380
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              104.39,
+              353.15,
+              579.07,
+              366.43
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 27 / P.11 / DEFENSE",
+        "caseNumber": "3:24-cv-06456-TLT",
+        "plaque": "Evolve's position: denies the allegations",
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f025_timeline3",
+      "from": 288,
+      "to": 300,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Everyone who built the ledger is gone.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "timeline",
+        "variant": "gone",
+        "caption": "NO IN-HOUSE EXPERTISE"
+      }
+    },
+    {
+      "id": "f026_number_static",
+      "from": 300,
+      "to": 312,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The number doesn't move.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f027_sankey_shortfall",
+      "from": 312,
+      "to": 324,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Two hundred sixty five million. Remaining. The shortfall doesn't shrink.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "sankey",
+        "variant": "full",
+        "caption": "$265M REMAINING / $60\u201390M MISSING"
+      }
+    },
+    {
+      "id": "f028_cfpb_who",
+      "from": 324,
+      "to": 336,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "So the bank can't read the ledger. The regulator can't find the money. Who can?",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f029_release1",
+      "from": 336,
+      "to": 350,
+      "type": "doc",
+      "music": "RELEASE_ISLAND",
+      "voice": {
+        "speaker": "insider",
+        "text": "",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f030_evolve_ledger",
+      "from": 350,
+      "to": 365,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Evolve's filing is specific. Synapse kept the ledger.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/evolve_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          630,
+          590,
+          700
+        ],
+        "focusTo": [
+          90,
+          650,
+          590,
+          690
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              104.39,
+              665.15,
+              579.0,
+              678.43
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 27 / P.10 / DEFENSE",
+        "caseNumber": "3:24-cv-06456-TLT",
+        "plaque": "Synapse was responsible for maintaining the accounting sub-deposit ledger",
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f031_scheme2",
+      "from": 365,
+      "to": 380,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The charter was Evolve's. The customers were Synapse's. The ledger was nobody's.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "block",
+        "variant": "charter",
+        "caption": "THE LEDGER WAS NOBODY'S"
+      }
+    },
+    {
+      "id": "f032_cfpb_noowner",
+      "from": 380,
+      "to": 395,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Sixty to ninety million. Missing. No one owns the ledger.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f033_trustee_stable",
+      "from": 395,
+      "to": 416,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The trustee's number is the only number that hasn't moved.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f034_card_status2",
+      "from": 416,
+      "to": 420,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "Ledger. Unreadable.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "status",
+        "lines": [
+          "LEDGER",
+          "UNREADABLE."
+        ]
+      }
+    },
+    {
+      "id": "f035_rebuttal_yotta",
+      "from": 420,
+      "to": 430,
+      "type": "doc",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "The app says the bank took the money.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/yotta_p3.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          590,
+          710
+        ],
+        "focusTo": [
+          80,
+          650,
+          580,
+          700
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              669.9,
+              571.8,
+              686.06
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "YOTTA COMPLAINT / ALLEGED",
+        "caseNumber": "4:24-cv-06456-DMR",
+        "plaque": "Evolve's position: denies the allegations",
+        "plaqueColor": "cyan",
+        "inset": {
+          "image": "documents/synapse-collapse/pages_full/evolve_p11.png",
+          "focusFrom": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "focusTo": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "highlights": [
+            {
+              "rect": [
+                104.39,
+                353.15,
+                311.4,
+                366.43
+              ],
+              "color": "red"
+            }
+          ],
+          "tag": "DOC 27 / P.11",
+          "caseNumber": "3:24-cv-06456-TLT"
+        },
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f036_rebuttal_expertise",
+      "from": 430,
+      "to": 438,
+      "type": "doc",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "The report says the ledger couldn't be read without expertise.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p7.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          140,
+          590,
+          230
+        ],
+        "focusTo": [
+          80,
+          160,
+          590,
+          215
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              168.47,
+              579.0,
+              205.75
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.7 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 268, p.7",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f037_release2",
+      "from": 438,
+      "to": 445,
+      "type": "doc",
+      "music": "RELEASE_ISLAND",
+      "voice": {
+        "speaker": "insider",
+        "text": "",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p7.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          140,
+          590,
+          230
+        ],
+        "focusTo": [
+          80,
+          160,
+          590,
+          215
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              168.47,
+              579.0,
+              205.75
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.7 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 268, p.7",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f038_two_nodes",
+      "from": 445,
+      "to": 450,
+      "type": "graph",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "So the question was wrong.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "block",
+        "variant": "twoNodes",
+        "caption": "BANK \u2192 LEDGER: FLOW BROKEN"
+      }
+    },
+    {
+      "id": "f039_who_pays",
+      "from": 450,
+      "to": 465,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Three candidates. One empty node.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "whoPays",
+        "label": "UNPAID",
+        "caption": "WHO PAYS?"
+      }
+    },
+    {
+      "id": "f040_estate_sell",
+      "from": 465,
+      "to": 480,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The estate is selling what's left.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          380,
+          590,
+          720
+        ],
+        "focusTo": [
+          30,
+          500,
+          590,
+          720
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          },
+          {
+            "rect": [
+              203.64,
+              546.16,
+              557.33,
+              557.32
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 77",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f041_estate_gap",
+      "from": 480,
+      "to": 495,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The estate is small. The hole is not.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "estateGap",
+        "leftLabel": "ESTATE ASSETS",
+        "leftValue": null,
+        "rightValue": "$265,000,000",
+        "rightLabel": "REMAINING",
+        "caption": "SMALL ESTATE / LARGE HOLE"
+      }
+    },
+    {
+      "id": "f042_remaining",
+      "from": 495,
+      "to": 510,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Remaining. Not recovered. Remaining.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              294.65,
+              591.8
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f043_estate_page",
+      "from": 510,
+      "to": 530,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Everything the company owned is on this page. The customers' money is not.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          380,
+          590,
+          720
+        ],
+        "focusTo": [
+          30,
+          500,
+          590,
+          720
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          },
+          {
+            "rect": [
+              203.64,
+              546.16,
+              557.33,
+              557.32
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 77",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f044_timeline4",
+      "from": 530,
+      "to": 545,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The timeline stops here. There is no next event.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "timeline",
+        "variant": "sale",
+        "caption": "NO NEXT EVENT"
+      }
+    },
+    {
+      "id": "f045_cfpb_order",
+      "from": 545,
+      "to": 570,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The CFPB settled. The penalty is one dollar. One dollar. To the Civil Penalty Fund. The order doesn't pay the customers.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_order_p7.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          30,
+          190,
+          590,
+          390
+        ],
+        "focusTo": [
+          30,
+          200,
+          590,
+          370
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              291.99,
+              268.72,
+              409.7,
+              282.01
+            ],
+            "color": "red",
+            "pulse": true
+          },
+          {
+            "rect": [
+              515.8,
+              316.72,
+              542.78,
+              330.01
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "CFPB ORDER / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "\u00b618 $1.00 \u00b7 \u00b619 CIVIL PENALTY FUND \u00b7 \u00b617 NO SALE OF CUSTOMER INFO",
+        "pageLabel": "DOC 4 / PAGE 7 OF 11",
+        "cameraDuration": 10.0
+      }
+    },
+    {
+      "id": "f046_unpaid",
+      "from": 570,
+      "to": 585,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The penalty is one dollar. The loss is still unpaid.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "whoPays",
+        "label": "UNPAID",
+        "caption": "THE LOSS IS STILL UNPAID"
+      }
+    },
+    {
+      "id": "f047_estate_not_customers",
+      "from": 585,
+      "to": 600,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The estate is what's left. The estate is not the customers.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          380,
+          590,
+          720
+        ],
+        "focusTo": [
+          30,
+          500,
+          590,
+          720
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              203.64,
+              546.16,
+              557.33,
+              557.32
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 77",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f048_265_still",
+      "from": 600,
+      "to": 615,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Two hundred sixty five million. Still remaining.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f049_sankey_full",
+      "from": 615,
+      "to": 633,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The money hasn't moved. The shortfall is open. The payer is empty.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "sankey",
+        "variant": "full",
+        "showWhoPays": true,
+        "caption": "$265M REMAINING / $60\u201390M MISSING / WHO PAYS"
+      }
+    },
+    {
+      "id": "f050_yotta_sued",
+      "from": 633,
+      "to": 648,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The app sued the bank. The bank denies the allegations.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/yotta_p3.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          590,
+          710
+        ],
+        "focusTo": [
+          80,
+          650,
+          580,
+          700
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              90.0,
+              669.9,
+              571.8,
+              686.06
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "YOTTA COMPLAINT / ALLEGED",
+        "caseNumber": "4:24-cv-06456-DMR",
+        "plaque": "Evolve's position: denies the allegations",
+        "plaqueColor": "cyan",
+        "inset": {
+          "image": "documents/synapse-collapse/pages_full/evolve_p11.png",
+          "focusFrom": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "focusTo": [
+            80,
+            340,
+            360,
+            375
+          ],
+          "highlights": [
+            {
+              "rect": [
+                104.39,
+                353.15,
+                311.4,
+                366.43
+              ],
+              "color": "red"
+            }
+          ],
+          "tag": "DOC 27 / P.11",
+          "caseNumber": "3:24-cv-06456-TLT"
+        },
+        "ocr": true,
+        "callout": null,
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f051_flash",
+      "from": 648,
+      "to": 650,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "flash",
+        "label": "UNPAID"
+      }
+    },
+    {
+      "id": "f052_trustee_case",
+      "from": 650,
+      "to": 665,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The trustee says Evolve couldn't reconcile. That is the whole case.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc268_p6.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          100,
+          560,
+          590,
+          660
+        ],
+        "focusTo": [
+          140,
+          590,
+          590,
+          630
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              601.43,
+              579.0,
+              614.71
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 268 / P.6 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 268, p.6",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f053_timeline5",
+      "from": 665,
+      "to": 675,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The timeline ends here.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "timeline",
+        "variant": "sale",
+        "caption": "THE END OF THE TIMELINE"
+      }
+    },
+    {
+      "id": "f054_number_no_move",
+      "from": 675,
+      "to": 690,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The number doesn't move. The payer doesn't exist.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f055_ledger_prove",
+      "from": 690,
+      "to": 702,
+      "type": "doc",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "The ledger was supposed to prove whose money it was.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc254_p10.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          120,
+          540,
+          590,
+          640
+        ],
+        "focusTo": [
+          150,
+          565,
+          560,
+          625
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              162.0,
+              575.64,
+              545.4,
+              591.8
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 254 / P.10 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 254, p.10",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f056_proved_opposite",
+      "from": 702,
+      "to": 714,
+      "type": "doc",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "It proved the opposite.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f057_sankey_absence",
+      "from": 714,
+      "to": 730,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The ledger didn't record ownership. It recorded the absence of it.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "sankey",
+        "variant": "absence",
+        "caption": "THE ABSENCE OF OWNERSHIP"
+      }
+    },
+    {
+      "id": "f058_haymaker",
+      "from": 730,
+      "to": 750,
+      "type": "doc",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "insider",
+        "text": "The ledger was the crime.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          36,
+          260,
+          595,
+          440
+        ],
+        "focusTo": [
+          36,
+          300,
+          595,
+          420
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "HAYMAKER",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f059_card_verdict",
+      "from": 750,
+      "to": 755,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "The ledger. Was the crime.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "verdict",
+        "lines": [
+          "VERDICT:",
+          "THE LEDGER",
+          "WAS THE CRIME."
+        ]
+      }
+    },
+    {
+      "id": "f060_doc485",
+      "from": 755,
+      "to": 780,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The shortfall persists.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc485_p5.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          70,
+          590,
+          220
+        ],
+        "focusTo": [
+          80,
+          90,
+          590,
+          190
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              360.36,
+              118.68,
+              576.12,
+              134.84
+            ],
+            "color": "red"
+          },
+          {
+            "rect": [
+              90.0,
+              142.68,
+              579.0,
+              158.84
+            ],
+            "color": "red"
+          },
+          {
+            "rect": [
+              90.0,
+              166.68,
+              196.2,
+              182.84
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 485 / P.5 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "Doc 485, p.5",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f061_doc77_recursion",
+      "from": 780,
+      "to": 792,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Same docket. Same case number. A different line.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/doc77_p1.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          36,
+          260,
+          595,
+          440
+        ],
+        "focusTo": [
+          20,
+          660,
+          360,
+          730
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              355.08,
+              337.06,
+              437.88,
+              348.22
+            ],
+            "color": "cyan"
+          },
+          {
+            "rect": [
+              36.0,
+              697.55,
+              330.68,
+              708.74
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "DOC 77 / PROVEN",
+        "caseNumber": "1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "PROPOSED SALE PRICE: $9,700,000",
+        "pageLabel": null,
+        "cameraDuration": 4.0
+      }
+    },
+    {
+      "id": "f062_release3",
+      "from": 792,
+      "to": 800,
+      "type": "graph",
+      "music": "RELEASE_ISLAND",
+      "voice": {
+        "speaker": "insider",
+        "text": "",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "whoPays",
+        "label": "UNPAID",
+        "caption": "WHO PAYS?"
+      }
+    },
+    {
+      "id": "f063_final_scheme",
+      "from": 800,
+      "to": 818,
+      "type": "graph",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "The money is still held. The shortfall is still open. The payer is still empty.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "graph": {
+        "kind": "whoPays",
+        "label": "UNPAID",
+        "caption": "WHO PAYS?"
+      }
+    },
+    {
+      "id": "f064_cfpb_final",
+      "from": 818,
+      "to": 832,
+      "type": "doc",
+      "music": "BED",
+      "voice": {
+        "speaker": "insider",
+        "text": "Sixty to ninety million. Still missing.",
+        "voice": "am_fenrir",
+        "speed": 1.04,
+        "silence_before": 0.0
+      },
+      "doc": {
+        "image": "documents/synapse-collapse/pages_full/cfpb_complaint_p9.png",
+        "nativeW": 1836,
+        "nativeH": 2376,
+        "focusFrom": [
+          60,
+          620,
+          570,
+          730
+        ],
+        "focusTo": [
+          120,
+          675,
+          470,
+          715
+        ],
+        "zoomFrom": 1.0,
+        "zoomTo": 1.05,
+        "highlights": [
+          {
+            "rect": [
+              166.92,
+              686.76,
+              443.04,
+              702.92
+            ],
+            "color": "red"
+          }
+        ],
+        "tag": "CFPB / PROVEN",
+        "caseNumber": "1:25-ap-01052-MB / 1:24-bk-10646-MB",
+        "plaque": null,
+        "plaqueColor": "cyan",
+        "inset": null,
+        "ocr": true,
+        "callout": "CFPB Complaint, \u00b650, p.9",
+        "pageLabel": null
+      }
+    },
+    {
+      "id": "f065_card_number2",
+      "from": 832,
+      "to": 840,
+      "type": "card",
+      "music": "SILENT",
+      "voice": {
+        "speaker": "system",
+        "text": "Sixty to ninety million. Missing.",
+        "voice": "af_bella",
+        "speed": 1.0,
+        "silence_before": 0.5,
+        "silence_after": 0.5
+      },
+      "card": {
+        "kind": "number",
+        "value": "$60,000,000\u2013$90,000,000",
+        "sub": "MISSING"
+      }
+    }
+  ]
+}

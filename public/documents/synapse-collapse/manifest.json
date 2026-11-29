@@ -32,7 +32,7 @@
       "document_status": "proven",
       "defense_response": false,
       "official_statement": false,
-      "notes": "First page of the Notice of Sale of Estate Property. Case number and document title are visible. Retrieved from the CourtListener RECAP archive (PACER case 1985783); Internet Archive mirror registered above. Used in frames 1 and 8."
+      "notes": "First page of the Notice of Sale of Estate Property. Case number and document title are visible. Page 1 also contains \"Proposed sale price: $9,700,000.00 plus additional consideration\" at bbox [36.0,697.55,131.0,708.74] (label) and [137.8,697.35,330.68,708.51] (value). This is a proposed sale price for substantially all assets, not total estate assets. Retrieved from the CourtListener RECAP archive; Internet Archive mirror registered above. Used in frames 1, 8:30 and 13:00."
     },
     {
       "id": "cfpb_complaint_shortfall",
@@ -95,14 +95,14 @@
       "document_status": "proven",
       "defense_response": false,
       "official_statement": false,
-      "notes": "DISCREPANCY: the requested phrase 'Evolve could not reconcile deposits to Synapse's proprietary ledger system' is not verbatim in the trustee report. The verified verbatim text on page 6 is: 'Evolve has reported that it has not yet completed sufficient reconciliation across all Banks to determine if there is a shortfall in the FBO funds it holds, the amount of the shortfall, the source of the shortfall or how many end users would be impacted by the shortfall.' The frame uses the first clause of that sentence. Authored by Jelena McWilliams, Chapter 11 Trustee; Kroll is the noticing/claims agent. | P2.1 v2: caption plaque removed from frame 5; highlight unchanged."
+      "notes": "Reconciliation line is Doc 268 p.6: \"Evolve has reported that it has not yet completed sufficient reconciliation across all Banks...\" (verified verbatim). The $265 million remaining trial balance line is Doc 254 p.10, not this document. Do not cite Doc 254 p.10 for reconciliation. The requested phrase \"Evolve could not reconcile deposits to Synapse's proprietary ledger system\" is a paraphrase; use the verified clause. $85 million is also in this report p.6 but is not voiced per brief."
     },
     {
       "id": "yotta_complaint_vs_evolve",
       "title": "Yotta Technologies Inc. v. Evolve Bancorp, Inc., et al. - Complaint",
       "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.436479/gov.uscourts.cand.436479.1.0.pdf",
       "source_type": "civil_complaint",
-      "case_number": "3:24-cv-06456-DMR (N.D. Cal.)",
+      "case_number": "4:24-cv-06456-DMR (N.D. Cal.)",
       "filed_date": "2024-09-13",
       "downloaded_at": "2026-11-28T23:14:00Z",
       "pages": 29,
@@ -114,7 +114,7 @@
       "document_status": "alleged",
       "defense_response": false,
       "official_statement": false,
-      "notes": "DISCREPANCY: this 29-page complaint alleges theft and a fraudulent scheme, but the '$75 million stolen' figure does not appear in it. It alleges 'brutal theft' and 'theft of end user funds' and cites over $13 million in improper fee debits. A later Yotta state-court suit (March 2026) alleges $80 million deprived. Used only as context for the defense-position frame; not displayed as a document."
+      "notes": "Footer is authoritative: Case 4:24-cv-06456-DMR, Document 1, filed 09/13/24. The caption reads Docket No. 3:24-cv-6456. The Evolve Motion to Dismiss is in 3:24-cv-06456-TLT. Do not conflate. The complaint alleges theft and a fraudulent scheme; the $75 million figure does not appear. Used only as alleged context; not displayed as a document in the teaser. For the full episode, display p.3 real line \"a brutal theft\" with case 4:24-cv-06456-DMR."
     },
     {
       "id": "evolve_denial",
@@ -142,7 +142,7 @@
       "document_status": "defense_response",
       "defense_response": true,
       "official_statement": "https://www.getevolved.com/media-release/evolve-bank-trust-statement-on-synapse-bankruptcy/",
-      "notes": "Frame 5 paper exhibit (P2.1): the plaque is now a paper-style excerpt from Evolve's Motion to Dismiss (p.11), with the case number 3:24-cv-06456-TLT and the defense position line 'Evolve denies theft.' retained on the paper. The excerpt is a real document line: 'Yotta does not come close to alleging fraud.'"
+      "notes": "Real defense line at p.11: \"Yotta does not come close to alleging fraud.\" Real ledger-responsibility line at p.10: \"Synapse was responsible for maintaining the accounting sub-deposit ledger...\" The phrase \"Evolve denies theft\" is not verbatim in this filing or in Evolve's official statement. Use the real line plus a plaque \"Evolve's position: denies the allegations\" (a position label, not document text). Case number from footer: 3:24-cv-06456-TLT."
     },
     {
       "id": "trustee_initial_status_report",
@@ -171,7 +171,7 @@
       "document_status": "proven",
       "defense_response": false,
       "official_statement": false,
-      "notes": "Primary official source for the $265 million figure used in the frame 6 verdict card. Context: the same report says Partner Banks held approximately $180 million in cash and the initial reconciliation reflected a shortfall of approximately $85 million; the $265 million is the remaining trial balance. The 'FROZEN' framing follows the brief. The 15th status report separately describes approximately $219 million frozen as of May 2024 and most of it later paid out."
+      "notes": "Primary source for $265 million: \"The remaining trial balance ... is approximately $265 million.\" Also contains \"a shortfall of approximately $85 million\" on p.10. $265M is remaining trial balance, not \"frozen\"; the 15th report separately describes approximately $219 million frozen as of May 2024, most later paid out. Do not label $265M as FROZEN. $85M not voiced per brief."
     },
     {
       "id": "trustee_15th_status_report",
@@ -190,23 +190,78 @@
       ],
       "highlight_bbox": [
         [
-          126.0,
-          95.0,
-          579.0,
-          111.0
+          360.36,
+          118.68,
+          576.12,
+          134.84
         ],
         [
           90.0,
-          118.68,
-          119.64,
-          134.84
+          142.68,
+          579.0,
+          158.84
+        ],
+        [
+          90.0,
+          166.68,
+          196.2,
+          182.84
         ]
       ],
       "highlight_text": "The Trustee is aware that many end users still have not received their expected amount of funds. As discussed in previous Reports, it appears that a shortfall between the amount of funds held at some Partner Banks and funds expected to be held based on the Synapse ledger existed prior to Synapse's bankruptcy.",
       "document_status": "proven",
       "defense_response": false,
       "official_statement": false,
-      "notes": "Frame 8 recursion, exact quote from trustee_15th_status_report (p.5). The highlighted sentence is a real document line; the voice 'The shortfall persists' comments on it and is not presented as a verbatim quote. Same 1400px panel width and 1.00->1.06 camera as frame 1."
+      "notes": "Frame 12:42 recursion. Marker is on the key clause (three rects) lines 60-62: \"a shortfall ... existed prior to Synapse's bankruptcy.\" The previous bbox covered line 59 plus a margin line number; corrected. Voice \"The shortfall persists\" is commentary, not a verbatim quote. Same 1400px panel width and 1.00->1.06 camera as frame 1."
+    },
+    {
+      "id": "cfpb_order_doc4",
+      "title": "Stipulated Final Judgment and Order (Doc 4)",
+      "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_synapse-fin-tech_stipulated-final-judgment-order_2025-09.pdf",
+      "source_type": "court_order",
+      "case_number": "1:25-ap-01052-MB (bankruptcy case 1:24-bk-10646-MB)",
+      "filed_date": "2025-09-12",
+      "downloaded_at": "2026-11-29T19:46:45Z",
+      "pages": 11,
+      "local_file": "public/documents/synapse-collapse/cfpb_stipulated_order_doc4.pdf",
+      "sha256": "b302c4b57492d3818edcc72514647d687cf50e69c9c1a2b615977dee5d93b6d3",
+      "highlight_pages": [
+        6,
+        7
+      ],
+      "highlight_bbox": [
+        [
+          291.99,
+          268.72,
+          409.7,
+          282.01
+        ],
+        [
+          515.8,
+          316.72,
+          542.78,
+          330.01
+        ]
+      ],
+      "highlight_bbox_p6": [
+        [
+          475.3,
+          581.49,
+          540.05,
+          594.77
+        ],
+        [
+          81.38,
+          605.49,
+          271.76,
+          618.77
+        ]
+      ],
+      "highlight_text": "$1.00 (One U.S. Dollar); Civil Penalty Fund; may not sell customer information, including names, addresses, telephone numbers, email addresses, social security numbers, other identifying information, or any data that enables access to a customer's account",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": true,
+      "notes": "Entered 09/12/25. p.7 para 18: civil money penalty in the amount of $1.00 (One U.S. Dollar), deemed an allowed general unsecured claim against the estate. p.7 para 19: penalty deposited in the Civil Penalty Fund. p.6 para 17: Debtor and Trustee may not sell customer information. This is a court order, not a consent order; title is 'Stipulated Final Judgment and Order'. Used at 9:05-9:30."
     }
   ],
   "legal_gate": {
@@ -214,7 +269,10 @@
       "shortfall of $60-$90 million - CFPB adversary complaint (proven)",
       "$265,000,000 frozen - CFPB action page and trustee status reports (proven)",
       "Evolve denies theft - Evolve motion to dismiss and official statement (defense_response)",
-      "Yotta's theft allegations - Yotta complaint (alleged)"
+      "Yotta's theft allegations - Yotta complaint (alleged)",
+      "CFPB $1 civil money penalty - Stipulated Final Judgment and Order, Doc 4, 1:25-ap-01052-MB (proven)",
+      "Evolve position - denies the allegations; real filing line \"Yotta does not come close to alleging fraud\", Doc 27 p.11, 3:24-cv-06456-TLT (defense_response)",
+      "Evolve ledger responsibility - \"Synapse was responsible for maintaining the accounting sub-deposit ledger\", Doc 27 p.10 (defense_response)"
     ],
     "ai_generated_people": false,
     "pdf_case_number_on_screen": true
@@ -222,11 +280,11 @@
   "figures": [
     {
       "value": "$265,000,000",
-      "label": "FROZEN",
+      "label": "REMAINING TRIAL BALANCE",
       "source_document_id": "trustee_initial_status_report",
       "quote": "The remaining trial balance ... is approximately $265 million.",
       "document_status": "proven",
-      "notes": "Used in frame 6. See source document notes for the trial-balance vs frozen nuance."
+      "notes": "Used in the 0:38 card as $265,000,000 REMAINING. The underlying line is \"The remaining trial balance ... is approximately $265 million.\" Do not label FROZEN; the 15th report describes approximately $219 million frozen as of May 2024, most later paid out."
     },
     {
       "value": "$60,000,000 - $90,000,000",
@@ -241,6 +299,30 @@
       "source_document_id": "bankruptcy_docket_cover",
       "quote": "1:24-bk-10646-MB",
       "document_status": "proven"
+    },
+    {
+      "value": "$85,000,000",
+      "label": "EARLY SHORTFALL ESTIMATE",
+      "source_document_id": "trustee_initial_status_report",
+      "quote": "As a result, the trial balances from the Fintech Partners and Synapse that served as inputs for the Initial Bank Reconciliation reflects a shortfall of approximately $85 million.",
+      "document_status": "proven",
+      "notes": "Also in Doc 268 p.6: 'an estimated shortfall of $85 million between the cash held in FBO Accounts among all Partner Banks and the Synapse trial balance.' Documented; not used in voice per brief."
+    },
+    {
+      "value": "$219,000,000",
+      "label": "FROZEN MAY 2024",
+      "source_document_id": "trustee_15th_status_report",
+      "quote": "In May 2024, Synapse Partner Banks reported that approximately $219 million held on behalf of Synapse end users had been frozen due to financial ledger reconciliation issues. ... the Partner Banks have paid to end users the vast majority of the $219 million that were frozen as of May 2024.",
+      "document_status": "proven",
+      "notes": "Documented in Doc 485 p.3-4. Most was later paid out. Not used in voice per brief."
+    },
+    {
+      "value": "$9,700,000",
+      "label": "PROPOSED SALE PRICE",
+      "source_document_id": "bankruptcy_docket_cover",
+      "quote": "Proposed sale price: $9,700,000.00 plus additional consideration.",
+      "document_status": "proven",
+      "notes": "Doc 77 p.1. Proposed sale price for substantially all assets, not total estate assets. Used at 8:30-8:50 and 13:00-13:12. ESTATE ASSETS column at 8:00 remains without a number."
     }
   ]
 }

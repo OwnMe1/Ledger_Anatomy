@@ -1,0 +1,1 @@
+Synapse didn't keep records of where the money was. The banks held it. The ledger didn't say whose it was.

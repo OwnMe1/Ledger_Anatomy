@@ -1,0 +1,1 @@
+The ledger didn't record ownership. It recorded the absence of it.

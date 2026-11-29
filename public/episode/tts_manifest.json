@@ -1,0 +1,616 @@
+{
+  "voice": "am_fenrir",
+  "speed": 1.04,
+  "scenes": [
+    {
+      "id": "f001_hook_docket",
+      "number": 1,
+      "file": "voice/f001_hook_docket.wav",
+      "voice_file": "voice/f001_hook_docket.txt",
+      "tts_text": "This is a bankruptcy docket.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f002_hook_cfpb",
+      "number": 2,
+      "file": "voice/f002_hook_cfpb.wav",
+      "voice_file": "voice/f002_hook_cfpb.txt",
+      "tts_text": "The CFPB says sixty to ninety million dollars are missing.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f003_card_status1",
+      "number": 3,
+      "file": "voice/f003_card_status1.wav",
+      "voice_file": "voice/f003_card_status1.txt",
+      "tts_text": "Ledger. Unreconciled.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    },
+    {
+      "id": "f004_sankey_hook",
+      "number": 4,
+      "file": "voice/f004_sankey_hook.wav",
+      "voice_file": "voice/f004_sankey_hook.txt",
+      "tts_text": "The banks held the money. The ledger said: not yours.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f005_defense",
+      "number": 5,
+      "file": "voice/f005_defense.wav",
+      "voice_file": "voice/f005_defense.txt",
+      "tts_text": "Evolve denies the allegations. The trustee says Evolve couldn't reconcile the ledger.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f006_card_number1",
+      "number": 6,
+      "file": "voice/f006_card_number1.wav",
+      "voice_file": "voice/f006_card_number1.txt",
+      "tts_text": "Two hundred sixty five million. Remaining.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    },
+    {
+      "id": "f007_cfpb_detail",
+      "number": 7,
+      "file": "voice/f007_cfpb_detail.wav",
+      "voice_file": "voice/f007_cfpb_detail.txt",
+      "tts_text": "The complaint is specific. Page nine. Paragraph fifty.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f008_numbergap",
+      "number": 8,
+      "file": "voice/f008_numbergap.wav",
+      "voice_file": "voice/f008_numbergap.txt",
+      "tts_text": "Two hundred sixty five million remaining. Sixty to ninety million gone. The numbers don't meet.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f009_block",
+      "number": 9,
+      "file": "voice/f009_block.wav",
+      "voice_file": "voice/f009_block.txt",
+      "tts_text": "Synapse didn't keep records of where the money was. The banks held it. The ledger didn't say whose it was.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f010_cfpb_again",
+      "number": 10,
+      "file": "voice/f010_cfpb_again.wav",
+      "voice_file": "voice/f010_cfpb_again.txt",
+      "tts_text": "This is the only number the regulator will commit to. Sixty to ninety. Missing.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f011_timeline1",
+      "number": 11,
+      "file": "voice/f011_timeline1.wav",
+      "voice_file": "voice/f011_timeline1.txt",
+      "tts_text": "Synapse is bankrupt. There is no one left to ask.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f012_yotta",
+      "number": 12,
+      "file": "voice/f012_yotta.wav",
+      "voice_file": "voice/f012_yotta.txt",
+      "tts_text": "Yotta sued Evolve. The complaint says the bank took the money. Evolve denies the allegations.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f013_card_docline1",
+      "number": 13,
+      "file": "voice/f013_card_docline1.wav",
+      "voice_file": "voice/f013_card_docline1.txt",
+      "tts_text": "Sixty to ninety million. Missing.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    },
+    {
+      "id": "f014_yotta_question",
+      "number": 14,
+      "file": "voice/f014_yotta_question.wav",
+      "voice_file": "voice/f014_yotta_question.txt",
+      "tts_text": "The bank held the money. The app says the bank took it. The bank says Synapse kept the ledger.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f015_scheme",
+      "number": 15,
+      "file": "voice/f015_scheme.wav",
+      "voice_file": "voice/f015_scheme.txt",
+      "tts_text": "Evolve held the charter. Synapse held the customers. When Synapse died, Evolve said: not our ledger.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f016_chapter11",
+      "number": 16,
+      "file": "voice/f016_chapter11.wav",
+      "voice_file": "voice/f016_chapter11.txt",
+      "tts_text": "Chapter eleven. The company is a shell. The ledger is all that's left.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f017_timeline2",
+      "number": 17,
+      "file": "voice/f017_timeline2.wav",
+      "voice_file": "voice/f017_timeline2.txt",
+      "tts_text": "The trustee filed a report. It says the ledger can't be read.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f018_trustee_intro",
+      "number": 18,
+      "file": "voice/f018_trustee_intro.wav",
+      "voice_file": "voice/f018_trustee_intro.txt",
+      "tts_text": "This is the document that changes the question.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f019_reconcile",
+      "number": 19,
+      "file": "voice/f019_reconcile.wav",
+      "voice_file": "voice/f019_reconcile.txt",
+      "tts_text": "The trustee asked Evolve to reconcile. Evolve couldn't.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f020_265",
+      "number": 20,
+      "file": "voice/f020_265.wav",
+      "voice_file": "voice/f020_265.txt",
+      "tts_text": "Two hundred sixty five million. Remaining trial balance.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f021_numbergap2",
+      "number": 21,
+      "file": "voice/f021_numbergap2.wav",
+      "voice_file": "voice/f021_numbergap2.txt",
+      "tts_text": "If two hundred sixty five million is the balance, where is the shortfall?",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f022_expertise",
+      "number": 22,
+      "file": "voice/f022_expertise.wav",
+      "voice_file": "voice/f022_expertise.txt",
+      "tts_text": "The report says the ledger is difficult to interpret without expertise.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f023_blackbox",
+      "number": 23,
+      "file": "voice/f023_blackbox.wav",
+      "voice_file": "voice/f023_blackbox.txt",
+      "tts_text": "Evolve held the deposits. Synapse held the ledger. The ledger was a black box.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f024_evolve_defense",
+      "number": 24,
+      "file": "voice/f024_evolve_defense.wav",
+      "voice_file": "voice/f024_evolve_defense.txt",
+      "tts_text": "Evolve denies the allegations. The trustee says Evolve hasn't reconciled. Both can be true.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f025_timeline3",
+      "number": 25,
+      "file": "voice/f025_timeline3.wav",
+      "voice_file": "voice/f025_timeline3.txt",
+      "tts_text": "Everyone who built the ledger is gone.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f026_number_static",
+      "number": 26,
+      "file": "voice/f026_number_static.wav",
+      "voice_file": "voice/f026_number_static.txt",
+      "tts_text": "The number doesn't move.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f027_sankey_shortfall",
+      "number": 27,
+      "file": "voice/f027_sankey_shortfall.wav",
+      "voice_file": "voice/f027_sankey_shortfall.txt",
+      "tts_text": "Two hundred sixty five million. Remaining. The shortfall doesn't shrink.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f028_cfpb_who",
+      "number": 28,
+      "file": "voice/f028_cfpb_who.wav",
+      "voice_file": "voice/f028_cfpb_who.txt",
+      "tts_text": "So the bank can't read the ledger. The regulator can't find the money. Who can?",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f030_evolve_ledger",
+      "number": 30,
+      "file": "voice/f030_evolve_ledger.wav",
+      "voice_file": "voice/f030_evolve_ledger.txt",
+      "tts_text": "Evolve's filing is specific. Synapse kept the ledger.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f031_scheme2",
+      "number": 31,
+      "file": "voice/f031_scheme2.wav",
+      "voice_file": "voice/f031_scheme2.txt",
+      "tts_text": "The charter was Evolve's. The customers were Synapse's. The ledger was nobody's.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f032_cfpb_noowner",
+      "number": 32,
+      "file": "voice/f032_cfpb_noowner.wav",
+      "voice_file": "voice/f032_cfpb_noowner.txt",
+      "tts_text": "Sixty to ninety million. Missing. No one owns the ledger.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f033_trustee_stable",
+      "number": 33,
+      "file": "voice/f033_trustee_stable.wav",
+      "voice_file": "voice/f033_trustee_stable.txt",
+      "tts_text": "The trustee's number is the only number that hasn't moved.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f034_card_status2",
+      "number": 34,
+      "file": "voice/f034_card_status2.wav",
+      "voice_file": "voice/f034_card_status2.txt",
+      "tts_text": "Ledger. Unreadable.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    },
+    {
+      "id": "f035_rebuttal_yotta",
+      "number": 35,
+      "file": "voice/f035_rebuttal_yotta.wav",
+      "voice_file": "voice/f035_rebuttal_yotta.txt",
+      "tts_text": "The app says the bank took the money.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f036_rebuttal_expertise",
+      "number": 36,
+      "file": "voice/f036_rebuttal_expertise.wav",
+      "voice_file": "voice/f036_rebuttal_expertise.txt",
+      "tts_text": "The report says the ledger couldn't be read without expertise.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f038_two_nodes",
+      "number": 38,
+      "file": "voice/f038_two_nodes.wav",
+      "voice_file": "voice/f038_two_nodes.txt",
+      "tts_text": "So the question was wrong.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f039_who_pays",
+      "number": 39,
+      "file": "voice/f039_who_pays.wav",
+      "voice_file": "voice/f039_who_pays.txt",
+      "tts_text": "Three candidates. One empty node.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f040_estate_sell",
+      "number": 40,
+      "file": "voice/f040_estate_sell.wav",
+      "voice_file": "voice/f040_estate_sell.txt",
+      "tts_text": "The estate is selling what's left.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f041_estate_gap",
+      "number": 41,
+      "file": "voice/f041_estate_gap.wav",
+      "voice_file": "voice/f041_estate_gap.txt",
+      "tts_text": "The estate is small. The hole is not.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f042_remaining",
+      "number": 42,
+      "file": "voice/f042_remaining.wav",
+      "voice_file": "voice/f042_remaining.txt",
+      "tts_text": "Remaining. Not recovered. Remaining.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f043_estate_page",
+      "number": 43,
+      "file": "voice/f043_estate_page.wav",
+      "voice_file": "voice/f043_estate_page.txt",
+      "tts_text": "Everything the company owned is on this page. The customers' money is not.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f044_timeline4",
+      "number": 44,
+      "file": "voice/f044_timeline4.wav",
+      "voice_file": "voice/f044_timeline4.txt",
+      "tts_text": "The timeline stops here. There is no next event.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f045_cfpb_order",
+      "number": 45,
+      "file": "voice/f045_cfpb_order.wav",
+      "voice_file": "voice/f045_cfpb_order.txt",
+      "tts_text": "The CFPB settled. The penalty is one dollar. One dollar. To the Civil Penalty Fund. The order doesn't pay the customers.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f046_unpaid",
+      "number": 46,
+      "file": "voice/f046_unpaid.wav",
+      "voice_file": "voice/f046_unpaid.txt",
+      "tts_text": "The penalty is one dollar. The loss is still unpaid.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f047_estate_not_customers",
+      "number": 47,
+      "file": "voice/f047_estate_not_customers.wav",
+      "voice_file": "voice/f047_estate_not_customers.txt",
+      "tts_text": "The estate is what's left. The estate is not the customers.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f048_265_still",
+      "number": 48,
+      "file": "voice/f048_265_still.wav",
+      "voice_file": "voice/f048_265_still.txt",
+      "tts_text": "Two hundred sixty five million. Still remaining.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f049_sankey_full",
+      "number": 49,
+      "file": "voice/f049_sankey_full.wav",
+      "voice_file": "voice/f049_sankey_full.txt",
+      "tts_text": "The money hasn't moved. The shortfall is open. The payer is empty.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f050_yotta_sued",
+      "number": 50,
+      "file": "voice/f050_yotta_sued.wav",
+      "voice_file": "voice/f050_yotta_sued.txt",
+      "tts_text": "The app sued the bank. The bank denies the allegations.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f052_trustee_case",
+      "number": 52,
+      "file": "voice/f052_trustee_case.wav",
+      "voice_file": "voice/f052_trustee_case.txt",
+      "tts_text": "The trustee says Evolve couldn't reconcile. That is the whole case.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f053_timeline5",
+      "number": 53,
+      "file": "voice/f053_timeline5.wav",
+      "voice_file": "voice/f053_timeline5.txt",
+      "tts_text": "The timeline ends here.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f054_number_no_move",
+      "number": 54,
+      "file": "voice/f054_number_no_move.wav",
+      "voice_file": "voice/f054_number_no_move.txt",
+      "tts_text": "The number doesn't move. The payer doesn't exist.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f055_ledger_prove",
+      "number": 55,
+      "file": "voice/f055_ledger_prove.wav",
+      "voice_file": "voice/f055_ledger_prove.txt",
+      "tts_text": "The ledger was supposed to prove whose money it was.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f056_proved_opposite",
+      "number": 56,
+      "file": "voice/f056_proved_opposite.wav",
+      "voice_file": "voice/f056_proved_opposite.txt",
+      "tts_text": "It proved the opposite.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f057_sankey_absence",
+      "number": 57,
+      "file": "voice/f057_sankey_absence.wav",
+      "voice_file": "voice/f057_sankey_absence.txt",
+      "tts_text": "The ledger didn't record ownership. It recorded the absence of it.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f058_haymaker",
+      "number": 58,
+      "file": "voice/f058_haymaker.wav",
+      "voice_file": "voice/f058_haymaker.txt",
+      "tts_text": "The ledger was the crime.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f059_card_verdict",
+      "number": 59,
+      "file": "voice/f059_card_verdict.wav",
+      "voice_file": "voice/f059_card_verdict.txt",
+      "tts_text": "The ledger. Was the crime.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    },
+    {
+      "id": "f060_doc485",
+      "number": 60,
+      "file": "voice/f060_doc485.wav",
+      "voice_file": "voice/f060_doc485.txt",
+      "tts_text": "The shortfall persists.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f061_doc77_recursion",
+      "number": 61,
+      "file": "voice/f061_doc77_recursion.wav",
+      "voice_file": "voice/f061_doc77_recursion.txt",
+      "tts_text": "Same docket. Same case number. A different line.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f063_final_scheme",
+      "number": 63,
+      "file": "voice/f063_final_scheme.wav",
+      "voice_file": "voice/f063_final_scheme.txt",
+      "tts_text": "The money is still held. The shortfall is still open. The payer is still empty.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f064_cfpb_final",
+      "number": 64,
+      "file": "voice/f064_cfpb_final.wav",
+      "voice_file": "voice/f064_cfpb_final.txt",
+      "tts_text": "Sixty to ninety million. Still missing.",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f065_card_number2",
+      "number": 65,
+      "file": "voice/f065_card_number2.wav",
+      "voice_file": "voice/f065_card_number2.txt",
+      "tts_text": "Sixty to ninety million. Missing.",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.5
+    }
+  ]
+}

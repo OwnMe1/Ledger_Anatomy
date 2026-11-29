@@ -1,0 +1,666 @@
+{
+  "total": 65,
+  "counts": {
+    "exact": 63,
+    "substitute": 2,
+    "missing": 0
+  },
+  "substitute_pct": 3.08,
+  "missing_pct": 0.0,
+  "thresholds": {
+    "substitute_block_pct": 20,
+    "missing_block_pct": 5
+  },
+  "frames": [
+    {
+      "id": "f001_hook_docket",
+      "timecode": "0:00\u20130:06",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "RECAP / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f002_hook_cfpb",
+      "timecode": "0:06\u20130:14",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f003_card_status1",
+      "timecode": "0:14\u20130:20",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "status",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f004_sankey_hook",
+      "timecode": "0:20\u20130:30",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "sankey / hook",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f005_defense",
+      "timecode": "0:30\u20130:38",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.6 / PROVEN / 1:24-bk-10646-MB + DOC 27 / P.11 / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f006_card_number1",
+      "timecode": "0:38\u20130:45",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "number",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f007_cfpb_detail",
+      "timecode": "0:45\u20131:00",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f008_numbergap",
+      "timecode": "1:00\u20131:12",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "numberGap",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f009_block",
+      "timecode": "1:12\u20131:24",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "block / synapse",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f010_cfpb_again",
+      "timecode": "1:24\u20131:40",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f011_timeline1",
+      "timecode": "1:40\u20131:55",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "timeline / origin",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f012_yotta",
+      "timecode": "1:55\u20132:16",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "YOTTA COMPLAINT / ALLEGED / 4:24-cv-06456-DMR + DOC 27 / P.11 / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f013_card_docline1",
+      "timecode": "2:16\u20132:20",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "docline",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f014_yotta_question",
+      "timecode": "2:20\u20132:38",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "YOTTA COMPLAINT / ALLEGED / 4:24-cv-06456-DMR + DOC 27 / P.10 / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f015_scheme",
+      "timecode": "2:38\u20132:54",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "block / charter",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f016_chapter11",
+      "timecode": "2:54\u20133:09",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f017_timeline2",
+      "timecode": "3:09\u20133:18",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "timeline / trustee",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f018_trustee_intro",
+      "timecode": "3:18\u20133:30",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.6 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f019_reconcile",
+      "timecode": "3:30\u20133:45",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.6 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f020_265",
+      "timecode": "3:45\u20134:00",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f021_numbergap2",
+      "timecode": "4:00\u20134:12",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "numberGap",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f022_expertise",
+      "timecode": "4:12\u20134:24",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.7 / PROVEN / 1:24-bk-10646-MB",
+      "status": "substitute",
+      "music": "BED",
+      "note": "Requested Doc 254/268 line on difficulty interpreting without expertise; delivered verified Doc 268 p.7 line on reconciliation requiring technical expertise; voice paraphrases the verified line."
+    },
+    {
+      "id": "f023_blackbox",
+      "timecode": "4:24\u20134:36",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "block / blackbox",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f024_evolve_defense",
+      "timecode": "4:36\u20134:48",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 27 / P.11 / DEFENSE / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f025_timeline3",
+      "timecode": "4:48\u20135:00",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "timeline / gone",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f026_number_static",
+      "timecode": "5:00\u20135:12",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f027_sankey_shortfall",
+      "timecode": "5:12\u20135:24",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "sankey / full",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f028_cfpb_who",
+      "timecode": "5:24\u20135:36",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f029_release1",
+      "timecode": "5:36\u20135:50",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "RELEASE_ISLAND",
+      "note": ""
+    },
+    {
+      "id": "f030_evolve_ledger",
+      "timecode": "5:50\u20136:05",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 27 / P.10 / DEFENSE / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f031_scheme2",
+      "timecode": "6:05\u20136:20",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "block / charter",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f032_cfpb_noowner",
+      "timecode": "6:20\u20136:35",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f033_trustee_stable",
+      "timecode": "6:35\u20136:56",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f034_card_status2",
+      "timecode": "6:56\u20137:00",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "status",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f035_rebuttal_yotta",
+      "timecode": "7:00\u20137:10",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "YOTTA COMPLAINT / ALLEGED / 4:24-cv-06456-DMR + DOC 27 / P.11 / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f036_rebuttal_expertise",
+      "timecode": "7:10\u20137:18",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.7 / PROVEN / 1:24-bk-10646-MB",
+      "status": "substitute",
+      "music": "SILENT",
+      "note": "Requested Doc 254/268 line on difficulty interpreting without expertise; delivered verified Doc 268 p.7 line on reconciliation requiring technical expertise; voice paraphrases the verified line."
+    },
+    {
+      "id": "f037_release2",
+      "timecode": "7:18\u20137:25",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.7 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "RELEASE_ISLAND",
+      "note": ""
+    },
+    {
+      "id": "f038_two_nodes",
+      "timecode": "7:25\u20137:30",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "block / twoNodes",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f039_who_pays",
+      "timecode": "7:30\u20137:45",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "whoPays",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f040_estate_sell",
+      "timecode": "7:45\u20138:00",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f041_estate_gap",
+      "timecode": "8:00\u20138:15",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "estateGap",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f042_remaining",
+      "timecode": "8:15\u20138:30",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f043_estate_page",
+      "timecode": "8:30\u20138:50",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f044_timeline4",
+      "timecode": "8:50\u20139:05",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "timeline / sale",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f045_cfpb_order",
+      "timecode": "9:05\u20139:30",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB ORDER / PROVEN / 1:25-ap-01052-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": "Blocker resolved: CFPB Stipulated Final Judgment and Order, Doc 4, p.7, filed 09/12/25. $1.00 penalty and Civil Penalty Fund highlighted."
+    },
+    {
+      "id": "f046_unpaid",
+      "timecode": "9:30\u20139:45",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "whoPays",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f047_estate_not_customers",
+      "timecode": "9:45\u201310:00",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f048_265_still",
+      "timecode": "10:00\u201310:15",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f049_sankey_full",
+      "timecode": "10:15\u201310:33",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "sankey / full",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f050_yotta_sued",
+      "timecode": "10:33\u201310:48",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "YOTTA COMPLAINT / ALLEGED / 4:24-cv-06456-DMR + DOC 27 / P.11 / 3:24-cv-06456-TLT",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f051_flash",
+      "timecode": "10:48\u201310:50",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "flash",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f052_trustee_case",
+      "timecode": "10:50\u201311:05",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 268 / P.6 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f053_timeline5",
+      "timecode": "11:05\u201311:15",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "timeline / sale",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f054_number_no_move",
+      "timecode": "11:15\u201311:30",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f055_ledger_prove",
+      "timecode": "11:30\u201311:42",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 254 / P.10 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f056_proved_opposite",
+      "timecode": "11:42\u201311:54",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f057_sankey_absence",
+      "timecode": "11:54\u201312:10",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "sankey / absence",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f058_haymaker",
+      "timecode": "12:10\u201312:30",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f059_card_verdict",
+      "timecode": "12:30\u201312:35",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "verdict",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    },
+    {
+      "id": "f060_doc485",
+      "timecode": "12:35\u201313:00",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 485 / P.5 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f061_doc77_recursion",
+      "timecode": "13:00\u201313:12",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "DOC 77 / PROVEN / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": "Doc 77 has no \"shortfall persists\" line; delivered real proposed sale price line $9,700,000 plus additional consideration. Voice commentary supported by Doc 485."
+    },
+    {
+      "id": "f062_release3",
+      "timecode": "13:12\u201313:20",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "whoPays",
+      "status": "exact",
+      "music": "RELEASE_ISLAND",
+      "note": ""
+    },
+    {
+      "id": "f063_final_scheme",
+      "timecode": "13:20\u201313:38",
+      "requested_type": "graph",
+      "delivered_type": "graph",
+      "source": "whoPays",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f064_cfpb_final",
+      "timecode": "13:38\u201313:52",
+      "requested_type": "doc",
+      "delivered_type": "doc",
+      "source": "CFPB / PROVEN / 1:25-ap-01052-MB / 1:24-bk-10646-MB",
+      "status": "exact",
+      "music": "BED",
+      "note": ""
+    },
+    {
+      "id": "f065_card_number2",
+      "timecode": "13:52\u201314:00",
+      "requested_type": "card",
+      "delivered_type": "card",
+      "source": "number",
+      "status": "exact",
+      "music": "SILENT",
+      "note": ""
+    }
+  ]
+}

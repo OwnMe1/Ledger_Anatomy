@@ -20,3 +20,6 @@ voice_tests_v5/
 tmp_voice_test_v4/
 public/audio/teaser_mix_raw_v2.wav
 public/scenes/processed_v2/
+
+# Generated episode master (rendered in GitHub Actions)
+public/audio/episode_final.wav

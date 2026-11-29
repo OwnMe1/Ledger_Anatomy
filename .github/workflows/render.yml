@@ -1,0 +1,63 @@
+name: Render Synapse / Ledger Collapse
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'src/forensic/episode/**'
+      - 'public/episode/**'
+      - 'public/documents/synapse-collapse/**'
+      - 'public/audio_bank/**'
+      - 'scripts/build_episode_audio.py'
+      - '.github/workflows/render.yml'
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: 'npm'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install JS deps
+        run: npm ci
+
+      - name: Install audio deps
+        run: python -m pip install --upgrade pip numpy soundfile scipy pyloudnorm
+
+      - name: Verify ffmpeg
+        run: ffmpeg -version | head -1
+
+      - name: Typecheck
+        run: npx tsc --noEmit
+
+      - name: Legal lexical gate
+        run: python scripts/legal_check.py public/episode/voice/*.txt --out out/legal_check_episode.txt
+
+      - name: Build episode audio
+        run: python scripts/build_episode_audio.py
+
+      - name: Render full episode
+        run: npx remotion render EpisodeSynapse out/episode_synapse.mp4 --gl=swangle --concurrency=4 --codec=h264 --crf=18
+
+      - name: Upload episode
+        uses: actions/upload-artifact@v4
+        with:
+          name: synapse-ledger-collapse
+          path: |
+            out/episode_synapse.mp4
+            public/audio/episode_final.wav
+            out/episode/audio_report.json
+            out/episode/voice_timeline.json
+            out/legal_check_episode.txt
+            reports/synapse/**
+          if-no-files-found: error
