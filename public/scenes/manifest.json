@@ -1,0 +1,78 @@
+{
+  "voice": "am_fenrir",
+  "speed": 1.04,
+  "scenes": [
+    {
+      "id": "f1_docket",
+      "number": 1,
+      "voice_file": "voice/f1_docket.txt",
+      "file": "f1_docket.wav",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f2_cfpb",
+      "number": 2,
+      "voice_file": "voice/f2_cfpb.txt",
+      "file": "f2_cfpb.wav",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f3_card",
+      "number": 3,
+      "voice_file": "voice/f3_card.txt",
+      "file": "f3_card.wav",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f4_sankey",
+      "number": 4,
+      "voice_file": "voice/f4_sankey.txt",
+      "file": "f4_sankey.wav",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f5_evolve",
+      "number": 5,
+      "voice_file": "voice/f5_evolve.txt",
+      "file": "f5_evolve.wav",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f6_card",
+      "number": 6,
+      "voice_file": "voice/f6_card.txt",
+      "file": "f6_card.wav",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f7_card",
+      "number": 7,
+      "voice_file": "voice/f7_card.txt",
+      "file": "f7_card.wav",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "silence_before": 0.0
+    },
+    {
+      "id": "f8_echo",
+      "number": 8,
+      "voice_file": "voice/f8_echo.txt",
+      "file": "f8_echo.wav",
+      "voice": "am_fenrir",
+      "speed": 1.04,
+      "silence_before": 0.0
+    }
+  ]
+}

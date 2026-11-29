@@ -1,0 +1,83 @@
+{
+  "fps": 30,
+  "durationInFrames": 810,
+  "durationSeconds": 27.0,
+  "scenes": [
+    {
+      "id": "f1_docket",
+      "start": 0.0,
+      "end": 3.4,
+      "startFrame": 0,
+      "endFrame": 102,
+      "speechStart": 0.35,
+      "speechDuration": 1.384
+    },
+    {
+      "id": "f2_cfpb",
+      "start": 3.4,
+      "end": 7.7,
+      "startFrame": 102,
+      "endFrame": 231,
+      "speechStart": 3.65,
+      "speechDuration": 3.58
+    },
+    {
+      "id": "f3_card",
+      "start": 7.7,
+      "end": 10.9,
+      "startFrame": 231,
+      "endFrame": 327,
+      "speechStart": 8.2,
+      "speechDuration": 1.551
+    },
+    {
+      "id": "f4_sankey",
+      "start": 10.9,
+      "end": 14.6,
+      "startFrame": 327,
+      "endFrame": 438,
+      "speechStart": 11.05,
+      "speechDuration": 2.755
+    },
+    {
+      "id": "f5_evolve",
+      "start": 14.6,
+      "end": 18.5,
+      "startFrame": 438,
+      "endFrame": 555,
+      "speechStart": 14.8,
+      "speechDuration": 3.253
+    },
+    {
+      "id": "f6_card",
+      "start": 18.5,
+      "end": 22.3,
+      "startFrame": 555,
+      "endFrame": 669,
+      "speechStart": 19.0,
+      "speechDuration": 2.548
+    },
+    {
+      "id": "f7_card",
+      "start": 22.3,
+      "end": 25.5,
+      "startFrame": 669,
+      "endFrame": 765,
+      "speechStart": 22.8,
+      "speechDuration": 1.403
+    },
+    {
+      "id": "f8_echo",
+      "start": 25.5,
+      "end": 27.0,
+      "startFrame": 765,
+      "endFrame": 810,
+      "speechStart": 25.6,
+      "speechDuration": 1.15
+    }
+  ],
+  "audio": {
+    "file": "audio/teaser_final_v2.wav",
+    "targetLufs": -15
+  }
+}

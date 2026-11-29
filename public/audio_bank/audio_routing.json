@@ -1,0 +1,155 @@
+{
+  "schema": "ledger-anatomy-audio-routing/v4",
+  "provenance": "Full Gemini handoff JSON (5 branches, loop_start/loop_end/crossfade) was not present in the workspace or mission message. The ledger branch is carried forward from the v3 config with the five v4 edits; metric/algorithm/interface/regulatory are structural placeholders marked needs_gemini_handoff. Replace with the exact handoff before the full episode.",
+  "defect_type": "ledger",
+  "sample_rate": 48000,
+  "music_base_lufs": -20.0,
+  "sidechain": {
+    "source": "voice_bus",
+    "threshold_db": -28.0,
+    "ratio": 3.5,
+    "attack_ms": 40.0,
+    "release_ms": 650.0,
+    "lookahead_ms": 10.0,
+    "max_gr_db": -7.5
+  },
+  "track_chain": {
+    "highpass_hz": 62.0,
+    "highpass_poles": 4,
+    "eq": [
+      {
+        "freq_hz": 1850.0,
+        "q": 1.3,
+        "gain_db": -4.0
+      },
+      {
+        "freq_hz": 320.0,
+        "q": 1.5,
+        "gain_db": -2.0
+      },
+      {
+        "freq_hz": 76.0,
+        "q": 2.2,
+        "gain_db": 2.5
+      }
+    ],
+    "highpass_note": "Cutoff 62 Hz, 4th order (two cascaded 2nd-order stages). Adds a +2.5 dB peak at 76 Hz (Q 2.2)."
+  },
+  "master": {
+    "highpass_hz": 25.0,
+    "highpass_poles": 2,
+    "lufs": -15.5,
+    "true_peak_db": -1.4,
+    "lra": 7.0,
+    "mode": "two_pass"
+  },
+  "sources": {
+    "3": {
+      "file": "public/audio_bank/library/nxtlvl_snds-dark-cinematic-drone-deep-bass-ambient-456038.mp3",
+      "title": "Dark Cinematic Drone - Deep Bass Ambient",
+      "artist": "nxtlvl_snds",
+      "source": "Pixabay",
+      "license": "Pixabay Content License",
+      "certificate": "public/audio_bank/certificates/ambient-dark-cinematic-drone-deep-bass-ambient-456038-license.txt",
+      "role": "hook / act_3"
+    },
+    "4": {
+      "file": "public/audio_bank/library/nxtlvl_snds-investigative-ambient-pulse-forensic-noir-cinematic-drone-456034.mp3",
+      "title": "Investigative Ambient Pulse - Forensic Noir Cinematic Drone",
+      "artist": "nxtlvl_snds",
+      "source": "Pixabay",
+      "license": "Pixabay Content License",
+      "certificate": "public/audio_bank/certificates/low-drones-investigative-ambient-pulse-forensic-noir-cinematic-drone-456034-license.txt",
+      "role": "unused in ledger test"
+    },
+    "5": {
+      "file": "public/audio_bank/library/nxtlvl_snds-minimalist-tension-amp-deep-bass-true-crime-background-music-456037.mp3",
+      "title": "Minimalist Tension & Deep Bass True Crime Background Music",
+      "artist": "nxtlvl_snds",
+      "source": "Pixabay",
+      "license": "Pixabay Content License",
+      "certificate": "public/audio_bank/certificates/high-drones-minimalist-tension-amp-deep-bass-true-crime-background-music-456037-license.txt",
+      "role": "act_1_2"
+    },
+    "6": {
+      "file": "public/audio_bank/library/Patrick Patrikios - Voices.mp3",
+      "title": "Voices",
+      "artist": "Patrick Patrikios",
+      "source": "unverified",
+      "license": "removed from routing; original license unverified",
+      "certificate": null,
+      "role": "removed (was release; replaced by source 5 primary / source 3 fallback)",
+      "extra_mid_cut": true,
+      "status": "removed_v4"
+    }
+  },
+  "routing": {
+    "ledger": {
+      "hook": {
+        "source": "3",
+        "loop_start_s": 17.5,
+        "loop_end_s": 32.5,
+        "crossfade_s": 0.0,
+        "slot_start_s": 0.0,
+        "slot_end_s": 15.0,
+        "fade_in_s": 0.2,
+        "fade_out_s": 1.0
+      },
+      "act_1_2": {
+        "source": "5",
+        "loop_start_s": 32.0,
+        "loop_end_s": 212.0,
+        "crossfade_s": 2.0,
+        "slot_start_s": 15.0,
+        "slot_end_s": 40.0,
+        "fade_in_s": 0.5
+      },
+      "act_3": {
+        "source": "3",
+        "loop_start_s": 18.0,
+        "loop_end_s": 172.0,
+        "crossfade_s": 2.0,
+        "slot_start_s": 40.0,
+        "slot_end_s": 55.0,
+        "fade_out_s": 0.5
+      },
+      "release": {
+        "primary": {
+          "source": "5",
+          "loop_start_s": 225.0,
+          "loop_end_s": 232.0,
+          "lowpass_hz": 450.0,
+          "lowpass_order": 2
+        },
+        "fallback": {
+          "source": "3",
+          "loop_start_s": 0.0,
+          "loop_end_s": 7.0,
+          "lowpass_hz": 450.0,
+          "lowpass_order": 2
+        },
+        "slot_start_s": 55.0,
+        "slot_end_s": 60.0,
+        "fade_in_s": 0.2,
+        "fade_out_s": 0.5
+      }
+    },
+    "metric": {
+      "status": "needs_gemini_handoff"
+    },
+    "algorithm": {
+      "status": "needs_gemini_handoff",
+      "extra_duck_segment": {
+        "start_s": 66.0,
+        "end_s": 128.0,
+        "gain_db": -1.5
+      }
+    },
+    "interface": {
+      "status": "needs_gemini_handoff"
+    },
+    "regulatory": {
+      "status": "needs_gemini_handoff"
+    }
+  }
+}

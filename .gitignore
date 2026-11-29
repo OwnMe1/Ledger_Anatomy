@@ -7,3 +7,16 @@ __pycache__/
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Local tooling / research caches (not part of the deliverable)
+.venv-doc/
+public/documents/synapse-collapse/raw/
+public/audio/teaser_mix_raw.wav
+public/scenes/processed/
+voice_tests/
+voice_tests_v2/
+voice_tests_v3/
+voice_tests_v5/
+tmp_voice_test_v4/
+public/audio/teaser_mix_raw_v2.wav
+public/scenes/processed_v2/

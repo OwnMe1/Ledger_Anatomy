@@ -1,0 +1,246 @@
+{
+  "channel": "Ledger Anatomy",
+  "slug": "synapse-collapse",
+  "case_number": "1:24-bk-10646-MB",
+  "court": "United States Bankruptcy Court, Central District of California, San Fernando Valley Division",
+  "generated_at": "2026-11-28T23:30:51Z",
+  "documents": [
+    {
+      "id": "bankruptcy_docket_cover",
+      "title": "Notice of Sale of Estate Property",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.77.0.pdf",
+      "mirror_url": "https://archive.org/download/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.77.0.pdf",
+      "source_type": "court_docket",
+      "case_number": "1:24-bk-10646-MB",
+      "filed_date": "2024-04-29",
+      "downloaded_at": "2026-11-28T23:16:00Z",
+      "pages": 24,
+      "local_file": "public/documents/synapse-collapse/bankruptcy_docket_cover.pdf",
+      "sha256": "ea4a505ad2414fcf0baaa82846055df098a489f5cc5bc9de47a03a2705b9098c",
+      "highlight_pages": [
+        1
+      ],
+      "highlight_bbox": [
+        [
+          355.08,
+          337.06,
+          437.88,
+          348.22
+        ]
+      ],
+      "highlight_text": "1:24-bk-10646-MB",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "First page of the Notice of Sale of Estate Property. Case number and document title are visible. Retrieved from the CourtListener RECAP archive (PACER case 1985783); Internet Archive mirror registered above. Used in frames 1 and 8."
+    },
+    {
+      "id": "cfpb_complaint_shortfall",
+      "title": "Consumer Financial Protection Bureau v. Synapse Financial Technologies, Inc. - Adversary Proceeding Complaint",
+      "source_url": "https://files.consumerfinance.gov/f/documents/cfpb_synapse-financial-technologies_complaint_2025-08.pdf",
+      "source_type": "regulator_complaint",
+      "case_number": "1:25-ap-01052-MB (bankruptcy case 1:24-bk-10646-MB)",
+      "filed_date": "2025-08-21",
+      "downloaded_at": "2026-11-28T23:13:00Z",
+      "pages": 13,
+      "local_file": "public/documents/synapse-collapse/cfpb_complaint_shortfall.pdf",
+      "sha256": "c56185136c7bdf42590b999b29326b2f35139827fcebe7bc85d27f6078638e66",
+      "highlight_pages": [
+        9
+      ],
+      "highlight_bbox": [
+        [
+          166.92,
+          686.76,
+          443.04,
+          702.92
+        ]
+      ],
+      "highlight_text": "The Trustee has estimated this shortfall of End User funds is between $60 and $90 million.",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "DISCREPANCY: the requested phrase 'shortfall of between $60 and $90 million' is not verbatim in the PDF. The complaint, paragraph 50, page 9, reads: 'The Trustee has estimated this shortfall of End User funds is between $60 and $90 million.' The frame and voice use the verified $60-$90 million range. Source page: https://www.consumerfinance.gov/enforcement/actions/synapse-financial-technologies-inc/ | P2.1 v2: caption plaque removed from frame 2; highlight unchanged."
+    },
+    {
+      "id": "trustee_report_reconcile",
+      "title": "Chapter 11 Trustee's Status Report (Doc 268)",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.268.0.pdf",
+      "mirror_url": "https://archive.org/download/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.268.0.pdf",
+      "source_type": "trustee_report",
+      "case_number": "1:24-bk-10646-MB",
+      "filed_date": "2024-06-13",
+      "downloaded_at": "2026-11-28T23:16:00Z",
+      "pages": 20,
+      "local_file": "public/documents/synapse-collapse/trustee_report_reconcile.pdf",
+      "sha256": "85968c4fcb28f67608804a703e929e97570ddde8874d0441ccfd19e007cf9e8b",
+      "highlight_pages": [
+        6
+      ],
+      "highlight_bbox": [
+        [
+          162.0,
+          600.0,
+          579.0,
+          614.71
+        ],
+        [
+          162.0,
+          624.47,
+          192.0,
+          637.75
+        ]
+      ],
+      "highlight_text": "Evolve has reported that it has not yet completed sufficient reconciliation across all Banks",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "DISCREPANCY: the requested phrase 'Evolve could not reconcile deposits to Synapse's proprietary ledger system' is not verbatim in the trustee report. The verified verbatim text on page 6 is: 'Evolve has reported that it has not yet completed sufficient reconciliation across all Banks to determine if there is a shortfall in the FBO funds it holds, the amount of the shortfall, the source of the shortfall or how many end users would be impacted by the shortfall.' The frame uses the first clause of that sentence. Authored by Jelena McWilliams, Chapter 11 Trustee; Kroll is the noticing/claims agent. | P2.1 v2: caption plaque removed from frame 5; highlight unchanged."
+    },
+    {
+      "id": "yotta_complaint_vs_evolve",
+      "title": "Yotta Technologies Inc. v. Evolve Bancorp, Inc., et al. - Complaint",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.436479/gov.uscourts.cand.436479.1.0.pdf",
+      "source_type": "civil_complaint",
+      "case_number": "3:24-cv-06456-DMR (N.D. Cal.)",
+      "filed_date": "2024-09-13",
+      "downloaded_at": "2026-11-28T23:14:00Z",
+      "pages": 29,
+      "local_file": "public/documents/synapse-collapse/yotta_complaint_vs_evolve.pdf",
+      "sha256": "093faa8c7615f4244584bb3e2edf102d4f1a8fb2e3f52617b52b004589939e55",
+      "highlight_pages": [],
+      "highlight_bbox": [],
+      "highlight_text": "",
+      "document_status": "alleged",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "DISCREPANCY: this 29-page complaint alleges theft and a fraudulent scheme, but the '$75 million stolen' figure does not appear in it. It alleges 'brutal theft' and 'theft of end user funds' and cites over $13 million in improper fee debits. A later Yotta state-court suit (March 2026) alleges $80 million deprived. Used only as context for the defense-position frame; not displayed as a document."
+    },
+    {
+      "id": "evolve_denial",
+      "title": "Evolve Bank & Trust's Notice of Motion and Motion to Dismiss",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.436479/gov.uscourts.cand.436479.27.0.pdf",
+      "source_type": "court_filing",
+      "case_number": "3:24-cv-06456-TLT (N.D. Cal.)",
+      "filed_date": "2024-12-09",
+      "downloaded_at": "2026-11-28T23:15:00Z",
+      "pages": 33,
+      "local_file": "public/documents/synapse-collapse/evolve_denial.pdf",
+      "sha256": "e0aa74e9080a1fd0206b824f210a6621ee81355068e1ce9462a53fc12477e766",
+      "highlight_pages": [
+        11
+      ],
+      "highlight_bbox": [
+        [
+          104.39,
+          353.15,
+          311.4,
+          366.43
+        ]
+      ],
+      "highlight_text": "Yotta does not come close to alleging fraud.",
+      "document_status": "defense_response",
+      "defense_response": true,
+      "official_statement": "https://www.getevolved.com/media-release/evolve-bank-trust-statement-on-synapse-bankruptcy/",
+      "notes": "Frame 5 paper exhibit (P2.1): the plaque is now a paper-style excerpt from Evolve's Motion to Dismiss (p.11), with the case number 3:24-cv-06456-TLT and the defense position line 'Evolve denies theft.' retained on the paper. The excerpt is a real document line: 'Yotta does not come close to alleging fraud.'"
+    },
+    {
+      "id": "trustee_initial_status_report",
+      "title": "Amended Chapter 11 Trustee's Initial Status Report (Doc 254)",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.254.0.pdf",
+      "mirror_url": "https://archive.org/download/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.254.0.pdf",
+      "source_type": "trustee_report",
+      "case_number": "1:24-bk-10646-MB",
+      "filed_date": "2024-06-07",
+      "downloaded_at": "2026-11-28T23:16:00Z",
+      "pages": 23,
+      "local_file": "public/documents/synapse-collapse/trustee_initial_status_report.pdf",
+      "sha256": "3cc3b6ad5cd43844bd29f0b5567974f0d3b533fd2d92eed45aacfb90e283b4ed",
+      "highlight_pages": [
+        10
+      ],
+      "highlight_bbox": [
+        [
+          411.36,
+          598.68,
+          545.4,
+          614.84
+        ]
+      ],
+      "highlight_text": "The remaining trial balance, after distributions made by certain Partner Banks prior to the appointment of the Trustee on May 24, 2024, is approximately $265 million.",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "Primary official source for the $265 million figure used in the frame 6 verdict card. Context: the same report says Partner Banks held approximately $180 million in cash and the initial reconciliation reflected a shortfall of approximately $85 million; the $265 million is the remaining trial balance. The 'FROZEN' framing follows the brief. The 15th status report separately describes approximately $219 million frozen as of May 2024 and most of it later paid out."
+    },
+    {
+      "id": "trustee_15th_status_report",
+      "title": "Chapter 11 Trustee's Fifteenth Status Report (Doc 485)",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.485.0.pdf",
+      "mirror_url": "https://archive.org/download/gov.uscourts.cacb.1985783/gov.uscourts.cacb.1985783.485.0.pdf",
+      "source_type": "trustee_report",
+      "case_number": "1:24-bk-10646-MB",
+      "filed_date": "2025-02-06",
+      "downloaded_at": "2026-11-28T23:16:00Z",
+      "pages": 9,
+      "local_file": "public/documents/synapse-collapse/trustee_15th_status_report.pdf",
+      "sha256": "86b09324b243539fe679b2eafcf167581952d51eac0b58d04f8750d0f7a99a4b",
+      "highlight_pages": [
+        5
+      ],
+      "highlight_bbox": [
+        [
+          126.0,
+          95.0,
+          579.0,
+          111.0
+        ],
+        [
+          90.0,
+          118.68,
+          119.64,
+          134.84
+        ]
+      ],
+      "highlight_text": "The Trustee is aware that many end users still have not received their expected amount of funds. As discussed in previous Reports, it appears that a shortfall between the amount of funds held at some Partner Banks and funds expected to be held based on the Synapse ledger existed prior to Synapse's bankruptcy.",
+      "document_status": "proven",
+      "defense_response": false,
+      "official_statement": false,
+      "notes": "Frame 8 recursion, exact quote from trustee_15th_status_report (p.5). The highlighted sentence is a real document line; the voice 'The shortfall persists' comments on it and is not presented as a verbatim quote. Same 1400px panel width and 1.00->1.06 camera as frame 1."
+    }
+  ],
+  "legal_gate": {
+    "attributions": [
+      "shortfall of $60-$90 million - CFPB adversary complaint (proven)",
+      "$265,000,000 frozen - CFPB action page and trustee status reports (proven)",
+      "Evolve denies theft - Evolve motion to dismiss and official statement (defense_response)",
+      "Yotta's theft allegations - Yotta complaint (alleged)"
+    ],
+    "ai_generated_people": false,
+    "pdf_case_number_on_screen": true
+  },
+  "figures": [
+    {
+      "value": "$265,000,000",
+      "label": "FROZEN",
+      "source_document_id": "trustee_initial_status_report",
+      "quote": "The remaining trial balance ... is approximately $265 million.",
+      "document_status": "proven",
+      "notes": "Used in frame 6. See source document notes for the trial-balance vs frozen nuance."
+    },
+    {
+      "value": "$60,000,000 - $90,000,000",
+      "label": "SHORTFALL",
+      "source_document_id": "cfpb_complaint_shortfall",
+      "quote": "The Trustee has estimated this shortfall of End User funds is between $60 and $90 million.",
+      "document_status": "proven"
+    },
+    {
+      "value": "1:24-bk-10646-MB",
+      "label": "CASE NUMBER",
+      "source_document_id": "bankruptcy_docket_cover",
+      "quote": "1:24-bk-10646-MB",
+      "document_status": "proven"
+    }
+  ]
+}

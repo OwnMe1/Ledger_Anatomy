@@ -3,7 +3,8 @@ import { continueRender, delayRender, staticFile } from 'remotion';
 
 export const FONT_HEAD = "'Space Grotesk', 'Inter', sans-serif";
 export const FONT_BODY = "'Inter', 'Space Grotesk', sans-serif";
-export const FONT_MONO = "'JetBrains Mono', 'SFMono-Regular', monospace";
+export const FONT_MONO = "'Roboto Mono', 'JetBrains Mono', monospace";
+export const FONT_SERIF = "'Source Serif 4', 'Lora', Georgia, serif";
 
 type Face = { family: string; weight: string; file: string };
 
@@ -17,6 +18,11 @@ const FACES: Face[] = [
 	{ family: 'Inter', weight: '600', file: 'fonts/inter-600.woff2' },
 	{ family: 'Inter', weight: '700', file: 'fonts/inter-700.woff2' },
 	{ family: 'Inter', weight: '800', file: 'fonts/inter-800.woff2' },
+	{ family: 'Roboto Mono', weight: '400', file: 'fonts/roboto-mono-400.woff2' },
+	{ family: 'Roboto Mono', weight: '500', file: 'fonts/roboto-mono-500.woff2' },
+	{ family: 'Roboto Mono', weight: '700', file: 'fonts/roboto-mono-700.woff2' },
+	{ family: 'Source Serif 4', weight: '400', file: 'fonts/source-serif-4-400.woff2' },
+	{ family: 'Source Serif 4', weight: '600', file: 'fonts/source-serif-4-600.woff2' },
 	{ family: 'JetBrains Mono', weight: '400', file: 'fonts/jetbrains-mono-400.woff2' },
 	{ family: 'JetBrains Mono', weight: '500', file: 'fonts/jetbrains-mono-500.woff2' },
 	{ family: 'JetBrains Mono', weight: '600', file: 'fonts/jetbrains-mono-600.woff2' },
@@ -24,7 +30,7 @@ const FACES: Face[] = [
 ];
 
 export const FontLoader: React.FC = () => {
-	const [handle] = useState(() => delayRender('Loading Kinetic Lab fonts'));
+	const [handle] = useState(() => delayRender('Loading Ledger Anatomy fonts'));
 
 	useEffect(() => {
 		let cancelled = false;
