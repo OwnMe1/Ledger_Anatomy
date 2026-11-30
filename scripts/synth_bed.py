@@ -39,6 +39,10 @@ def _lp(x: np.ndarray, cutoff: float) -> np.ndarray:
 def _hp(x: np.ndarray, cutoff: float) -> np.ndarray:
     return x - _lp(x, cutoff)
 
+def _bandpass(x: np.ndarray, low: float, high: float, order: int = 4) -> np.ndarray:
+    sos = signal.butter(order, [low, high], btype="band", fs=SR, output="sos")
+    return signal.sosfilt(sos, x)
+
 def _noise(n: int, seed: int) -> np.ndarray:
     return np.random.default_rng(seed).standard_normal(n)
 
@@ -202,6 +206,146 @@ def paper_slide(dur=0.20, seed=33):
     nz = _hp(_lp(_noise(n, seed), 5200.0), 1200.0)
     env = np.clip(np.sin(math.pi * t / dur) ** 0.6, 0, 1)
     return _norm(nz * env * _env(n, 0.005, 0.05), 0.3)
+
+
+# ============================================================================
+# §8 white-list SFX presets + §5 primitives (exact names, fixed seeds)
+# ============================================================================
+
+SUB_THUD_FREQ_HZ = 60.0
+SUB_THUD_ATTACK_MS = 2.0
+SUB_THUD_DECAY_MS = 180.0
+SUB_THUD_DUR = 0.25
+SUB_THUD_SEED = 41
+
+HDD_CLICK_LOW_HZ = 3000.0
+HDD_CLICK_HIGH_HZ = 6000.0
+HDD_CLICK_Q = 6.0
+HDD_CLICK_THUMP_HZ = 120.0
+HDD_CLICK_DUR = 0.04
+HDD_CLICK_SEED = 42
+
+RELAY_CLICK_LOW_HZ = 2000.0
+RELAY_CLICK_HIGH_HZ = 4000.0
+RELAY_CLICK_Q = 4.0
+RELAY_CLICK_GAP_MS = 40.0
+RELAY_CLICK_DUR = 0.08
+RELAY_CLICK_SEED = 43
+
+MARKER_NOISE_LOW_HZ = 800.0
+MARKER_NOISE_HIGH_HZ = 3000.0
+MARKER_NOISE_MOD_HZ = 20.0
+MARKER_NOISE_DUR = 0.45
+MARKER_NOISE_SEED = 44
+
+PAPER_NOISE_LOW_HZ = 2000.0
+PAPER_NOISE_HIGH_HZ = 8000.0
+PAPER_NOISE_ATTACK_S = 0.03
+PAPER_NOISE_DECAY_S = 0.18
+PAPER_NOISE_DUR = 0.6
+PAPER_NOISE_SEED = 45
+
+PRESSURE_RISE_NOISE_LOW_HZ = 200.0
+PRESSURE_RISE_NOISE_HIGH_HZ = 2000.0
+PRESSURE_RISE_HUM_HZ = 50.0
+PRESSURE_RISE_START_DB = -60.0
+PRESSURE_RISE_END_DB = -12.0
+PRESSURE_RISE_DUR = 3.0
+PRESSURE_RISE_SEED = 46
+
+COUNTER_FREQ_HZ = 1500.0
+COUNTER_DUR = 0.02
+COUNTER_SEED = 47
+
+PURE_TONE_FREQ_HZ = 440.0
+PURE_TONE_AMP = 0.5
+PURE_TONE_DUR = 0.5
+PURE_TONE_SEED = 48
+
+
+def sub_thud(dur=SUB_THUD_DUR, freq=SUB_THUD_FREQ_HZ, seed=SUB_THUD_SEED):
+    """Low direct thud 40-80 Hz, no pitch sweep, no drop."""
+    t = _t(dur); n = len(t)
+    body = np.sin(2 * math.pi * freq * t)
+    env = np.exp(-np.maximum(0.0, t - SUB_THUD_ATTACK_MS / 1000.0) / (SUB_THUD_DECAY_MS / 1000.0))
+    a = max(1, int(SUB_THUD_ATTACK_MS / 1000.0 * SR))
+    if a < n:
+        env[:a] *= np.linspace(0.0, 1.0, a)
+    knock = _lp(_noise(n, seed), 120.0) * 0.15
+    return _norm((body + knock) * env, 0.7)
+
+
+def hdd_click(dur=HDD_CLICK_DUR, seed=HDD_CLICK_SEED):
+    """Single HDD head click: 3-6 kHz noise burst + quiet 120 Hz thump."""
+    t = _t(dur); n = len(t)
+    nz = _bandpass(_noise(n, seed), HDD_CLICK_LOW_HZ, HDD_CLICK_HIGH_HZ)
+    env = np.exp(-t / 0.008)
+    thump = np.sin(2 * math.pi * HDD_CLICK_THUMP_HZ * t) * np.exp(-t * 60.0) * 0.18
+    return _norm(nz * env + thump, 0.55)
+
+
+def relay_click(dur=RELAY_CLICK_DUR, seed=RELAY_CLICK_SEED):
+    """Double relay click (t=0, t=+40 ms), 2-4 kHz, softer than hdd_click."""
+    t = _t(dur); n = len(t)
+    nz = _bandpass(_noise(n, seed), RELAY_CLICK_LOW_HZ, RELAY_CLICK_HIGH_HZ)
+    env = np.exp(-t / 0.006)
+    shift = int(RELAY_CLICK_GAP_MS / 1000.0 * SR)
+    if shift < n:
+        env[shift:] += 0.7 * np.exp(-t[: n - shift] / 0.006)
+    thump = np.sin(2 * math.pi * 120.0 * t) * np.exp(-t * 40.0) * 0.08
+    return _norm(nz * env + thump, 0.5)
+
+
+def marker_noise(dur=MARKER_NOISE_DUR, seed=MARKER_NOISE_SEED):
+    """Marker scratch noise 800-3000 Hz with slow random (non-periodic) AM."""
+    t = _t(dur); n = len(t)
+    nz = _bandpass(_noise(n, seed), MARKER_NOISE_LOW_HZ, MARKER_NOISE_HIGH_HZ)
+    rng = np.random.default_rng(seed + 1)
+    mod = np.abs(_lp(rng.standard_normal(n), MARKER_NOISE_MOD_HZ))
+    m = float(np.max(mod)) or 1.0
+    mod = 0.4 + 0.6 * (mod / m)
+    return _norm(nz * mod * _env(n, 0.01, 0.06), 0.4)
+
+
+def paper_noise(dur=PAPER_NOISE_DUR, seed=PAPER_NOISE_SEED):
+    """Document turn: 2-8 kHz noise, fast rise, smooth decay."""
+    t = _t(dur); n = len(t)
+    nz = _bandpass(_noise(n, seed), PAPER_NOISE_LOW_HZ, PAPER_NOISE_HIGH_HZ)
+    env = np.where(
+        t < PAPER_NOISE_ATTACK_S,
+        t / PAPER_NOISE_ATTACK_S,
+        np.exp(-(t - PAPER_NOISE_ATTACK_S) / PAPER_NOISE_DECAY_S),
+    )
+    return _norm(nz * env, 0.45)
+
+
+def pressure_rise(dur=PRESSURE_RISE_DUR, seed=PRESSURE_RISE_SEED):
+    """Pressure build: fixed-band noise 200-2000 Hz + 40-60 Hz hum, level ramp only.
+
+    No pitch sweep, no riser, no whoosh: dominant frequency is constant.
+    """
+    t = _t(dur); n = len(t)
+    nz = _bandpass(_noise(n, seed), PRESSURE_RISE_NOISE_LOW_HZ, PRESSURE_RISE_NOISE_HIGH_HZ)
+    hum = np.sin(2 * math.pi * PRESSURE_RISE_HUM_HZ * t)
+    db = PRESSURE_RISE_START_DB + (PRESSURE_RISE_END_DB - PRESSURE_RISE_START_DB) * (t / dur)
+    amp = 10.0 ** (db / 20.0)
+    mix = (nz * 0.6 + hum * 0.4) * amp * _env(n, 0.01, 0.02)
+    return _norm(mix, 0.8)
+
+
+def counter(dur=COUNTER_DUR, freq=COUNTER_FREQ_HZ, seed=COUNTER_SEED):
+    """Short clean counter impulse 1-2 kHz, exponential decay."""
+    t = _t(dur); n = len(t)
+    body = np.sin(2 * math.pi * freq * t) * np.exp(-t / 0.004)
+    return _norm(body * _env(n, 0.0005, 0.004), 0.6)
+
+
+def pure_tone(dur=PURE_TONE_DUR, freq=PURE_TONE_FREQ_HZ, amp=PURE_TONE_AMP, seed=PURE_TONE_SEED):
+    """Pure sine at --freq (default 440 Hz), no overtones, no modulation."""
+    t = _t(dur); n = len(t)
+    s = np.sin(2 * math.pi * freq * t)
+    return s * _env(n, 0.005, 0.01) * float(amp)
+
 
 # ============================================================================
 # TZ #1 music-layer primitives (strict defaults)
@@ -458,6 +602,9 @@ KINDS = {
     "marker_dry": marker_dry, "ledger_tick": ledger_tick, "impact_soft": impact_soft,
     "sub_thump": sub_thump, "data_pulse": data_pulse, "flow_texture": flow_texture,
     "room_tone": room_tone, "paper_slide": paper_slide,
+    "sub_thud": sub_thud, "hdd_click": hdd_click, "relay_click": relay_click,
+    "marker_noise": marker_noise, "paper_noise": paper_noise,
+    "pressure_rise": pressure_rise, "counter": counter, "pure_tone": pure_tone,
 }
 
 def write_stereo(path: Path, mono: np.ndarray, sr=SR):
@@ -468,6 +615,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--kind", choices=sorted(KINDS))
     ap.add_argument("--duration", type=float, default=None)
+    ap.add_argument("--freq", type=float, default=None)
+    ap.add_argument("--amp", type=float, default=None)
     ap.add_argument("--out", default=None)
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--all-v2", action="store_true")
@@ -492,11 +641,25 @@ def main():
             write_stereo(outdir / f"{kind}.wav", KINDS[kind](dur))
             print("wrote", outdir / f"{kind}.wav")
         return
-    dur = args.duration
-    if dur is None:
-        dur = 4.0
+    if args.duration is not None:
+        dur = args.duration
+    else:
+        dur = {
+            "sub_thud": SUB_THUD_DUR, "hdd_click": HDD_CLICK_DUR,
+            "relay_click": RELAY_CLICK_DUR, "marker_noise": MARKER_NOISE_DUR,
+            "paper_noise": PAPER_NOISE_DUR, "pressure_rise": PRESSURE_RISE_DUR,
+            "counter": COUNTER_DUR, "pure_tone": PURE_TONE_DUR,
+        }.get(args.kind, 4.0)
     out = Path(args.out) if args.out else outdir / f"{args.kind}.wav"
-    write_stereo(out, KINDS[args.kind](dur))
+    func = KINDS[args.kind]
+    if args.kind == "pure_tone":
+        freq = args.freq if args.freq is not None else PURE_TONE_FREQ_HZ
+        amp = args.amp if args.amp is not None else PURE_TONE_AMP
+        write_stereo(out, func(dur, freq, amp))
+    elif args.kind == "counter" and args.freq is not None:
+        write_stereo(out, func(dur, args.freq))
+    else:
+        write_stereo(out, func(dur))
     print("wrote", out)
 
 if __name__ == "__main__":
