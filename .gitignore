@@ -5,6 +5,9 @@ dist
 __pycache__/
 *.pyc
 
+# Windows alternate data stream metadata (never commit)
+*:Zone.Identifier
+
 # Ignore the output video from Git but not videos you import into src/.
 out
 
