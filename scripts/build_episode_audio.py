@@ -14,6 +14,7 @@ import argparse
 import json
 import math
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -98,13 +99,19 @@ def smooth(x: np.ndarray, win: int) -> np.ndarray:
     return np.convolve(x, k, mode="same").astype(np.float32)
 
 
-def normalize_lufs(x: np.ndarray, target: float) -> np.ndarray:
-    import pyloudnorm
+def normalize_rms(x: np.ndarray, target_dbfs: float) -> np.ndarray:
+    rms = float(np.sqrt(np.mean(np.asarray(x, dtype=np.float64) ** 2))) or 1e-9
+    gain = 10.0 ** ((target_dbfs - 20.0 * math.log10(rms)) / 20.0)
+    return (x * gain).astype(np.float32)
 
-    loud = pyloudnorm.Meter(SR).integrated_loudness(np.asarray(x, dtype=np.float64))
-    if not np.isfinite(loud):
-        return x
-    return (x * 10.0 ** ((target - loud) / 20.0)).astype(np.float32)
+
+def measure_lufs(path: Path) -> float:
+    proc = subprocess.run([
+        "ffmpeg", "-hide_banner", "-nostats", "-i", str(path),
+        "-filter_complex", "ebur128=peak=true", "-f", "null", "-",
+    ], capture_output=True, text=True)
+    matches = re.findall(r"I:\s*(-?\d+(?:\.\d+)?)\s*LUFS", proc.stderr)
+    return float(matches[-1]) if matches else float("nan")
 
 
 def process_voice(src: Path, dst: Path) -> np.ndarray:
@@ -258,7 +265,7 @@ def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir)
     env = smooth(env, max(1, int(0.02 * SR)))
     bed *= env[:, None]
     if np.any(bed):
-        bed = normalize_lufs(bed, -24.0)
+        bed = normalize_rms(bed, -24.0)
     write_wav(out_dir / "music_bed.wav", bed)
     return bed
 
@@ -301,15 +308,12 @@ def build_sfx_bus(frames, routing, n_total, out_dir):
 
 
 def mix_and_master(voice_bus, bed, sfx_bus, routing, out_dir, final_path: Path):
-    import pyloudnorm
-
     mix = np.column_stack([voice_bus, voice_bus]) if voice_bus.ndim == 1 else voice_bus
     mix = mix + bed + sfx_bus
     pre = out_dir / "pre_master.wav"
     write_wav(pre, mix)
 
-    x, sr = sf.read(str(pre), always_2d=True, dtype="float64")
-    measured = pyloudnorm.Meter(sr).integrated_loudness(x)
+    measured = measure_lufs(pre)
     target_lufs = float(routing["master"]["lufs"])
     gain_db = target_lufs - measured if np.isfinite(measured) else 0.0
 
