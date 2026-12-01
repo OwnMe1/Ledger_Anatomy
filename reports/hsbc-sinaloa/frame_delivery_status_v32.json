@@ -1,0 +1,2253 @@
+{
+  "episode": "/home/ruppez/channels/the-forensic-ledger/briefs/hsbc-sinaloa.v32.synced.lines",
+  "total_s": 619.625,
+  "frames": [
+    {
+      "id": "f001",
+      "time": 0.0,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f002",
+      "time": 2.025,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_881_pair (exact)",
+      "source": "DPA + SENATE PSI"
+    },
+    {
+      "id": "f003",
+      "time": 8.225,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to map_mexico (exact)",
+      "source": "case map / schematic"
+    },
+    {
+      "id": "f004",
+      "time": 11.05,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_title (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f005",
+      "time": 14.975,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": "DOJ — Cr. No. 12-763"
+    },
+    {
+      "id": "f006",
+      "time": 18.4,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f007",
+      "time": 20.575,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f008",
+      "time": 25.675,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": "DOJ — Cr. No. 12-763"
+    },
+    {
+      "id": "f009",
+      "time": 31.85,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY 2.0"
+    },
+    {
+      "id": "f010",
+      "time": 34.275,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_puebla (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f011",
+      "time": 35.85,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to flow_cash (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f012",
+      "time": 38.85,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_17000 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f013",
+      "time": 41.2,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to scale_60t (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f014",
+      "time": 45.475,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC0"
+    },
+    {
+      "id": "f015",
+      "time": 50.2,
+      "requested": "live",
+      "delivered": "live",
+      "status": "exact",
+      "note": "",
+      "source": "SENATE PSI / INTERNAL EMAIL"
+    },
+    {
+      "id": "f016",
+      "time": 55.875,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_2006 (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f017",
+      "time": 60.45,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to doj_1256 (exact)",
+      "source": "DOJ"
+    },
+    {
+      "id": "f018",
+      "time": 65.1,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f019",
+      "time": 67.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb12_19 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f020",
+      "time": 72.025,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f021",
+      "time": 74.55,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb_165 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f022",
+      "time": 77.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to doj_665 (exact)",
+      "source": "DOJ"
+    },
+    {
+      "id": "f023",
+      "time": 80.375,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_term (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f024",
+      "time": 87.925,
+      "requested": "вердикт-карточка",
+      "delivered": "card",
+      "status": "exact",
+      "note": "",
+      "source": "Senate PSI — PSI Report — July 16, 2012"
+    },
+    {
+      "id": "f025",
+      "time": 92.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_polluted (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f026",
+      "time": 94.875,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to bar_15b (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f027",
+      "time": 97.55,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to growth_puebla (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f028",
+      "time": 100.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_83 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f029",
+      "time": 102.975,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_critical (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f030",
+      "time": 108.5,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f031",
+      "time": 110.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_critical (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f032",
+      "time": 114.875,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_gap (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f033",
+      "time": 117.45,
+      "requested": "live",
+      "delivered": "live",
+      "status": "exact",
+      "note": "",
+      "source": "SENATE PSI / INTERNAL EMAIL"
+    },
+    {
+      "id": "f034",
+      "time": 119.175,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_policy (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f035",
+      "time": 122.725,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f036",
+      "time": 124.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_email (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f037",
+      "time": 129.175,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_83 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f038",
+      "time": 130.825,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY-SA 3.0"
+    },
+    {
+      "id": "f039",
+      "time": 133.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_release (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f040",
+      "time": 136.025,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f041",
+      "time": 139.55,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to streams (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f042",
+      "time": 141.8,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to block_holding (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f043",
+      "time": 145.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_defendants (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f044",
+      "time": 154.15,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_information (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f045",
+      "time": 159.2,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_information (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f046",
+      "time": 164.375,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_information (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f047",
+      "time": 170.55,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to flow_correspondent (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f048",
+      "time": 174.325,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_high_risk (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f049",
+      "time": 178.75,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_881_pair (exact)",
+      "source": "DPA + SENATE PSI"
+    },
+    {
+      "id": "f050",
+      "time": 185.825,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_375 (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f051",
+      "time": 189.575,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY-SA 4.0"
+    },
+    {
+      "id": "f052",
+      "time": 191.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_bulk (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f053",
+      "time": 193.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "missing",
+      "note": "doc mapped to psi_15b (missing)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f054",
+      "time": 196.25,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to route_puebla (exact)",
+      "source": "Senate PSI / schematic"
+    },
+    {
+      "id": "f055",
+      "time": 199.35,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_puebla (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f056",
+      "time": 201.45,
+      "requested": "live",
+      "delivered": "live",
+      "status": "exact",
+      "note": "",
+      "source": "SENATE PSI / INTERNAL EMAIL"
+    },
+    {
+      "id": "f057",
+      "time": 203.175,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_policy (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f058",
+      "time": 206.725,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f059",
+      "time": 208.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_email (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f060",
+      "time": 213.175,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_gap (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f061",
+      "time": 215.75,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_critical (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f062",
+      "time": 219.825,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_bulk (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f063",
+      "time": 224.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_release (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f064",
+      "time": 226.65,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f065",
+      "time": 230.175,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to counter_83 (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f066",
+      "time": 232.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_83 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f067",
+      "time": 233.9,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY-SA 3.0"
+    },
+    {
+      "id": "f068",
+      "time": 236.975,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_17000 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f069",
+      "time": 239.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_60t (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f070",
+      "time": 241.475,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to scale_60t (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f071",
+      "time": 246.675,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_forfeit (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f072",
+      "time": 249.2,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f073",
+      "time": 251.725,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb_165 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f074",
+      "time": 255.15,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to stacked_total (exact)",
+      "source": "DOJ / OCC / FRB"
+    },
+    {
+      "id": "f075",
+      "time": 262.05,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb12_19 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f076",
+      "time": 266.375,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f077",
+      "time": 267.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_term (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f078",
+      "time": 269.4,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_extension (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f079",
+      "time": 271.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f080",
+      "time": 274.525,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f081",
+      "time": 276.675,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_dismissal (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f082",
+      "time": 279.95,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to doj_665 (exact)",
+      "source": "DOJ"
+    },
+    {
+      "id": "f083",
+      "time": 283.525,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC0"
+    },
+    {
+      "id": "f084",
+      "time": 285.45,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f085",
+      "time": 287.275,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to compare_profit (exact)",
+      "source": "SEC 6-K / DOJ"
+    },
+    {
+      "id": "f086",
+      "time": 291.725,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to sec_219 (exact)",
+      "source": "SEC EDGAR"
+    },
+    {
+      "id": "f087",
+      "time": 293.925,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to percent (exact)",
+      "source": "derived"
+    },
+    {
+      "id": "f088",
+      "time": 297.075,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb12_largest (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f089",
+      "time": 301.15,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_largest (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f090",
+      "time": 303.525,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f091",
+      "time": 304.75,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to context_settlements (exact)",
+      "source": "public record"
+    },
+    {
+      "id": "f092",
+      "time": 307.75,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_polluted (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f093",
+      "time": 310.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_under_siege (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f094",
+      "time": 315.475,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to route_puebla (exact)",
+      "source": "Senate PSI / schematic"
+    },
+    {
+      "id": "f095",
+      "time": 318.125,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to flow_pesos (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f096",
+      "time": 321.325,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_correspondent (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f097",
+      "time": 325.325,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f098",
+      "time": 326.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_information (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f099",
+      "time": 328.85,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_correspondent (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f100",
+      "time": 330.675,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to checklist (exact)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f101",
+      "time": 332.6,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ10_critical (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f102",
+      "time": 335.825,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_83 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f103",
+      "time": 337.9,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to counter_17000 (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f104",
+      "time": 341.45,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY-SA 2.0"
+    },
+    {
+      "id": "f105",
+      "time": 344.7,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f106",
+      "time": 347.225,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f107",
+      "time": 349.85,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_2006 (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f108",
+      "time": 351.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_statement (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f109",
+      "time": 354.175,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_true (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f110",
+      "time": 356.825,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f111",
+      "time": 358.025,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to funnel (exact)",
+      "source": "Senate PSI / DOJ"
+    },
+    {
+      "id": "f112",
+      "time": 363.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to doj_1256 (exact)",
+      "source": "DOJ"
+    },
+    {
+      "id": "f113",
+      "time": 366.05,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f114",
+      "time": 368.075,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb_165 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f115",
+      "time": 370.825,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to sum_1921 (exact)",
+      "source": "DOJ / OCC / FRB"
+    },
+    {
+      "id": "f116",
+      "time": 373.475,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb12_19 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f117",
+      "time": 376.65,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f118",
+      "time": 378.075,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_term (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f119",
+      "time": 379.125,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_dismissal (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f120",
+      "time": 380.3,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f121",
+      "time": 381.275,
+      "requested": "вердикт-карточка",
+      "delivered": "card",
+      "status": "exact",
+      "note": "",
+      "source": "DOJ — Cr. No. 12-763"
+    },
+    {
+      "id": "f122",
+      "time": 383.925,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_extension (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f123",
+      "time": 385.325,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f124",
+      "time": 387.475,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to clocks (exact)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f125",
+      "time": 388.55,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_500 (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f126",
+      "time": 392.775,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_largest (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f127",
+      "time": 395.2,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f128",
+      "time": 396.925,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to tiles_docs (exact)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f129",
+      "time": 398.725,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f130",
+      "time": 401.275,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f131",
+      "time": 403.6,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_four (substitute)",
+      "source": "DPA / OCC / Senate PSI"
+    },
+    {
+      "id": "f132",
+      "time": 405.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_citation (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f133",
+      "time": 411.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_defendants (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f134",
+      "time": 416.25,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_docs (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f135",
+      "time": 417.875,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f136",
+      "time": 419.875,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f137",
+      "time": 421.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f138",
+      "time": 424.575,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_dismissal (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f139",
+      "time": 426.4,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f140",
+      "time": 428.05,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f141",
+      "time": 432.2,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f142",
+      "time": 433.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f143",
+      "time": 435.375,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f144",
+      "time": 436.45,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f145",
+      "time": 438.4,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f146",
+      "time": 439.4,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_largest (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f147",
+      "time": 441.525,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f148",
+      "time": 442.85,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_policy (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f149",
+      "time": 445.05,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f150",
+      "time": 446.075,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_cooperation (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f151",
+      "time": 448.525,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f152",
+      "time": 449.475,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_cooperation (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f153",
+      "time": 451.925,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f154",
+      "time": 453.125,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_docs (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f155",
+      "time": 456.125,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f156",
+      "time": 457.425,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_docs (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f157",
+      "time": 461.475,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f158",
+      "time": 462.425,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to compare_profit (exact)",
+      "source": "SEC 6-K / DOJ"
+    },
+    {
+      "id": "f159",
+      "time": 466.025,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_extension (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f160",
+      "time": 467.875,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f161",
+      "time": 468.925,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_extension (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f162",
+      "time": 471.175,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f163",
+      "time": 472.3,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to clocks (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f164",
+      "time": 474.375,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_extension (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f165",
+      "time": 475.975,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f166",
+      "time": 477.025,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_extension (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f167",
+      "time": 478.625,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to clocks (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f168",
+      "time": 480.45,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_extension (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f169",
+      "time": 482.75,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f170",
+      "time": 483.775,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_information (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f171",
+      "time": 484.9,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f172",
+      "time": 486.025,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_docs (substitute)",
+      "source": "DPA / OCC"
+    },
+    {
+      "id": "f173",
+      "time": 488.325,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "substitute",
+      "note": "doc mapped to dpa_cooperation (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f174",
+      "time": 489.9,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f175",
+      "time": 491.0,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_four (substitute)",
+      "source": "DPA / OCC / Senate PSI"
+    },
+    {
+      "id": "f176",
+      "time": 493.65,
+      "requested": "вердикт-карточка",
+      "delivered": "card",
+      "status": "exact",
+      "note": "",
+      "source": "Senate PSI — PSI Report — July 16, 2012"
+    },
+    {
+      "id": "f177",
+      "time": 497.625,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_term (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f178",
+      "time": 498.675,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f179",
+      "time": 499.725,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f180",
+      "time": 501.95,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_dismissal (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f181",
+      "time": 503.8,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f182",
+      "time": 504.775,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f183",
+      "time": 506.35,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f184",
+      "time": 507.375,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f185",
+      "time": 510.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f186",
+      "time": 513.3,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f187",
+      "time": 514.325,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f188",
+      "time": 515.425,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f189",
+      "time": 518.6,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f190",
+      "time": 519.975,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_defendants (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f191",
+      "time": 521.25,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f192",
+      "time": 522.525,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f193",
+      "time": 525.0,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f194",
+      "time": 525.925,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f195",
+      "time": 527.925,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_17000 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f196",
+      "time": 529.6,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f197",
+      "time": 530.7,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_60t (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f198",
+      "time": 532.2,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f199",
+      "time": 533.3,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to scale_60t (exact)",
+      "source": "Senate PSI"
+    },
+    {
+      "id": "f200",
+      "time": 536.3,
+      "requested": "вердикт-карточка",
+      "delivered": "card",
+      "status": "exact",
+      "note": "",
+      "source": "DOJ — Cr. No. 12-763"
+    },
+    {
+      "id": "f201",
+      "time": 538.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f202",
+      "time": 541.6,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f203",
+      "time": 542.85,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f204",
+      "time": 544.475,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f205",
+      "time": 545.575,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f206",
+      "time": 547.3,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_881_pair (exact)",
+      "source": "DPA + SENATE PSI"
+    },
+    {
+      "id": "f207",
+      "time": 549.875,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f208",
+      "time": 550.75,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f209",
+      "time": 552.825,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f210",
+      "time": 553.85,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f211",
+      "time": 555.8,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f212",
+      "time": 556.8,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to occ12_release_largest (exact)",
+      "source": "OCC"
+    },
+    {
+      "id": "f213",
+      "time": 559.175,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f214",
+      "time": 560.5,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_defendants (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f215",
+      "time": 561.7,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f216",
+      "time": 562.9,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_defendants (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f217",
+      "time": 564.175,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f218",
+      "time": 565.45,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_signature (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f219",
+      "time": 569.375,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f220",
+      "time": 570.475,
+      "requested": "вердикт-карточка",
+      "delivered": "card",
+      "status": "exact",
+      "note": "",
+      "source": "DOJ — Cr. No. 12-763"
+    },
+    {
+      "id": "f221",
+      "time": 575.4,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f222",
+      "time": 576.725,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f223",
+      "time": 578.05,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to frb2022 (exact)",
+      "source": "FRB"
+    },
+    {
+      "id": "f224",
+      "time": 580.525,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f225",
+      "time": 581.65,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to timeline_dpa (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f226",
+      "time": 582.75,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f227",
+      "time": 583.85,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY 2.0"
+    },
+    {
+      "id": "f228",
+      "time": 585.125,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f229",
+      "time": 586.4,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f230",
+      "time": 589.875,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f231",
+      "time": 592.3,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to route_puebla (substitute)",
+      "source": "Senate PSI / schematic"
+    },
+    {
+      "id": "f232",
+      "time": 595.425,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f233",
+      "time": 596.4,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY 2.0"
+    },
+    {
+      "id": "f234",
+      "time": 598.2,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f235",
+      "time": 599.25,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_17000 (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f236",
+      "time": 601.275,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f237",
+      "time": 602.375,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to psi_60t (exact)",
+      "source": "SENATE PSI"
+    },
+    {
+      "id": "f238",
+      "time": 604.025,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f239",
+      "time": 605.125,
+      "requested": "документ",
+      "delivered": "doc",
+      "status": "exact",
+      "note": "doc mapped to dpa_admission (exact)",
+      "source": "DPA"
+    },
+    {
+      "id": "f240",
+      "time": 607.075,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f241",
+      "time": 608.075,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "exact",
+      "note": "graph mapped to tiles_four (exact)",
+      "source": "DPA / OCC / Senate PSI"
+    },
+    {
+      "id": "f242",
+      "time": 609.7,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f243",
+      "time": 610.75,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to block_holding (substitute)",
+      "source": "DPA"
+    },
+    {
+      "id": "f244",
+      "time": 612.475,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f245",
+      "time": 613.6,
+      "requested": "артефакт",
+      "delivered": "artifact",
+      "status": "exact",
+      "note": "",
+      "source": "Wikimedia Commons — CC BY 2.0"
+    },
+    {
+      "id": "f246",
+      "time": 614.975,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f247",
+      "time": 616.35,
+      "requested": "график",
+      "delivered": "graph",
+      "status": "substitute",
+      "note": "graph mapped to tiles_four (substitute)",
+      "source": "DPA / OCC / Senate PSI"
+    },
+    {
+      "id": "f248",
+      "time": 617.625,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    },
+    {
+      "id": "f249",
+      "time": 619.125,
+      "requested": "type",
+      "delivered": "type",
+      "status": "exact",
+      "note": "",
+      "source": ""
+    }
+  ],
+  "status_counts": {
+    "exact": 228,
+    "missing": 1,
+    "substitute": 20
+  },
+  "substitute_ratio": 0.084
+}

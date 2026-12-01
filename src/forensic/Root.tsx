@@ -18,7 +18,7 @@ export const ForensicRoot: React.FC = () => (
     <Composition
       id="EpisodeHSBC"
       component={HsbcEpisode}
-      durationInFrames={17310}
+      durationInFrames={18589}
       fps={30}
       width={1920}
       height={1080}

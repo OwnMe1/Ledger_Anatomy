@@ -3,10 +3,11 @@ import { AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrent
 import { FontLoader } from '../../fonts';
 import { C, MONO } from '../teaser/theme';
 import { Texture } from '../teaser/Texture';
-import dataJson from './hsbc.json';
+import dataJson from './hsbc_v32.json';
 import { ArtifactFrame } from './ArtifactFrame';
 import { CardFrame } from './Cards';
 import { DocFrame } from './PageDoc';
+import { StagedDocFrame } from './StagedDocFrame';
 import { HsbcGraph } from './HsbcGraph';
 import { TextDocFrame } from './TextDocFrame';
 import { TypeFrame } from './TypeFrame';
@@ -83,6 +84,7 @@ const FrameView: React.FC<{ frame: Frame }> = ({ frame }) => {
   const duration = Math.max(1, Math.round((frame.to - frame.from) * data.fps));
   if (frame.type === 'doc' && frame.doc) {
     if (frame.doc.kind === 'text') return <TextDocFrame spec={frame.doc} />;
+    if ((frame.doc.stages ?? []).length) return <StagedDocFrame spec={frame.doc} duration={duration} />;
     return <DocFrame spec={frame.doc} duration={duration} />;
   }
   if (frame.type === 'live' && frame.doc) {

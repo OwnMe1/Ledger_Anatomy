@@ -1,18 +1,17 @@
-name: Render HSBC / Sinaloa Cartel
+name: Render HSBC / Sinaloa Cartel (v3.2)
 
 on:
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - 'src/forensic/episode/**'
+      - 'src/forensic/**'
       - 'public/episode/**'
       - 'public/documents/hsbc-sinaloa/**'
       - 'public/audio_bank/**'
-      - 'scripts/build_hsbc_audio.py'
+      - 'briefs/**'
       - 'scripts/build_episode_audio.py'
-      - 'scripts/retime_hsbc.py'
-      - 'scripts/hsbc_audio_common.py'
+      - 'scripts/apply_word_sync.py'
       - 'scripts/synth_bed.py'
       - 'scripts/legal_check.py'
       - '.github/workflows/render.yml'
@@ -48,11 +47,17 @@ jobs:
       - name: Typecheck
         run: npx tsc --noEmit
 
-      - name: Legal lexical gate
-        run: python scripts/legal_check.py public/episode/hsbc_voice_txt/*.txt --out reports/hsbc-sinaloa/legal_check.txt
+      - name: Validate audio routing
+        run: python scripts/validate_audio_routing.py
 
-      - name: Build HSBC episode audio
-        run: python scripts/build_hsbc_audio.py
+      - name: Validate brief
+        run: python scripts/validate_brief.py --episode briefs/hsbc-sinaloa.v32.synced.lines --out reports/hsbc-sinaloa/validation_v32.json
+
+      - name: Legal lexical gate
+        run: python scripts/legal_check.py public/episode/hsbc_voice_v32.txt --out reports/hsbc-sinaloa/legal_check.txt
+
+      - name: Build episode audio
+        run: python scripts/build_episode_audio.py --episode briefs/hsbc-sinaloa.v32.synced.lines --output public/audio/hsbc_episode_final.wav
 
       - name: Render full episode
         run: npx remotion render EpisodeHSBC out/hsbc_sinaloa.mp4 --gl=swangle --concurrency=4 --codec=h264 --crf=18
@@ -64,6 +69,7 @@ jobs:
           path: |
             out/hsbc_sinaloa.mp4
             public/audio/hsbc_episode_final.wav
-            out/hsbc/audio_report.json
+            out/episode/audio_report.json
+            out/episode/music_level.json
             reports/hsbc-sinaloa/**
           if-no-files-found: error

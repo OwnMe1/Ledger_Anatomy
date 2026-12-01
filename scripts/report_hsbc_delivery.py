@@ -9,9 +9,12 @@ act boundaries. No event, type, role or text is changed.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import brief_events as be  # noqa: E402
 EP = ROOT / "src" / "forensic" / "episode" / "hsbc.json"
 MAP = ROOT / "reports" / "hsbc-sinaloa" / "frame_map.json"
 OUT_JSON = ROOT / "reports" / "hsbc-sinaloa" / "frame_delivery_status.json"
@@ -43,6 +46,7 @@ def main() -> int:
             "note": m.get("note", ""),
             "event": m.get("event", ""),
             "source": m.get("source", ""),
+            "content_events": be.content_event_count(f),
         })
 
     counts = {"exact": 0, "substitute": 0, "missing": 0}
@@ -54,12 +58,16 @@ def main() -> int:
     ok = counts.get("substitute", 0) / total <= 0.20 and counts.get("missing", 0) / total <= 0.05
 
     missing_ids = [m for m in merged if m["status"] == "missing"]
+    content_events = sum(m["content_events"] for m in merged)
     out = {
         "total": total,
         "counts": {k: v for k, v in counts.items() if v},
         "substitute_pct": sub_pct,
         "missing_pct": miss_pct,
         "pass": ok,
+        "content_events": content_events,
+        "content_events_per_min": round(content_events / data["duration"] * 60.0, 2)
+        if data.get("duration") else None,
         "frames": merged,
         "escalations": [
             {"frames": [m["id"] for m in missing_ids],

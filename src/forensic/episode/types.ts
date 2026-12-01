@@ -25,9 +25,16 @@ export type InsetSpec = {
   plaque?: string;
 };
 
+export type DocStage = {
+  at: number;
+  mode: 'wide' | 'crop' | 'type' | 'return';
+  text?: string;
+};
+
 export type DocSpec = {
   kind?: 'pdf' | 'text';
   image: string;
+  stages?: DocStage[];
   nativeW: number;
   nativeH: number;
   focusFrom: Rect;

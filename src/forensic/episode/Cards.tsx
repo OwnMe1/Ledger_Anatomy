@@ -49,6 +49,69 @@ const VerdictLabel: React.FC<{ inverted?: boolean }> = ({ inverted }) => (
   </div>
 );
 
+// Deterministic "life" for the verdict card: a slow audit grid drift, one
+// mechanical scanline, and a blinking seal. motion lives inside the frame;
+// no new content events, no surprise cuts (concept: mechanical, not a pause).
+const CardLife: React.FC<{ inverted?: boolean }> = ({ inverted }) => {
+  const frame = useCurrentFrame();
+  const drift = (frame * 0.35) % 24;
+  const scanY = ((frame * 7) % 1240) - 80;
+  const sealed = Math.floor(frame / 10) % 2 === 0;
+  const accent = inverted ? C.black : C.cyan;
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none' }}>
+      <div
+        style={{
+          position: 'absolute',
+          inset: -24,
+          opacity: inverted ? 0 : 0.55,
+          transform: `translateY(${drift}px)`,
+          backgroundImage:
+            'repeating-linear-gradient(0deg, rgba(0,255,255,0.055) 0px, rgba(0,255,255,0.055) 1px, transparent 1px, transparent 6px)',
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          top: scanY,
+          height: 2,
+          background: accent,
+          opacity: inverted ? 0.18 : 0.26,
+          boxShadow: `0 0 26px ${accent}`,
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          top: 48,
+          left: 64,
+          display: 'flex',
+          alignItems: 'center',
+          gap: 9,
+          fontFamily: MONO,
+          fontSize: 11,
+          letterSpacing: '0.24em',
+          color: accent,
+          opacity: 0.85,
+        }}
+      >
+        <span
+          style={{
+            width: 9,
+            height: 9,
+            display: 'inline-block',
+            background: sealed ? accent : 'transparent',
+            border: `1px solid ${accent}`,
+          }}
+        />
+        AUDIT / SEALED
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
   const frame = useCurrentFrame();
   const inverted = invertIf(frame);
@@ -63,6 +126,7 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
           justifyContent: 'center',
         }}
       >
+        <CardLife inverted={inverted} />
         <div
           style={{
             fontFamily: UI,
@@ -97,6 +161,7 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     const stamp = interpolate(frame, [appear, appear + 3], [0.95, 1], clamp);
     return (
       <AbsoluteFill style={{ backgroundColor: inverted ? C.paper : C.black, alignItems: 'center', justifyContent: 'center' }}>
+        <CardLife inverted={inverted} />
         <div style={{ transform: `scale(${stamp})`, textAlign: 'center', opacity: frame >= appear ? 1 : 0 }}>
           <div
             style={{
@@ -133,6 +198,7 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
     const marker = interpolate(frame, [appear, appear + 9], [0, 1], clamp);
     return (
       <AbsoluteFill style={{ backgroundColor: C.black, alignItems: 'center', justifyContent: 'center' }}>
+        <CardLife />
         <div style={{ width: 1480, background: C.paper, padding: '58px 64px 50px', boxShadow: '0 40px 120px rgba(0,0,0,0.85)', opacity: frame >= appear ? 1 : 0 }}>
           <div style={{ fontFamily: MONO, fontSize: 12, letterSpacing: '0.18em', color: C.red, marginBottom: 26 }}>
             DOCUMENT LINE / {spec.source}
@@ -167,6 +233,7 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
   let cursor = 0;
   return (
     <AbsoluteFill style={{ backgroundColor: C.black, alignItems: 'center', justifyContent: 'center' }}>
+      <CardLife />
       <div style={{ width: 1540, textAlign: 'left' }}>
         {lines.map((line, i) => {
           const start = cursor;

@@ -1,14 +1,7 @@
 LEDGER ANATOMY - LEXICAL LEGAL GATE
-sentences scanned: 305
-flagged: 4
+sentences scanned: 359
+flagged: 0
 
-[FLAG] The signature was the end of the criminal case.
-    terms: \bcriminal(?:s|ly)?\b
-[FLAG] The charge was not theft.
-    terms: \btheft\b
-[FLAG] Not theft.
-    terms: \btheft\b
-[FLAG] Not theft.
-    terms: \btheft\b
+No forbidden constructions found.
 
 Notes: non-blocking report. Manual review required. This lexical scan only flags un-attributed forbidden terms; attribution and HUD sources are checked by the build's visual gate.

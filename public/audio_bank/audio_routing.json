@@ -1,5 +1,5 @@
 {
-  "schema_version": "v3.0",
+  "schema_version": "v3.2",
   "scope": "channel_level",
   "master": {
     "lufs": -15.5,
@@ -11,8 +11,9 @@
       "default": true
     },
     "DUCK": {
-      "trigger": "dense_speech_over_15s",
-      "duck_db": -9
+      "mode": "arrangement_change",
+      "role": "rotation",
+      "note": "no volume ducking; selects a sparser track/arrangement"
     },
     "SILENT": {
       "max_duration_sec": 1.5,
@@ -28,12 +29,58 @@
     "rotation": ["bgm_06"],
     "act1_2_uplift": ["bgm_07"]
   },
+  "role_scope": {
+    "level": "macro_block",
+    "require_block_id": true,
+    "role_change_requires_new_block": true,
+    "note": "role is a BED macro-block property, not a per-frame one; micro-rotation (5-6 types per 10 s) never changes the track"
+  },
   "poles_restrictions": {
     "bgm_01": ["CRAH", "KRAZHA", "MONOPOLIYA"],
     "bgm_07": ["VZLYOT", "OBYASNYALKA"]
   },
+  "poles_policy": {
+    "require_episode_pillar": true,
+    "pillar_field": "pillar"
+  },
   "sfx_allowed": ["sub_thud", "hdd_click", "relay_click", "electrical_hum", "marker_noise", "paper_noise", "pressure_rise"],
+  "sfx_transient": ["sub_thud", "hdd_click", "relay_click", "marker_noise", "paper_noise"],
+  "sfx_ambient": ["electrical_hum", "pressure_rise"],
   "sfx_forbidden": ["whoosh", "braam", "bell", "coin", "riser", "pitch-sweep", "typewriter", "camera_shutter"],
+  "density": {
+    "metric": "content_events",
+    "rhythm": "dopamine_rhythm",
+    "target_per_min": [40, 60],
+    "block_below_per_min": 30,
+    "loop_sec": [20, 30],
+    "loop_events": [15, 25],
+    "local_peak_per_min": 120,
+    "local_valley_per_min": 20,
+    "effects_excluded": ["zoom", "ken_burns", "marker", "counter", "graph_build"],
+    "note": "episode average 40-60; local doc peaks and Ken Burns valleys are mixed into the rhythm; effects never count as content events"
+  },
+  "evidence_ladder": {
+    "doc_unit_sec": [0.5, 2.0],
+    "min_content_events": 3,
+    "sharp_claim_requires_readable_crop": true,
+    "hud_overlay_required": true,
+    "note": "HUD (agency + case number) is an overlay across the whole ladder, never a separate frame"
+  },
+  "word_sync": {
+    "tolerance_ms": 100,
+    "escalate_over_ms": 150,
+    "timings_dir": "public/audio_bank",
+    "timings_suffix": "_words.json",
+    "brief_timings_precedence": true,
+    "note": "batch ASR after TTS; snap event time to word boundary within tolerance, escalate beyond it"
+  },
+  "verdict_card": {
+    "screen_time_sec": [0.5, 5.0],
+    "max_screen_time_sec": 5.0,
+    "voice_pause_sec": 0.5,
+    "music": "SILENT",
+    "note": "owner override for animated verdict statements: screen time 0.5-5 s, voice pauses (0.5 s before/after) are not screen duration; cards are exempt from SILENT.max_duration_sec"
+  },
   "release_islands": [],
   "constraints": {
     "bpm_range": [110, 130],
@@ -41,7 +88,9 @@
     "bpm_for_editing_used": true,
     "silent_max_sec_outside_verdict": 1.5,
     "no_release_islands": true,
-    "no_music_build_to_climax": true
+    "no_music_build_to_climax": true,
+    "no_volume_ducking": true,
+    "music_level_static_db_peak": [-28, -22]
   },
-  "notes": "Таймкоды для эпизода берутся из брифа (BED/DUCK/SILENT per scene), не из этого файла. Этот файл — канальный контракт: какие треки для каких ролей, какие SFX разрешены, какие констрейнты."
+  "notes": "v3.2: метрика плотности — контентные события (40–60/мин, <30 блок), эффекты не считаются. role — на макро-блок (block_id), не на кадр. SFX: transient per-event, ambient — фон. pillar обязателен для poles_restrictions. SILENT max 1.5 s вне карточек; экранное время вердикт-карточки 0.5–5 s (owner override для анимированных verdict statements). DUCK меняет трек/аранжировку, не громкость."
 }

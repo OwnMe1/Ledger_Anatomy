@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
-"""Build episode audio from a brief timeline under the v3.0 channel contract.
+"""Build episode audio from a brief timeline under the v3.2 channel contract.
 
-Contract: public/audio_bank/audio_routing.json (schema v3.0, channel level)
-  - music: role -> track via roles_to_tracks (bgm_01..07 resolved in catalog.json)
+Contract: public/audio_bank/audio_routing.json (schema v3.2, channel level)
+  - music: role is a macro-block property -> track via roles_to_tracks
+  - pillars gate tracks via poles_restrictions (episode `pillar` required)
   - markers: BED / DUCK / SILENT come from the episode brief, not from routing
-  - SFX: only routing.sfx_allowed, synthesized by scripts/synth_bed.py
+  - DUCK: arrangement/track change, never a volume duck
+  - SFX: transient presets fire on every content event; ambient presets are bed
   - master: routing.master.lufs / true_peak
 No release islands. SILENT > 1.5 s is allowed only on verdict cards.
+
+--episode accepts BRIEF_LINES v1 (.lines), BRIEF_BLOCKS v1 (.blocks),
+JSONL, or a legacy JSON brief with a `frames` array; all are normalized by
+brief_jsonl.py / brief_lines.py / brief_blocks.py.
 """
 from __future__ import annotations
 
@@ -24,11 +30,30 @@ import soundfile as sf
 
 ROOT = Path(__file__).resolve().parent.parent
 SR = 48000
+TARGET_BGM_LUFS = -23.0
 ROUTING_DEFAULT = ROOT / "public" / "audio_bank" / "audio_routing.json"
 CATALOG = ROOT / "public" / "audio_bank" / "catalog.json"
 
 sys.path.insert(0, str(ROOT / "scripts"))
 import synth_bed as sb  # noqa: E402
+import brief_events as be  # noqa: E402
+import brief_jsonl as bj  # noqa: E402
+
+PILLARS = {"CRAH", "KRAZHA", "MONOPOLIYA", "VZLYOT", "OBYASNYALKA"}
+SFX_BY_TYPE = {
+    "doc": "paper_noise",
+    "документ": "paper_noise",
+    "graph": "relay_click",
+    "график": "relay_click",
+    "type": "marker_noise",
+    "card": "sub_thud",
+    "вердикт-карточка": "sub_thud",
+    "artifact": "hdd_click",
+    "артефакт": "hdd_click",
+    "live": "hdd_click",
+    "footage": "marker_noise",
+    "футаж(фон)": "marker_noise",
+}
 
 
 def load_json(path: Path):
@@ -142,10 +167,65 @@ def clean_bgm(bgm_id: str, file_rel: str, clean_dir: Path) -> Path:
 
 
 def validate_routing(routing: dict):
-    if routing.get("schema_version") != "v3.0":
-        raise RuntimeError(f"audio_routing schema_version != v3.0: {routing.get('schema_version')!r}")
+    if routing.get("schema_version") != "v3.2":
+        raise RuntimeError(f"audio_routing schema_version != v3.2: {routing.get('schema_version')!r}")
     if routing.get("release_islands"):
-        raise RuntimeError("release_islands must be empty in v3.0")
+        raise RuntimeError("release_islands must be empty in v3.2")
+
+
+def validate_episode_contract(ep: dict, routing: dict, frames: list[dict]) -> str | None:
+    """Enforce v3.2 role-per-macro-block and the episode pillar.
+
+    A v3.2 brief (explicit schema_version or any block_id) must carry one
+    `block_id` per frame, contiguous blocks, and exactly one role per block.
+    Different roles on neighbour frames inside one BED block are an escalation,
+    not a guess (concept v3.2). Legacy briefs without block_id still build.
+    """
+    scope = routing.get("role_scope") or {}
+    policy = routing.get("poles_policy") or {}
+    pillar = str(ep.get("pillar") or "").upper() or None
+    is_v32 = str(ep.get("schema_version") or "").lower() == "v3.2"
+    has_blocks = any(f.get("block_id") for f in frames)
+    strict = is_v32 or has_blocks
+
+    if strict and policy.get("require_episode_pillar") and not pillar:
+        raise RuntimeError("episode `pillar` is required in v3.2 (poles_restrictions)")
+    if pillar and pillar not in PILLARS:
+        raise RuntimeError(f"unknown episode pillar {pillar!r}; expected one of {sorted(PILLARS)}")
+    if strict and scope.get("require_block_id") and not has_blocks:
+        raise RuntimeError(
+            "role_scope.require_block_id: every frame needs block_id in v3.2; "
+            "role is a macro-block property, not per-frame"
+        )
+    if not has_blocks:
+        for f in frames:
+            if not f.get("role"):
+                raise RuntimeError(f"frame {f.get('id')!r}: role is required")
+        return pillar
+
+    last_block = None
+    closed: set[str] = set()
+    block_roles: dict[str, str] = {}
+    for f in frames:
+        block = f.get("block_id")
+        if not block:
+            raise RuntimeError(f"frame {f.get('id')!r}: missing block_id")
+        if block != last_block:
+            if block in closed or block in block_roles:
+                raise RuntimeError(f"block {block!r} is not contiguous")
+            if last_block is not None:
+                closed.add(last_block)
+            last_block = block
+        role = f.get("role")
+        if not role:
+            raise RuntimeError(f"frame {f.get('id')!r}: role is required")
+        if block in block_roles and block_roles[block] != role:
+            raise RuntimeError(
+                f"block {block!r}: frames must share one role "
+                f"({block_roles[block]!r} != {role!r}); escalate to writer"
+            )
+        block_roles[block] = role
+    return pillar
 
 
 def validate_markers(frames: list[dict], routing: dict):
@@ -158,7 +238,7 @@ def validate_markers(frames: list[dict], routing: dict):
             continue
         dur = float(f["to"]) - float(f["from"])
         card = f.get("card") or {}
-        is_verdict = (
+        is_verdict = f.get("type") == "вердикт-карточка" or (
             f.get("type") == "card"
             and (str(card.get("kind", "")).lower() == "verdict" or bool(card.get("verdict")))
         )
@@ -167,20 +247,85 @@ def validate_markers(frames: list[dict], routing: dict):
     if violations:
         raise RuntimeError(
             f"SILENT > {max_s}s outside verdict card: {violations} "
-            "(v3.0 §10: only verdict cards / <=1.5s vacuum)"
+            "(v3.2: only verdict cards / <=1.5s vacuum)"
         )
 
 
-def plan_music(frames: list[dict], routing: dict) -> list[dict]:
+def validate_verdict_cards(frames: list[dict], routing: dict) -> list[dict]:
+    """Soft check: verdict card screen time 0.5-1 s, not the voice pauses."""
+    card_cfg = routing.get("verdict_card") or {}
+    screen = card_cfg.get("screen_time_sec") or [0.5, 1.0]
+    lo, hi = float(screen[0]), float(screen[1])
+    warnings = []
+    for f in frames:
+        card = f.get("card") or {}
+        is_verdict = f.get("type") == "вердикт-карточка" or (
+            f.get("type") == "card"
+            and (str(card.get("kind", "")).lower() == "verdict" or bool(card.get("verdict")))
+        )
+        if not is_verdict:
+            continue
+        dur = float(f["to"]) - float(f["from"])
+        if dur < lo - 0.05 or dur > hi + 0.05:
+            warnings.append({
+                "id": f.get("id"),
+                "duration_s": round(dur, 3),
+                "expected_s": [lo, hi],
+                "issue": "verdict card screen time outside 0.5-1 s; "
+                         "voice pauses belong to silence_before/after, not the frame",
+            })
+    return warnings
+
+
+def _allowed_tracks(tracks: list[str], poles: dict, pillar: str | None) -> list[str]:
+    if not pillar:
+        return list(tracks)
+    allowed = []
+    for track in tracks:
+        restricted = poles.get(track)
+        if restricted and pillar not in restricted:
+            continue
+        allowed.append(track)
+    return allowed
+
+
+def plan_music(frames: list[dict], routing: dict, pillar: str | None) -> list[dict]:
     roles = routing.get("roles_to_tracks") or {}
-    default_role = "rotation"
+    poles = routing.get("poles_restrictions") or {}
+    duck = (routing.get("music_markers") or {}).get("DUCK") or {}
+    duck_role = duck.get("role")
+    duck_track = duck.get("track")
+    # One track per (block, marker): micro-rotation inside a block never
+    # changes the track. Legacy frames without block_id stay per-frame.
+    block_slot: dict[tuple[str, str, str], int] = {}
     plan = []
     for i, f in enumerate(frames):
         marker = str(f.get("music") or "BED").upper()
-        role = f.get("role") or default_role
-        tracks = roles.get(role) or roles.get(default_role) or []
+        role = f.get("role")
+        if not role:
+            raise RuntimeError(
+                f"frame {f.get('id')!r}: role is required; fallback rotation is forbidden"
+            )
+        tracks = roles.get(role)
         if not tracks:
             raise RuntimeError(f"no tracks configured for role {role!r}")
+        if marker == "DUCK":
+            if duck_role:
+                tracks = roles.get(duck_role)
+                if not tracks:
+                    raise RuntimeError(f"no tracks configured for DUCK role {duck_role!r}")
+            elif duck_track:
+                tracks = [duck_track]
+        tracks = _allowed_tracks(tracks, poles, pillar)
+        if not tracks:
+            raise RuntimeError(
+                f"role {role!r} has no track allowed for pillar {pillar!r} "
+                f"(poles_restrictions); escalate to writer"
+            )
+        block = f.get("block_id") or f"__frame_{i}"
+        slot = (block, marker, role)
+        if slot not in block_slot:
+            block_slot[slot] = len(block_slot)
         plan.append({
             "id": f.get("id"),
             "from": float(f["from"]),
@@ -188,7 +333,8 @@ def plan_music(frames: list[dict], routing: dict) -> list[dict]:
             "type": f.get("type"),
             "marker": marker,
             "role": role,
-            "track": tracks[i % len(tracks)],
+            "block_id": f.get("block_id"),
+            "track": tracks[block_slot[slot] % len(tracks)],
         })
     return plan
 
@@ -225,7 +371,7 @@ def build_voice_bus(frames: list[dict], out_dir: Path, n_total: int):
     return voice_bus, rows
 
 
-def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir):
+def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir, voice_peak_db=None):
     id_to_file = {
         e["id"]: e["file"]
         for e in catalog.get("entries", [])
@@ -236,7 +382,12 @@ def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir)
         rel = id_to_file.get(tid)
         if not rel:
             raise RuntimeError(f"bgm {tid} not found in catalog.json")
-        tracks[tid] = load_wav(clean_bgm(tid, rel, clean_dir))
+        cleaned = clean_bgm(tid, rel, clean_dir)
+        track = load_wav(cleaned)
+        lufs = measure_lufs(cleaned)
+        if np.isfinite(lufs):
+            track = track * (10.0 ** ((TARGET_BGM_LUFS - lufs) / 20.0))
+        tracks[tid] = track.astype(np.float32)
 
     bed = np.zeros((n_total, 2), dtype=np.float32)
     i = 0
@@ -255,54 +406,82 @@ def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir)
                 bed[k:k + m] += part[:m]
         i = j + 1
 
-    duck_db = float(((routing.get("music_markers") or {}).get("DUCK") or {}).get("duck_db", -9))
-    duck_gain = 10.0 ** (duck_db / 20.0)
     env = np.ones(n_total, dtype=np.float32)
     for p in plan:
+        if p["marker"] != "SILENT":
+            continue
         a = int(round(p["from"] * SR))
         b = int(round(p["to"] * SR))
-        g = 0.0 if p["marker"] == "SILENT" else (duck_gain if p["marker"] == "DUCK" else 1.0)
-        env[a:b] = g
+        env[a:b] = 0.0
     env = smooth(env, max(1, int(0.02 * SR)))
     bed *= env[:, None]
     if np.any(bed):
-        bed = normalize_rms(bed, -24.0)
+        # Tracks are already LUFS-matched to TARGET_BGM_LUFS. Set ONE static
+        # music level below the voice (concept §8: 18-20 dB under speech),
+        # clamped to routing.constraints.music_level_static_db_peak.
+        rng = ((routing.get("constraints") or {}).get("music_level_static_db_peak") or [-28, -22])
+        lo, hi = float(rng[0]), float(rng[1])
+        target_peak_db = hi
+        if voice_peak_db is not None and np.isfinite(voice_peak_db):
+            target_peak_db = min(max(voice_peak_db - 19.0, lo), hi)
+        peak = float(np.max(np.abs(bed))) if bed.size else 0.0
+        if peak > 0:
+            bed = bed * ((10.0 ** (target_peak_db / 20.0)) / peak)
+        (out_dir / "music_level.json").write_text(json.dumps({
+            "voice_peak_db": voice_peak_db,
+            "target_music_peak_db": round(target_peak_db, 3),
+            "range_db": [lo, hi],
+            "relative_db": round(target_peak_db - voice_peak_db, 3) if voice_peak_db is not None else None,
+        }, indent=2) + "\n")
     write_wav(out_dir / "music_bed.wav", bed)
     return bed
 
 
 def build_sfx_bus(frames, routing, n_total, out_dir):
     allowed = set(routing.get("sfx_allowed") or [])
+    transient = [k for k in (routing.get("sfx_transient") or []) if k in allowed]
+    ambient = set(routing.get("sfx_ambient") or [])
     bus = np.zeros((n_total, 2), dtype=np.float32)
+    cache: dict[tuple[str, float | None], np.ndarray] = {}
 
     def gen(name: str, dur: float | None = None) -> np.ndarray:
-        fn = sb.KINDS[name]
-        x = fn() if dur is None else fn(dur)
-        return np.column_stack([x, x]).astype(np.float32) if x.ndim == 1 else x.astype(np.float32)
+        key = (name, dur)
+        if key not in cache:
+            fn = sb.KINDS[name]
+            x = fn() if dur is None else fn(dur)
+            cache[key] = (
+                np.column_stack([x, x]).astype(np.float32)
+                if x.ndim == 1
+                else x.astype(np.float32)
+            )
+        return cache[key]
 
     def place(name: str, t: float, gain_db: float):
         if name not in allowed:
             return
         add(bus, fade(gen(name), 0.002, 0.05), t, gain_db)
 
-    if "electrical_hum" in allowed:
+    # Ambient presets are a bed, never a per-event hit.
+    if "electrical_hum" in ambient and "electrical_hum" in allowed:
         hum = tile_to(gen("electrical_hum", 30.0), n_total)
         peak = max(1e-9, float(np.max(np.abs(hum))))
         bus += hum * (10 ** (-34.0 / 20.0)) / peak
 
+    fallback = "sub_thud" if "sub_thud" in transient else (transient[0] if transient else None)
     for f in frames:
         a = float(f["from"])
-        typ = f.get("type")
-        if typ == "doc":
-            place("paper_noise", a + 0.03, -13.0)
-            place("marker_noise", a + 0.28, -16.0)
-        elif typ == "card":
-            place("sub_thud", a, -5.0)
-            if str((f.get("card") or {}).get("kind", "")).lower() == "verdict":
-                place("sub_thud", a, -3.0)
-        elif typ == "graph":
-            place("hdd_click", a + 0.15, -22.0)
-            place("relay_click", a + 0.60, -24.0)
+        typ = str(f.get("type") or "")
+        kind = SFX_BY_TYPE.get(typ, fallback)
+        if kind not in transient:
+            kind = fallback
+        if kind is None:
+            continue
+        times = be.content_event_times(f)
+        if not times and typ in ("card", "вердикт-карточка"):
+            times = [0.0]
+        gain = -5.0 if typ in ("card", "вердикт-карточка") else -16.0
+        for t in times:
+            place(kind, a + float(t), gain)
 
     write_wav(out_dir / "sfx_bus.wav", bus)
     return bus
@@ -320,7 +499,10 @@ def mix_and_master(voice_bus, bed, sfx_bus, routing, out_dir, final_path: Path):
 
     master = routing["master"]
     true_peak = float(master.get("true_peak", master.get("true_peak_db", -1.4)))
-    limit = 10.0 ** (true_peak / 20.0)
+    # alimiter limits sample peaks; inter-sample (true) peaks read ~0.5-0.6 dB
+    # hotter. Keep a safety margin so ebur128 TPK stays at/below master.true_peak.
+    tp_margin_db = 0.6
+    limit = 10.0 ** ((true_peak - tp_margin_db) / 20.0)
 
     final = final_path
     final.parent.mkdir(parents=True, exist_ok=True)
@@ -349,9 +531,14 @@ def main() -> int:
 
     routing = load_json(Path(args.routing))
     validate_routing(routing)
-    ep = load_json(Path(args.episode))
+    try:
+        ep = bj.load_brief(Path(args.episode))
+    except bj.BriefFormatError as exc:
+        ap.error(str(exc))
     frames = ep["frames"]
     validate_markers(frames, routing)
+    pillar = validate_episode_contract(ep, routing, frames)
+    verdict_warnings = validate_verdict_cards(frames, routing)
 
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -361,7 +548,8 @@ def main() -> int:
     total = float(ep["duration"])
     n_total = int(round(total * SR))
     catalog = load_json(CATALOG)
-    plan = plan_music(frames, routing)
+    plan = plan_music(frames, routing, pillar)
+    content_events = sum(be.content_event_count(f) for f in frames)
 
     if args.dry_run:
         counts = {}
@@ -369,15 +557,20 @@ def main() -> int:
             counts[p["marker"]] = counts.get(p["marker"], 0) + 1
         print(json.dumps({
             "episode": str(args.episode),
+            "pillar": pillar,
             "total_s": total,
+            "content_events": content_events,
+            "content_events_per_min": round(content_events / total * 60.0, 2) if total else None,
             "marker_counts": counts,
             "tracks": sorted({p["track"] for p in plan}),
+            "verdict_warnings": verdict_warnings,
             "plan": plan,
         }, indent=2))
         return 0
 
     voice_bus, voice_rows = build_voice_bus(frames, out_dir, n_total)
-    bed = build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir)
+    voice_peak_db = 20.0 * np.log10(max(1e-9, float(np.max(np.abs(voice_bus)))))
+    bed = build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir, voice_peak_db)
     sfx_bus = build_sfx_bus(frames, routing, n_total, out_dir)
     final_path = Path(args.output) if args.output else (ROOT / "public" / "audio" / "episode_final.wav")
     final, measured, gain_db, target_lufs, true_peak = mix_and_master(
@@ -385,7 +578,10 @@ def main() -> int:
     )
 
     report = {
+        "pillar": pillar,
         "total_s": total,
+        "content_events": content_events,
+        "content_events_per_min": round(content_events / total * 60.0, 2) if total else None,
         "measured_lufs_pre": round(float(measured), 3) if np.isfinite(measured) else None,
         "gain_db": round(float(gain_db), 3),
         "target_lufs": target_lufs,
@@ -395,11 +591,17 @@ def main() -> int:
             m: sum(1 for p in plan if p["marker"] == m) for m in ("BED", "DUCK", "SILENT")
         },
         "tracks_used": sorted({p["track"] for p in plan}),
-        "sfx_allowed": routing.get("sfx_allowed", []),
+        "sfx_transient": routing.get("sfx_transient", []),
+        "sfx_ambient": routing.get("sfx_ambient", []),
+        "verdict_warnings": verdict_warnings,
         "release_islands": 0,
     }
     (out_dir / "audio_report.json").write_text(json.dumps(report, indent=2) + "\n")
-    print(json.dumps({k: report[k] for k in ("total_s", "measured_lufs_pre", "gain_db", "target_lufs")}, indent=2))
+    print(json.dumps({k: report[k] for k in (
+        "pillar", "total_s", "content_events", "content_events_per_min",
+        "measured_lufs_pre", "gain_db", "target_lufs")}, indent=2))
+    if verdict_warnings:
+        print("WARN verdict cards:", json.dumps(verdict_warnings, ensure_ascii=False))
     print("wrote", final)
     return 0
 

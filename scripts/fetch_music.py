@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
-"""Fetch CC0 previews from Freesound and register them in the audio catalog.
+"""LEGACY preview fetcher for Freesound.
+
+Concept v3.1 forbids external SFX: episode SFX must be synthesized locally
+by scripts/synth_bed.py. Music must come from the seven approved bgm entries
+in public/audio_bank/catalog.json. This tool is kept only for archive/preview
+research and must not feed episode SFX.
 
 Usage:
   FREESOUND_API_KEY=... scripts/fetch_music.py "paper rustle" --limit 5 --out public/audio_bank/freesound
-If no key is set, exits 0 with guidance: local synthesis is the first priority.
+If no key is set, exits 0 with guidance.
 """
 from __future__ import annotations
 

@@ -1,6 +1,7 @@
 {
   "channel": "Ledger Anatomy",
   "updated_at": "2026-11-29T05:10:00Z",
+  "notes": "External Freesound SFX entries are legacy. Concept v3.1 allows only local synth_bed.py SFX and the seven approved bgm tracks.",
   "entries": [
     {
       "id": "sub_pulse",

@@ -1,0 +1,1809 @@
+{
+  "brief": "/home/ruppez/channels/the-forensic-ledger/briefs/hsbc-sinaloa.v32.lines",
+  "words": "/home/ruppez/channels/the-forensic-ledger/public/audio_bank/hsbc-sinaloa.v32_words.json",
+  "synced": "/home/ruppez/channels/the-forensic-ledger/briefs/hsbc-sinaloa.v32.synced.lines",
+  "checks": 183,
+  "status_counts": {
+    "numeric_proxy": 12,
+    "exact": 170,
+    "no_word": 66,
+    "targeted_asr": 1
+  },
+  "status": "pass",
+  "rows": [
+    {
+      "id": "f001",
+      "word": "dollars",
+      "matched": "million.",
+      "tsec": 0.951,
+      "word_sec": 0.951,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f002",
+      "word": "bank",
+      "matched": "bank.",
+      "tsec": 5.487,
+      "word_sec": 5.487,
+      "status": "exact"
+    },
+    {
+      "id": "f003",
+      "word": "Mexico",
+      "matched": "Mexico,",
+      "tsec": 0.868,
+      "word_sec": 0.868,
+      "status": "exact"
+    },
+    {
+      "id": "f004",
+      "word": "agreement",
+      "matched": "agreement.",
+      "tsec": 3.104,
+      "word_sec": 3.104,
+      "status": "exact"
+    },
+    {
+      "id": "f005",
+      "word": "so",
+      "matched": "so.",
+      "tsec": 2.759,
+      "word_sec": 2.759,
+      "status": "exact"
+    },
+    {
+      "id": "f006",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f007",
+      "word": "agents",
+      "matched": "agents.",
+      "tsec": 4.321,
+      "word_sec": 4.321,
+      "status": "exact"
+    },
+    {
+      "id": "f008",
+      "word": "Holdings",
+      "matched": "Holdings.",
+      "tsec": 5.286,
+      "word_sec": 5.286,
+      "status": "exact"
+    },
+    {
+      "id": "f009",
+      "word": "Mexico",
+      "matched": "Mexico.",
+      "tsec": 1.554,
+      "word_sec": 1.554,
+      "status": "exact"
+    },
+    {
+      "id": "f010",
+      "word": "Puebla",
+      "matched": "Puebla.",
+      "tsec": 0.831,
+      "word_sec": 0.831,
+      "status": "exact"
+    },
+    {
+      "id": "f011",
+      "word": "York",
+      "matched": "York.",
+      "tsec": 2.339,
+      "word_sec": 2.339,
+      "status": "exact"
+    },
+    {
+      "id": "f012",
+      "word": "unreviewed",
+      "matched": "unreviewed.",
+      "tsec": 1.481,
+      "word_sec": 1.481,
+      "status": "exact"
+    },
+    {
+      "id": "f013",
+      "word": "risk",
+      "matched": "risk.",
+      "tsec": 3.576,
+      "word_sec": 3.576,
+      "status": "exact"
+    },
+    {
+      "id": "f014",
+      "word": "window",
+      "matched": "window.",
+      "tsec": 3.965,
+      "word_sec": 3.965,
+      "status": "exact"
+    },
+    {
+      "id": "f015",
+      "word": "function",
+      "matched": "function.",
+      "tsec": 4.905,
+      "word_sec": 4.905,
+      "status": "exact"
+    },
+    {
+      "id": "f016",
+      "word": "ten",
+      "matched": "$881",
+      "tsec": 2.872,
+      "word_sec": 2.872,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f017",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 3.481,
+      "word_sec": 3.481,
+      "status": "exact"
+    },
+    {
+      "id": "f018",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f019",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 3.957,
+      "word_sec": 3.957,
+      "status": "exact"
+    },
+    {
+      "id": "f020",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 1.354,
+      "word_sec": 1.354,
+      "status": "exact"
+    },
+    {
+      "id": "f021",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 2.031,
+      "word_sec": 2.031,
+      "status": "exact"
+    },
+    {
+      "id": "f022",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 2.343,
+      "word_sec": 2.343,
+      "status": "exact"
+    },
+    {
+      "id": "f023",
+      "word": "York",
+      "matched": "York.",
+      "tsec": 6.853,
+      "word_sec": 6.853,
+      "status": "exact"
+    },
+    {
+      "id": "f024",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f025",
+      "word": "culture",
+      "matched": "culture.",
+      "tsec": 1.889,
+      "word_sec": 1.889,
+      "status": "exact"
+    },
+    {
+      "id": "f026",
+      "word": "monitored",
+      "matched": "monitored.",
+      "tsec": 1.845,
+      "word_sec": 1.845,
+      "status": "exact"
+    },
+    {
+      "id": "f027",
+      "word": "million",
+      "matched": "million",
+      "tsec": 1.311,
+      "word_sec": 1.311,
+      "status": "exact"
+    },
+    {
+      "id": "f028",
+      "word": "attention",
+      "matched": "attention.",
+      "tsec": 1.262,
+      "word_sec": 1.262,
+      "status": "exact"
+    },
+    {
+      "id": "f029",
+      "word": "diligence",
+      "matched": "diligence.",
+      "tsec": 4.63,
+      "word_sec": 4.63,
+      "status": "exact"
+    },
+    {
+      "id": "f030",
+      "word": "cooperation",
+      "matched": "cooperation.",
+      "tsec": 1.245,
+      "word_sec": 1.245,
+      "status": "exact"
+    },
+    {
+      "id": "f031",
+      "word": "ten",
+      "matched": "2010.",
+      "tsec": 2.847,
+      "word_sec": 2.847,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f032",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 1.833,
+      "word_sec": 1.833,
+      "status": "exact"
+    },
+    {
+      "id": "f033",
+      "word": "affiliate",
+      "matched": "affiliate.",
+      "tsec": 0.959,
+      "word_sec": 0.959,
+      "status": "exact"
+    },
+    {
+      "id": "f034",
+      "word": "affiliates",
+      "matched": "affiliates.",
+      "tsec": 2.755,
+      "word_sec": 2.755,
+      "status": "exact"
+    },
+    {
+      "id": "f035",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f036",
+      "word": "recognizable",
+      "matched": "recognizable.",
+      "tsec": 3.233,
+      "word_sec": 3.233,
+      "status": "exact"
+    },
+    {
+      "id": "f037",
+      "word": "order",
+      "matched": "order.",
+      "tsec": 1.039,
+      "word_sec": 1.039,
+      "status": "exact"
+    },
+    {
+      "id": "f038",
+      "word": "flow",
+      "matched": "flow.",
+      "tsec": 2.37,
+      "word_sec": 2.37,
+      "status": "exact"
+    },
+    {
+      "id": "f039",
+      "word": "decision",
+      "matched": "decision.",
+      "tsec": 1.357,
+      "word_sec": 1.357,
+      "status": "exact"
+    },
+    {
+      "id": "f040",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 2.774,
+      "word_sec": 2.774,
+      "status": "exact"
+    },
+    {
+      "id": "f041",
+      "word": "account",
+      "matched": "account.",
+      "tsec": 1.55,
+      "word_sec": 1.55,
+      "status": "exact"
+    },
+    {
+      "id": "f042",
+      "word": "bank",
+      "matched": "bank.",
+      "tsec": 2.822,
+      "word_sec": 2.822,
+      "status": "exact"
+    },
+    {
+      "id": "f043",
+      "word": "Wales",
+      "matched": "Wales.",
+      "tsec": 7.967,
+      "word_sec": 7.967,
+      "status": "exact"
+    },
+    {
+      "id": "f044",
+      "word": "program",
+      "matched": "program.",
+      "tsec": 4.142,
+      "word_sec": 4.142,
+      "status": "exact"
+    },
+    {
+      "id": "f045",
+      "word": "persons",
+      "matched": "persons.",
+      "tsec": 4.317,
+      "word_sec": 4.317,
+      "status": "exact"
+    },
+    {
+      "id": "f046",
+      "word": "Act",
+      "matched": "Act",
+      "tsec": 2.825,
+      "word_sec": 2.825,
+      "status": "exact"
+    },
+    {
+      "id": "f047",
+      "word": "York",
+      "matched": "York.",
+      "tsec": 3.136,
+      "word_sec": 3.136,
+      "status": "exact"
+    },
+    {
+      "id": "f048",
+      "word": "USA",
+      "matched": "USA.",
+      "tsec": 3.525,
+      "word_sec": 3.525,
+      "status": "exact"
+    },
+    {
+      "id": "f049",
+      "word": "statutes",
+      "matched": "statutes.",
+      "tsec": 6.158,
+      "word_sec": 6.158,
+      "status": "exact"
+    },
+    {
+      "id": "f050",
+      "word": "violations",
+      "matched": "violations.",
+      "tsec": 2.666,
+      "word_sec": 2.666,
+      "status": "exact"
+    },
+    {
+      "id": "f051",
+      "word": "deposits",
+      "matched": "deposits.",
+      "tsec": 1.098,
+      "word_sec": 1.098,
+      "status": "exact"
+    },
+    {
+      "id": "f052",
+      "word": "dollars",
+      "matched": "dollars.",
+      "tsec": 1.61,
+      "word_sec": 1.61,
+      "status": "exact"
+    },
+    {
+      "id": "f053",
+      "word": "window",
+      "matched": "window.",
+      "tsec": 1.617,
+      "word_sec": 1.617,
+      "status": "exact"
+    },
+    {
+      "id": "f054",
+      "word": "York",
+      "matched": "York.",
+      "tsec": 2.469,
+      "word_sec": 2.469,
+      "status": "exact"
+    },
+    {
+      "id": "f055",
+      "word": "hub",
+      "matched": "hub.",
+      "tsec": 1.452,
+      "word_sec": 1.452,
+      "status": "exact"
+    },
+    {
+      "id": "f056",
+      "word": "affiliate",
+      "matched": "affiliate.",
+      "tsec": 0.953,
+      "word_sec": 0.953,
+      "status": "exact"
+    },
+    {
+      "id": "f057",
+      "word": "affiliates",
+      "matched": "affiliates.",
+      "tsec": 2.752,
+      "word_sec": 2.752,
+      "status": "exact"
+    },
+    {
+      "id": "f058",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f059",
+      "word": "recognizable",
+      "matched": "recognizable.",
+      "tsec": 3.234,
+      "word_sec": 3.234,
+      "status": "exact"
+    },
+    {
+      "id": "f060",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 1.842,
+      "word_sec": 1.842,
+      "status": "exact"
+    },
+    {
+      "id": "f061",
+      "word": "ten",
+      "matched": "2010.",
+      "tsec": 2.811,
+      "word_sec": 2.811,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f062",
+      "word": "backgrounds",
+      "matched": "backgrounds.",
+      "tsec": 3.739,
+      "word_sec": 3.739,
+      "status": "exact"
+    },
+    {
+      "id": "f063",
+      "word": "decision",
+      "matched": "decision.",
+      "tsec": 1.359,
+      "word_sec": 1.359,
+      "status": "exact"
+    },
+    {
+      "id": "f064",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 2.775,
+      "word_sec": 2.775,
+      "status": "exact"
+    },
+    {
+      "id": "f065",
+      "word": "attention",
+      "matched": "attention.",
+      "tsec": 1.25,
+      "word_sec": 1.25,
+      "status": "exact"
+    },
+    {
+      "id": "f066",
+      "word": "order",
+      "matched": "order.",
+      "tsec": 1.035,
+      "word_sec": 1.035,
+      "status": "exact"
+    },
+    {
+      "id": "f067",
+      "word": "flow",
+      "matched": "flow.",
+      "tsec": 2.366,
+      "word_sec": 2.366,
+      "status": "exact"
+    },
+    {
+      "id": "f068",
+      "word": "unreviewed",
+      "matched": "unreviewed.",
+      "tsec": 1.411,
+      "word_sec": 1.411,
+      "status": "exact"
+    },
+    {
+      "id": "f069",
+      "word": "monitored",
+      "matched": "monitored.",
+      "tsec": 1.417,
+      "word_sec": 1.417,
+      "status": "exact"
+    },
+    {
+      "id": "f070",
+      "word": "prove",
+      "matched": "prove.",
+      "tsec": 4.433,
+      "word_sec": 4.433,
+      "status": "exact"
+    },
+    {
+      "id": "f071",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 1.795,
+      "word_sec": 1.795,
+      "status": "exact"
+    },
+    {
+      "id": "f072",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 1.813,
+      "word_sec": 1.813,
+      "status": "exact"
+    },
+    {
+      "id": "f073",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 1.831,
+      "word_sec": 1.831,
+      "status": "exact"
+    },
+    {
+      "id": "f074",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 1.109,
+      "word_sec": 1.109,
+      "status": "exact"
+    },
+    {
+      "id": "f075",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 3.0,
+      "word_sec": 3.0,
+      "status": "targeted_asr"
+    },
+    {
+      "id": "f076",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f077",
+      "word": "years",
+      "matched": "years,",
+      "tsec": 0.931,
+      "word_sec": 0.931,
+      "status": "exact"
+    },
+    {
+      "id": "f078",
+      "word": "year",
+      "matched": "year.",
+      "tsec": 1.733,
+      "word_sec": 1.733,
+      "status": "exact"
+    },
+    {
+      "id": "f079",
+      "word": "order",
+      "matched": "order.",
+      "tsec": 2.074,
+      "word_sec": 2.074,
+      "status": "exact"
+    },
+    {
+      "id": "f080",
+      "word": "dismissed",
+      "matched": "dismissed.",
+      "tsec": 1.37,
+      "word_sec": 1.37,
+      "status": "exact"
+    },
+    {
+      "id": "f081",
+      "word": "dismissed",
+      "matched": "dismissed.",
+      "tsec": 2.482,
+      "word_sec": 2.482,
+      "status": "exact"
+    },
+    {
+      "id": "f082",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 2.809,
+      "word_sec": 2.809,
+      "status": "exact"
+    },
+    {
+      "id": "f083",
+      "word": "case",
+      "matched": "case.",
+      "tsec": 1.275,
+      "word_sec": 1.275,
+      "status": "exact"
+    },
+    {
+      "id": "f084",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f085",
+      "word": "billion",
+      "matched": "billion.",
+      "tsec": 2.808,
+      "word_sec": 2.808,
+      "status": "exact"
+    },
+    {
+      "id": "f086",
+      "word": "profit",
+      "matched": "profit.",
+      "tsec": 1.44,
+      "word_sec": 1.44,
+      "status": "exact"
+    },
+    {
+      "id": "f087",
+      "word": "percent",
+      "matched": "9%",
+      "tsec": 0.901,
+      "word_sec": 0.901,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f088",
+      "word": "violations",
+      "matched": "violations.",
+      "tsec": 2.994,
+      "word_sec": 2.994,
+      "status": "exact"
+    },
+    {
+      "id": "f089",
+      "word": "ever",
+      "matched": "ever.",
+      "tsec": 1.741,
+      "word_sec": 1.741,
+      "status": "exact"
+    },
+    {
+      "id": "f090",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f091",
+      "word": "settlements",
+      "matched": "settlements.",
+      "tsec": 2.203,
+      "word_sec": 2.203,
+      "status": "exact"
+    },
+    {
+      "id": "f092",
+      "word": "culture",
+      "matched": "culture.",
+      "tsec": 2.305,
+      "word_sec": 2.305,
+      "status": "exact"
+    },
+    {
+      "id": "f093",
+      "word": "laundering",
+      "matched": "laundering.",
+      "tsec": 3.837,
+      "word_sec": 3.837,
+      "status": "exact"
+    },
+    {
+      "id": "f094",
+      "word": "dollars",
+      "matched": "dollars,",
+      "tsec": 0.903,
+      "word_sec": 0.903,
+      "status": "exact"
+    },
+    {
+      "id": "f095",
+      "word": "transfers",
+      "matched": "transfers.",
+      "tsec": 2.294,
+      "word_sec": 2.294,
+      "status": "exact"
+    },
+    {
+      "id": "f096",
+      "word": "lock",
+      "matched": "lock.",
+      "tsec": 3.316,
+      "word_sec": 3.316,
+      "status": "exact"
+    },
+    {
+      "id": "f097",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f098",
+      "word": "program",
+      "matched": "program,",
+      "tsec": 1.477,
+      "word_sec": 1.477,
+      "status": "exact"
+    },
+    {
+      "id": "f099",
+      "word": "diligence",
+      "matched": "diligence,",
+      "tsec": 0.993,
+      "word_sec": 0.993,
+      "status": "exact"
+    },
+    {
+      "id": "f100",
+      "word": "failures",
+      "matched": "failures.",
+      "tsec": 1.109,
+      "word_sec": 1.109,
+      "status": "exact"
+    },
+    {
+      "id": "f101",
+      "word": "deficiencies",
+      "matched": "deficiencies.",
+      "tsec": 2.225,
+      "word_sec": 2.225,
+      "status": "exact"
+    },
+    {
+      "id": "f102",
+      "word": "attention",
+      "matched": "attention.",
+      "tsec": 1.24,
+      "word_sec": 1.24,
+      "status": "exact"
+    },
+    {
+      "id": "f103",
+      "word": "accumulated",
+      "matched": "accumulated.",
+      "tsec": 2.527,
+      "word_sec": 2.527,
+      "status": "exact"
+    },
+    {
+      "id": "f104",
+      "word": "did",
+      "matched": "did",
+      "tsec": 2.418,
+      "word_sec": 2.418,
+      "status": "exact"
+    },
+    {
+      "id": "f105",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f106",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 1.866,
+      "word_sec": 1.866,
+      "status": "exact"
+    },
+    {
+      "id": "f107",
+      "word": "activity",
+      "matched": "activity.",
+      "tsec": 1.221,
+      "word_sec": 1.221,
+      "status": "exact"
+    },
+    {
+      "id": "f108",
+      "word": "conduct",
+      "matched": "conduct.",
+      "tsec": 1.452,
+      "word_sec": 1.452,
+      "status": "exact"
+    },
+    {
+      "id": "f109",
+      "word": "accurate",
+      "matched": "accurate.",
+      "tsec": 1.959,
+      "word_sec": 1.959,
+      "status": "exact"
+    },
+    {
+      "id": "f110",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f111",
+      "word": "paid",
+      "matched": "paid,",
+      "tsec": 4.731,
+      "word_sec": 4.731,
+      "status": "exact"
+    },
+    {
+      "id": "f112",
+      "word": "billion",
+      "matched": "billion,",
+      "tsec": 1.792,
+      "word_sec": 1.792,
+      "status": "exact"
+    },
+    {
+      "id": "f113",
+      "word": "million",
+      "matched": "million,",
+      "tsec": 1.307,
+      "word_sec": 1.307,
+      "status": "exact"
+    },
+    {
+      "id": "f114",
+      "word": "million",
+      "matched": "million,",
+      "tsec": 2.023,
+      "word_sec": 2.023,
+      "status": "exact"
+    },
+    {
+      "id": "f115",
+      "word": "billion",
+      "matched": "billion,",
+      "tsec": 1.914,
+      "word_sec": 1.914,
+      "status": "exact"
+    },
+    {
+      "id": "f116",
+      "word": "billion",
+      "matched": "billion,",
+      "tsec": 2.425,
+      "word_sec": 2.425,
+      "status": "exact"
+    },
+    {
+      "id": "f117",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f118",
+      "word": "years",
+      "matched": "years",
+      "tsec": 0.406,
+      "word_sec": 0.406,
+      "status": "exact"
+    },
+    {
+      "id": "f119",
+      "word": "dismissal",
+      "matched": "dismissal,",
+      "tsec": 0.296,
+      "word_sec": 0.296,
+      "status": "exact"
+    },
+    {
+      "id": "f120",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f121",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f122",
+      "word": "extend",
+      "matched": "extend",
+      "tsec": 0.541,
+      "word_sec": 0.541,
+      "status": "exact"
+    },
+    {
+      "id": "f123",
+      "word": "force",
+      "matched": "force.",
+      "tsec": 1.463,
+      "word_sec": 1.463,
+      "status": "exact"
+    },
+    {
+      "id": "f124",
+      "word": "clocks",
+      "matched": "clocks,",
+      "tsec": 0.374,
+      "word_sec": 0.374,
+      "status": "exact"
+    },
+    {
+      "id": "f125",
+      "word": "program",
+      "matched": "Program.",
+      "tsec": 3.403,
+      "word_sec": 3.403,
+      "status": "exact"
+    },
+    {
+      "id": "f126",
+      "word": "Act",
+      "matched": "Act.",
+      "tsec": 1.86,
+      "word_sec": 1.86,
+      "status": "exact"
+    },
+    {
+      "id": "f127",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f128",
+      "word": "bank",
+      "matched": "bank,",
+      "tsec": 1.153,
+      "word_sec": 1.153,
+      "status": "exact"
+    },
+    {
+      "id": "f129",
+      "word": "people",
+      "matched": "people.",
+      "tsec": 1.855,
+      "word_sec": 1.855,
+      "status": "exact"
+    },
+    {
+      "id": "f130",
+      "word": "adjudication",
+      "matched": "adjudication.",
+      "tsec": 1.327,
+      "word_sec": 1.327,
+      "status": "exact"
+    },
+    {
+      "id": "f131",
+      "word": "individuals",
+      "matched": "individuals.",
+      "tsec": 0.784,
+      "word_sec": 0.784,
+      "status": "exact"
+    },
+    {
+      "id": "f132",
+      "word": "three",
+      "matched": "three.",
+      "tsec": 5.299,
+      "word_sec": 5.299,
+      "status": "exact"
+    },
+    {
+      "id": "f133",
+      "word": "Holdings",
+      "matched": "holdings,",
+      "tsec": 4.163,
+      "word_sec": 4.163,
+      "status": "exact"
+    },
+    {
+      "id": "f134",
+      "word": "entities",
+      "matched": "entities,",
+      "tsec": 0.864,
+      "word_sec": 0.864,
+      "status": "exact"
+    },
+    {
+      "id": "f135",
+      "word": "cooperation",
+      "matched": "cooperation,",
+      "tsec": 0.96,
+      "word_sec": 0.96,
+      "status": "exact"
+    },
+    {
+      "id": "f136",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f137",
+      "word": "cooperated",
+      "matched": "cooperated",
+      "tsec": 1.333,
+      "word_sec": 1.333,
+      "status": "exact"
+    },
+    {
+      "id": "f138",
+      "word": "compliance",
+      "matched": "compliance,",
+      "tsec": 0.945,
+      "word_sec": 0.945,
+      "status": "exact"
+    },
+    {
+      "id": "f139",
+      "word": "dismissal",
+      "matched": "dismissal,",
+      "tsec": 0.801,
+      "word_sec": 0.801,
+      "status": "exact"
+    },
+    {
+      "id": "f140",
+      "word": "two",
+      "matched": "2022,",
+      "tsec": 2.914,
+      "word_sec": 2.914,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f141",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f142",
+      "word": "decade",
+      "matched": "decade,",
+      "tsec": 1.326,
+      "word_sec": 1.326,
+      "status": "exact"
+    },
+    {
+      "id": "f143",
+      "word": "dates",
+      "matched": "dates,",
+      "tsec": 0.412,
+      "word_sec": 0.412,
+      "status": "exact"
+    },
+    {
+      "id": "f144",
+      "word": "responsibility",
+      "matched": "responsibility,",
+      "tsec": 0.778,
+      "word_sec": 0.778,
+      "status": "exact"
+    },
+    {
+      "id": "f145",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f146",
+      "word": "assessed",
+      "matched": "assessed,",
+      "tsec": 1.429,
+      "word_sec": 1.429,
+      "status": "exact"
+    },
+    {
+      "id": "f147",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f148",
+      "word": "risk",
+      "matched": "risk,",
+      "tsec": 1.58,
+      "word_sec": 1.58,
+      "status": "exact"
+    },
+    {
+      "id": "f149",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f150",
+      "word": "clawback",
+      "matched": "clawback,",
+      "tsec": 1.716,
+      "word_sec": 1.716,
+      "status": "exact"
+    },
+    {
+      "id": "f151",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f152",
+      "word": "executives",
+      "matched": "executives,",
+      "tsec": 1.437,
+      "word_sec": 1.437,
+      "status": "exact"
+    },
+    {
+      "id": "f153",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f154",
+      "word": "clawback",
+      "matched": "clawback,",
+      "tsec": 2.229,
+      "word_sec": 2.229,
+      "status": "exact"
+    },
+    {
+      "id": "f155",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f156",
+      "word": "individuals",
+      "matched": "individuals.",
+      "tsec": 3.111,
+      "word_sec": 3.111,
+      "status": "exact"
+    },
+    {
+      "id": "f157",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f158",
+      "word": "profit",
+      "matched": "profit.",
+      "tsec": 2.817,
+      "word_sec": 2.817,
+      "status": "exact"
+    },
+    {
+      "id": "f159",
+      "word": "monitor",
+      "matched": "monitor,",
+      "tsec": 1.08,
+      "word_sec": 1.08,
+      "status": "exact"
+    },
+    {
+      "id": "f160",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f161",
+      "word": "government",
+      "matched": "government.",
+      "tsec": 1.446,
+      "word_sec": 1.446,
+      "status": "exact"
+    },
+    {
+      "id": "f162",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f163",
+      "word": "outside",
+      "matched": "outside,",
+      "tsec": 1.231,
+      "word_sec": 1.231,
+      "status": "exact"
+    },
+    {
+      "id": "f164",
+      "word": "agreement",
+      "matched": "agreement.",
+      "tsec": 0.797,
+      "word_sec": 0.797,
+      "status": "exact"
+    },
+    {
+      "id": "f165",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f166",
+      "word": "government",
+      "matched": "government,",
+      "tsec": 0.769,
+      "word_sec": 0.769,
+      "status": "exact"
+    },
+    {
+      "id": "f167",
+      "word": "reporting",
+      "matched": "reporting.",
+      "tsec": 0.99,
+      "word_sec": 0.99,
+      "status": "exact"
+    },
+    {
+      "id": "f168",
+      "word": "sanctions",
+      "matched": "sanctions,",
+      "tsec": 1.446,
+      "word_sec": 1.446,
+      "status": "exact"
+    },
+    {
+      "id": "f169",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f170",
+      "word": "program",
+      "matched": "program,",
+      "tsec": 0.263,
+      "word_sec": 0.263,
+      "status": "exact"
+    },
+    {
+      "id": "f171",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f172",
+      "word": "program",
+      "matched": "program,",
+      "tsec": 1.455,
+      "word_sec": 1.455,
+      "status": "exact"
+    },
+    {
+      "id": "f173",
+      "word": "agreement",
+      "matched": "agreement.",
+      "tsec": 0.796,
+      "word_sec": 0.796,
+      "status": "exact"
+    },
+    {
+      "id": "f174",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f175",
+      "word": "other",
+      "matched": "other.",
+      "tsec": 2.043,
+      "word_sec": 2.043,
+      "status": "exact"
+    },
+    {
+      "id": "f176",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f177",
+      "word": "years",
+      "matched": "years,",
+      "tsec": 0.385,
+      "word_sec": 0.385,
+      "status": "exact"
+    },
+    {
+      "id": "f178",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f179",
+      "word": "seventeen",
+      "matched": "2017,",
+      "tsec": 1.087,
+      "word_sec": 1.087,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f180",
+      "word": "compliance",
+      "matched": "compliance,",
+      "tsec": 0.983,
+      "word_sec": 0.983,
+      "status": "exact"
+    },
+    {
+      "id": "f181",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f182",
+      "word": "continued",
+      "matched": "continued.",
+      "tsec": 0.739,
+      "word_sec": 0.739,
+      "status": "exact"
+    },
+    {
+      "id": "f183",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f184",
+      "word": "two",
+      "matched": "2012-2017-2022,",
+      "tsec": 0.601,
+      "word_sec": 0.601,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f185",
+      "word": "terminated",
+      "matched": "terminated.",
+      "tsec": 2.018,
+      "word_sec": 2.018,
+      "status": "exact"
+    },
+    {
+      "id": "f186",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f187",
+      "word": "decade",
+      "matched": "decade,",
+      "tsec": 0.274,
+      "word_sec": 0.274,
+      "status": "exact"
+    },
+    {
+      "id": "f188",
+      "word": "two",
+      "matched": "2022.",
+      "tsec": 2.256,
+      "word_sec": 2.256,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f189",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f190",
+      "word": "individuals",
+      "matched": "individuals.",
+      "tsec": 0.347,
+      "word_sec": 0.347,
+      "status": "exact"
+    },
+    {
+      "id": "f191",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f192",
+      "word": "closed",
+      "matched": "closed.",
+      "tsec": 1.718,
+      "word_sec": 1.718,
+      "status": "exact"
+    },
+    {
+      "id": "f193",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f194",
+      "word": "continued",
+      "matched": "continued.",
+      "tsec": 1.179,
+      "word_sec": 1.179,
+      "status": "exact"
+    },
+    {
+      "id": "f195",
+      "word": "alerts",
+      "matched": "alerts.",
+      "tsec": 0.96,
+      "word_sec": 0.96,
+      "status": "exact"
+    },
+    {
+      "id": "f196",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f197",
+      "word": "year",
+      "matched": "year.",
+      "tsec": 0.846,
+      "word_sec": 0.846,
+      "status": "exact"
+    },
+    {
+      "id": "f198",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f199",
+      "word": "slice",
+      "matched": "slice.",
+      "tsec": 2.267,
+      "word_sec": 2.267,
+      "status": "exact"
+    },
+    {
+      "id": "f200",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f201",
+      "word": "clock",
+      "matched": "clock.",
+      "tsec": 2.106,
+      "word_sec": 2.106,
+      "status": "exact"
+    },
+    {
+      "id": "f202",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f203",
+      "word": "decade",
+      "matched": "decade.",
+      "tsec": 0.837,
+      "word_sec": 0.837,
+      "status": "exact"
+    },
+    {
+      "id": "f204",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f205",
+      "word": "years",
+      "matched": "years.",
+      "tsec": 1.053,
+      "word_sec": 1.053,
+      "status": "exact"
+    },
+    {
+      "id": "f206",
+      "word": "million",
+      "matched": "million.",
+      "tsec": 1.869,
+      "word_sec": 1.869,
+      "status": "exact"
+    },
+    {
+      "id": "f207",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f208",
+      "word": "continued",
+      "matched": "continued.",
+      "tsec": 1.22,
+      "word_sec": 1.22,
+      "status": "exact"
+    },
+    {
+      "id": "f209",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f210",
+      "word": "responsibility",
+      "matched": "responsibility.",
+      "tsec": 0.781,
+      "word_sec": 0.781,
+      "status": "exact"
+    },
+    {
+      "id": "f211",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f212",
+      "word": "ever",
+      "matched": "ever.",
+      "tsec": 1.732,
+      "word_sec": 1.732,
+      "status": "exact"
+    },
+    {
+      "id": "f213",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f214",
+      "word": "entities",
+      "matched": "entities.",
+      "tsec": 0.393,
+      "word_sec": 0.393,
+      "status": "exact"
+    },
+    {
+      "id": "f215",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f216",
+      "word": "individuals",
+      "matched": "individuals.",
+      "tsec": 0.354,
+      "word_sec": 0.354,
+      "status": "exact"
+    },
+    {
+      "id": "f217",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f218",
+      "word": "three",
+      "matched": "2-763.",
+      "tsec": 2.669,
+      "word_sec": 2.669,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f219",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f220",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f221",
+      "word": "continued",
+      "matched": "continued.",
+      "tsec": 0.443,
+      "word_sec": 0.443,
+      "status": "exact"
+    },
+    {
+      "id": "f222",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f223",
+      "word": "two",
+      "matched": "2022.",
+      "tsec": 1.075,
+      "word_sec": 1.075,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f224",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f225",
+      "word": "decade",
+      "matched": "Decade.",
+      "tsec": 0.277,
+      "word_sec": 0.277,
+      "status": "exact"
+    },
+    {
+      "id": "f226",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f227",
+      "word": "held",
+      "matched": "held.",
+      "tsec": 0.618,
+      "word_sec": 0.618,
+      "status": "exact"
+    },
+    {
+      "id": "f228",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f229",
+      "word": "three",
+      "matched": "6-3.",
+      "tsec": 2.23,
+      "word_sec": 2.23,
+      "status": "numeric_proxy"
+    },
+    {
+      "id": "f230",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f231",
+      "word": "opens",
+      "matched": "opens.",
+      "tsec": 2.414,
+      "word_sec": 2.414,
+      "status": "exact"
+    },
+    {
+      "id": "f232",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f233",
+      "word": "later",
+      "matched": "later.",
+      "tsec": 1.115,
+      "word_sec": 1.115,
+      "status": "exact"
+    },
+    {
+      "id": "f234",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f235",
+      "word": "unreviewed",
+      "matched": "unreviewed.",
+      "tsec": 1.187,
+      "word_sec": 1.187,
+      "status": "exact"
+    },
+    {
+      "id": "f236",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f237",
+      "word": "year",
+      "matched": "year.",
+      "tsec": 1.004,
+      "word_sec": 1.004,
+      "status": "exact"
+    },
+    {
+      "id": "f238",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f239",
+      "word": "responsibility",
+      "matched": "responsibility,",
+      "tsec": 0.777,
+      "word_sec": 0.777,
+      "status": "exact"
+    },
+    {
+      "id": "f240",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f241",
+      "word": "system",
+      "matched": "system,",
+      "tsec": 0.913,
+      "word_sec": 0.913,
+      "status": "exact"
+    },
+    {
+      "id": "f242",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f243",
+      "word": "running",
+      "matched": "running,",
+      "tsec": 1.063,
+      "word_sec": 1.063,
+      "status": "exact"
+    },
+    {
+      "id": "f244",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f245",
+      "word": "on",
+      "matched": "on,",
+      "tsec": 0.858,
+      "word_sec": 0.858,
+      "status": "exact"
+    },
+    {
+      "id": "f246",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f247",
+      "word": "one",
+      "matched": "one.",
+      "tsec": 0.793,
+      "word_sec": 0.793,
+      "status": "exact"
+    },
+    {
+      "id": "f248",
+      "word": null,
+      "status": "no_word"
+    },
+    {
+      "id": "f249",
+      "word": null,
+      "status": "no_word"
+    }
+  ]
+}

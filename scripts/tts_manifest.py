@@ -8,6 +8,11 @@ from pathlib import Path
 
 HOME = Path.home()
 
+CHANNEL_VOICE = "am_fenrir"
+CHANNEL_SPEED = 1.31
+VERDICT_VOICE = "af_bella"
+VERDICT_SPEED = 1.00
+
 
 def first_existing(paths):
     for path in paths:
@@ -54,8 +59,8 @@ def main():
     base_dir = manifest_path.parent
     generator = Path(args.generator) if args.generator else default_generator()
     python_bin = Path(args.python) if args.python else default_python()
-    voice = args.voice or manifest.get("voice", "bm_george")
-    speed = args.speed if args.speed is not None else float(manifest.get("speed", 1.08))
+    voice = args.voice or manifest.get("voice", CHANNEL_VOICE)
+    speed = args.speed if args.speed is not None else float(manifest.get("speed", CHANNEL_SPEED))
 
     if generator is None or not generator.exists():
         print("Error: Kokoro generate.py not found (set KOKORO_GENERATOR)", file=sys.stderr)
@@ -87,6 +92,13 @@ def main():
         output_path.parent.mkdir(parents=True, exist_ok=True)
         scene_voice = scene.get("voice", voice)
         scene_speed = float(scene.get("speed", speed))
+        expected_speed = VERDICT_SPEED if scene_voice == VERDICT_VOICE else CHANNEL_SPEED
+        if abs(scene_speed - expected_speed) > 1e-6:
+            print(
+                f"WARN {scene['id']}: speed {scene_speed} != channel standard "
+                f"{expected_speed} for {scene_voice}",
+                file=sys.stderr,
+            )
         cmd = [str(python_bin), str(generator), text, str(output_path), scene_voice, str(scene_speed)]
         print(f"TTS {scene['id']} -> {output_path}")
         result = subprocess.run(cmd)

@@ -34,7 +34,7 @@ type ViewProps = {
   cameraDurationFrames?: number;
 };
 
-const PageView: React.FC<ViewProps> = ({
+export const PageView: React.FC<ViewProps> = ({
   image,
   nativeW,
   nativeH,
@@ -145,7 +145,7 @@ const PageView: React.FC<ViewProps> = ({
   );
 };
 
-const Inset: React.FC<{ spec: InsetSpec; duration: number }> = ({ spec, duration }) => {
+export const Inset: React.FC<{ spec: InsetSpec; duration: number }> = ({ spec, duration }) => {
   return (
     <div style={{ width: 600 }}>
       <div

@@ -1,0 +1,2508 @@
+{
+  "pillar": "KRAZHA",
+  "total_s": 619.625,
+  "content_events": 672,
+  "content_events_per_min": 65.07,
+  "measured_lufs_pre": -15.8,
+  "gain_db": 0.3,
+  "target_lufs": -15.5,
+  "target_tp": -1.4,
+  "voices": [
+    {
+      "id": "f001",
+      "frame_start": 0.0,
+      "voice_start": 0.0,
+      "duration": 2.025,
+      "voice_end": 2.025,
+      "frame_end": 2.025,
+      "speaker": null,
+      "text": "Eight hundred eighty one million dollars."
+    },
+    {
+      "id": "f002",
+      "frame_start": 2.025,
+      "voice_start": 2.025,
+      "duration": 6.2,
+      "voice_end": 8.225,
+      "frame_end": 8.225,
+      "speaker": null,
+      "text": "According to the Senate Permanent Subcommittee on Investigations, that is how much drug proceeds moved through one bank."
+    },
+    {
+      "id": "f003",
+      "frame_start": 8.225,
+      "voice_start": 8.225,
+      "duration": 2.825,
+      "voice_end": 11.05,
+      "frame_end": 11.05,
+      "speaker": null,
+      "text": "The money came from Mexico. The Sinaloa Cartel."
+    },
+    {
+      "id": "f004",
+      "frame_start": 11.05,
+      "voice_start": 11.05,
+      "duration": 3.925,
+      "voice_end": 14.975,
+      "frame_end": 14.975000000000001,
+      "speaker": null,
+      "text": "The bank did not go to trial. It signed a deferred prosecution agreement."
+    },
+    {
+      "id": "f005",
+      "frame_start": 14.975,
+      "voice_start": 14.975,
+      "duration": 3.425,
+      "voice_end": 18.4,
+      "frame_end": 18.4,
+      "speaker": null,
+      "text": "HSBC's position: it cooperated. The agreement says so."
+    },
+    {
+      "id": "f006",
+      "frame_start": 18.4,
+      "voice_start": 18.4,
+      "duration": 2.175,
+      "voice_end": 20.575,
+      "frame_end": 20.575,
+      "speaker": null,
+      "text": "HSBC admitted responsibility."
+    },
+    {
+      "id": "f007",
+      "frame_start": 20.575,
+      "voice_start": 20.575,
+      "duration": 5.1,
+      "voice_end": 25.675,
+      "frame_end": 25.674999999999997,
+      "speaker": null,
+      "text": "The bank accepted responsibility. For its officers. Its directors. Its employees. Its agents."
+    },
+    {
+      "id": "f008",
+      "frame_start": 25.675,
+      "voice_start": 25.675,
+      "duration": 6.175,
+      "voice_end": 31.85,
+      "frame_end": 31.85,
+      "speaker": null,
+      "text": "According to the agreement, the defendants are two entities. HSBC Bank USA. HSBC Holdings."
+    },
+    {
+      "id": "f009",
+      "frame_start": 31.85,
+      "voice_start": 31.85,
+      "duration": 2.425,
+      "voice_end": 34.275,
+      "frame_end": 34.275,
+      "speaker": null,
+      "text": "The gateway was a currency exchange in Mexico."
+    },
+    {
+      "id": "f010",
+      "frame_start": 34.275,
+      "voice_start": 34.275,
+      "duration": 1.575,
+      "voice_end": 35.85,
+      "frame_end": 35.85,
+      "speaker": null,
+      "text": "Casa de Cambio Puebla."
+    },
+    {
+      "id": "f011",
+      "frame_start": 35.85,
+      "voice_start": 35.85,
+      "duration": 3.0,
+      "voice_end": 38.85,
+      "frame_end": 38.85,
+      "speaker": null,
+      "text": "The cash went in at the exchange. It came out in New York."
+    },
+    {
+      "id": "f012",
+      "frame_start": 38.85,
+      "voice_start": 38.85,
+      "duration": 2.35,
+      "voice_end": 41.2,
+      "frame_end": 41.2,
+      "speaker": null,
+      "text": "Seventeen thousand alerts. Unreviewed."
+    },
+    {
+      "id": "f013",
+      "frame_start": 41.2,
+      "voice_start": 41.2,
+      "duration": 4.275,
+      "voice_end": 45.475,
+      "frame_end": 45.475,
+      "speaker": null,
+      "text": "Sixty trillion dollars a year. From customers the bank rated lower risk."
+    },
+    {
+      "id": "f014",
+      "frame_start": 45.475,
+      "voice_start": 45.475,
+      "duration": 4.725,
+      "voice_end": 50.2,
+      "frame_end": 50.2,
+      "speaker": null,
+      "text": "Prosecutors described couriers bringing cash in boxes built to fit the teller window."
+    },
+    {
+      "id": "f015",
+      "frame_start": 50.2,
+      "voice_start": 50.2,
+      "duration": 5.675,
+      "voice_end": 55.875,
+      "frame_end": 55.875,
+      "speaker": null,
+      "text": "An internal email described one affiliate: no recognizable compliance or money laundering function."
+    },
+    {
+      "id": "f016",
+      "frame_start": 55.875,
+      "voice_start": 55.875,
+      "duration": 4.575,
+      "voice_end": 60.45,
+      "frame_end": 60.45,
+      "speaker": null,
+      "text": "From two thousand six to two thousand ten. At least eight hundred eighty one million."
+    },
+    {
+      "id": "f017",
+      "frame_start": 60.45,
+      "voice_start": 60.45,
+      "duration": 4.65,
+      "voice_end": 65.1,
+      "frame_end": 65.10000000000001,
+      "speaker": null,
+      "text": "The Justice Department announced a forfeiture of one point two five six billion dollars."
+    },
+    {
+      "id": "f018",
+      "frame_start": 65.1,
+      "voice_start": 65.1,
+      "duration": 2.2,
+      "voice_end": 67.3,
+      "frame_end": 67.3,
+      "speaker": null,
+      "text": "Total penalty: one point nine billion."
+    },
+    {
+      "id": "f019",
+      "frame_start": 67.3,
+      "voice_start": 67.3,
+      "duration": 4.725,
+      "voice_end": 72.025,
+      "frame_end": 72.02499999999999,
+      "speaker": null,
+      "text": "The Federal Reserve confirmed the combined total: approximately one point nine billion."
+    },
+    {
+      "id": "f020",
+      "frame_start": 72.025,
+      "voice_start": 72.025,
+      "duration": 2.525,
+      "voice_end": 74.55,
+      "frame_end": 74.55000000000001,
+      "speaker": null,
+      "text": "According to the OCC, five hundred million."
+    },
+    {
+      "id": "f021",
+      "frame_start": 74.55,
+      "voice_start": 74.55,
+      "duration": 2.75,
+      "voice_end": 77.3,
+      "frame_end": 77.3,
+      "speaker": null,
+      "text": "The Federal Reserve: one hundred sixty five million."
+    },
+    {
+      "id": "f022",
+      "frame_start": 77.3,
+      "voice_start": 77.3,
+      "duration": 3.075,
+      "voice_end": 80.375,
+      "frame_end": 80.375,
+      "speaker": null,
+      "text": "Total civil penalties: six hundred sixty five million."
+    },
+    {
+      "id": "f023",
+      "frame_start": 80.375,
+      "voice_start": 80.375,
+      "duration": 7.55,
+      "voice_end": 87.925,
+      "frame_end": 87.925,
+      "speaker": null,
+      "text": "The case: United States versus HSBC Bank USA. Case number one two dash seven six three. Eastern District of New York."
+    },
+    {
+      "id": "f024",
+      "frame_start": 87.925,
+      "voice_start": 88.425,
+      "duration": 3.325,
+      "voice_end": 91.75,
+      "frame_end": 92.25,
+      "speaker": null,
+      "text": "At least eight hundred eighty one million dollars."
+    },
+    {
+      "id": "f025",
+      "frame_start": 92.25,
+      "voice_start": 92.25,
+      "duration": 2.625,
+      "voice_end": 94.875,
+      "frame_end": 94.875,
+      "speaker": null,
+      "text": "The Senate described a pervasively polluted culture."
+    },
+    {
+      "id": "f026",
+      "frame_start": 94.875,
+      "voice_start": 94.875,
+      "duration": 2.675,
+      "voice_end": 97.55,
+      "frame_end": 97.55,
+      "speaker": null,
+      "text": "Fifteen billion in bulk cash. Not monitored."
+    },
+    {
+      "id": "f027",
+      "frame_start": 97.55,
+      "voice_start": 97.55,
+      "duration": 3.35,
+      "voice_end": 100.9,
+      "frame_end": 100.89999999999999,
+      "speaker": null,
+      "text": "Puebla grew from eighteen million to one hundred thirteen million."
+    },
+    {
+      "id": "f028",
+      "frame_start": 100.9,
+      "voice_start": 100.9,
+      "duration": 2.075,
+      "voice_end": 102.975,
+      "frame_end": 102.97500000000001,
+      "speaker": null,
+      "text": "Eighty three matters requiring attention."
+    },
+    {
+      "id": "f029",
+      "frame_start": 102.975,
+      "voice_start": 102.975,
+      "duration": 5.525,
+      "voice_end": 108.5,
+      "frame_end": 108.5,
+      "speaker": null,
+      "text": "The OCC ordered specific fixes. AML program. Bulk cash monitoring. Due diligence."
+    },
+    {
+      "id": "f030",
+      "frame_start": 108.5,
+      "voice_start": 108.5,
+      "duration": 2.3,
+      "voice_end": 110.8,
+      "frame_end": 110.8,
+      "speaker": null,
+      "text": "The agreement also required cooperation."
+    },
+    {
+      "id": "f031",
+      "frame_start": 110.8,
+      "voice_start": 110.8,
+      "duration": 4.075,
+      "voice_end": 114.875,
+      "frame_end": 114.875,
+      "speaker": null,
+      "text": "The OCC found critical deficiencies. In October two thousand ten."
+    },
+    {
+      "id": "f032",
+      "frame_start": 114.875,
+      "voice_start": 114.875,
+      "duration": 2.575,
+      "voice_end": 117.45,
+      "frame_end": 117.45,
+      "speaker": null,
+      "text": "The gap: acquisition to enforcement. Eight years."
+    },
+    {
+      "id": "f033",
+      "frame_start": 117.45,
+      "voice_start": 117.45,
+      "duration": 1.725,
+      "voice_end": 119.175,
+      "frame_end": 119.175,
+      "speaker": null,
+      "text": "No due diligence on the affiliate."
+    },
+    {
+      "id": "f034",
+      "frame_start": 119.175,
+      "voice_start": 119.175,
+      "duration": 3.55,
+      "voice_end": 122.725,
+      "frame_end": 122.725,
+      "speaker": null,
+      "text": "A policy: no due diligence on other HSBC Group affiliates."
+    },
+    {
+      "id": "f035",
+      "frame_start": 122.725,
+      "voice_start": 122.725,
+      "duration": 2.175,
+      "voice_end": 124.9,
+      "frame_end": 124.89999999999999,
+      "speaker": null,
+      "text": "No recognizable compliance function."
+    },
+    {
+      "id": "f036",
+      "frame_start": 124.9,
+      "voice_start": 124.9,
+      "duration": 4.275,
+      "voice_end": 129.175,
+      "frame_end": 129.175,
+      "speaker": null,
+      "text": "The quote was about an acquisition. The compliance function was not recognizable."
+    },
+    {
+      "id": "f037",
+      "frame_start": 129.175,
+      "voice_start": 129.175,
+      "duration": 1.65,
+      "voice_end": 130.825,
+      "frame_end": 130.82500000000002,
+      "speaker": null,
+      "text": "Eighty three. Before the order."
+    },
+    {
+      "id": "f038",
+      "frame_start": 130.825,
+      "voice_start": 130.825,
+      "duration": 3.075,
+      "voice_end": 133.9,
+      "frame_end": 133.89999999999998,
+      "speaker": null,
+      "text": "The regulator saw the backlog. It did not stop the flow."
+    },
+    {
+      "id": "f039",
+      "frame_start": 133.9,
+      "voice_start": 133.9,
+      "duration": 2.125,
+      "voice_end": 136.025,
+      "frame_end": 136.025,
+      "speaker": null,
+      "text": "The order deferred the penalty decision."
+    },
+    {
+      "id": "f040",
+      "frame_start": 136.025,
+      "voice_start": 136.025,
+      "duration": 3.525,
+      "voice_end": 139.55,
+      "frame_end": 139.55,
+      "speaker": null,
+      "text": "The Senate found the OCC tolerated the weak system for years."
+    },
+    {
+      "id": "f041",
+      "frame_start": 139.55,
+      "voice_start": 139.55,
+      "duration": 2.25,
+      "voice_end": 141.8,
+      "frame_end": 141.8,
+      "speaker": null,
+      "text": "Two streams. One correspondent account."
+    },
+    {
+      "id": "f042",
+      "frame_start": 141.8,
+      "voice_start": 141.8,
+      "duration": 3.5,
+      "voice_end": 145.3,
+      "frame_end": 145.3,
+      "speaker": null,
+      "text": "The structure matters. London. The holding company. The U.S. bank."
+    },
+    {
+      "id": "f043",
+      "frame_start": 145.3,
+      "voice_start": 145.3,
+      "duration": 8.85,
+      "voice_end": 154.15,
+      "frame_end": 154.15,
+      "speaker": null,
+      "text": "HSBC Bank USA was the federally chartered subsidiary. HSBC Holdings was the parent. Organized under the laws of England and Wales."
+    },
+    {
+      "id": "f044",
+      "frame_start": 154.15,
+      "voice_start": 154.15,
+      "duration": 5.05,
+      "voice_end": 159.2,
+      "frame_end": 159.20000000000002,
+      "speaker": null,
+      "text": "Four counts. The first: wilfully failing to maintain an effective anti-money laundering program."
+    },
+    {
+      "id": "f045",
+      "frame_start": 159.2,
+      "voice_start": 159.2,
+      "duration": 5.175,
+      "voice_end": 164.375,
+      "frame_end": 164.375,
+      "speaker": null,
+      "text": "The second: failing to conduct due diligence on correspondent bank accounts held for foreign persons."
+    },
+    {
+      "id": "f046",
+      "frame_start": 164.375,
+      "voice_start": 164.375,
+      "duration": 6.175,
+      "voice_end": 170.55,
+      "frame_end": 170.55,
+      "speaker": null,
+      "text": "The third and fourth: sanctions. The Trading with the Enemy Act. And the International Emergency Economic Powers Act."
+    },
+    {
+      "id": "f047",
+      "frame_start": 170.55,
+      "voice_start": 170.55,
+      "duration": 3.775,
+      "voice_end": 174.325,
+      "frame_end": 174.32500000000002,
+      "speaker": null,
+      "text": "The mechanism was correspondent banking. A dollar account in New York."
+    },
+    {
+      "id": "f048",
+      "frame_start": 174.325,
+      "voice_start": 174.325,
+      "duration": 4.425,
+      "voice_end": 178.75,
+      "frame_end": 178.75,
+      "speaker": null,
+      "text": "HSBC Mexico held a correspondent account at HSBC Bank USA."
+    },
+    {
+      "id": "f049",
+      "frame_start": 178.75,
+      "voice_start": 178.75,
+      "duration": 7.075,
+      "voice_end": 185.825,
+      "frame_end": 185.825,
+      "speaker": null,
+      "text": "The statement of facts: at least eight hundred eighty one million was involved in transactions in violation of the money laundering statutes."
+    },
+    {
+      "id": "f050",
+      "frame_start": 185.825,
+      "voice_start": 185.825,
+      "duration": 3.75,
+      "voice_end": 189.575,
+      "frame_end": 189.575,
+      "speaker": null,
+      "text": "A separate three hundred seventy five million: sanctions violations."
+    },
+    {
+      "id": "f051",
+      "frame_start": 189.575,
+      "voice_start": 189.575,
+      "duration": 1.95,
+      "voice_end": 191.525,
+      "frame_end": 191.52499999999998,
+      "speaker": null,
+      "text": "The cash entered through bulk deposits."
+    },
+    {
+      "id": "f052",
+      "frame_start": 191.525,
+      "voice_start": 191.525,
+      "duration": 2.375,
+      "voice_end": 193.9,
+      "frame_end": 193.9,
+      "speaker": null,
+      "text": "Bulk cash purchases. Physical dollars."
+    },
+    {
+      "id": "f053",
+      "frame_start": 193.9,
+      "voice_start": 193.9,
+      "duration": 2.35,
+      "voice_end": 196.25,
+      "frame_end": 196.25,
+      "speaker": null,
+      "text": "The boxes were built to fit the teller window."
+    },
+    {
+      "id": "f054",
+      "frame_start": 196.25,
+      "voice_start": 196.25,
+      "duration": 3.1,
+      "voice_end": 199.35,
+      "frame_end": 199.35,
+      "speaker": null,
+      "text": "Puebla to Mexico City. Mexico City to New York."
+    },
+    {
+      "id": "f055",
+      "frame_start": 199.35,
+      "voice_start": 199.35,
+      "duration": 2.1,
+      "voice_end": 201.45,
+      "frame_end": 201.45,
+      "speaker": null,
+      "text": "Casa de Cambio Puebla was the hub."
+    },
+    {
+      "id": "f056",
+      "frame_start": 201.45,
+      "voice_start": 201.45,
+      "duration": 1.725,
+      "voice_end": 203.175,
+      "frame_end": 203.17499999999998,
+      "speaker": null,
+      "text": "No due diligence on the affiliate."
+    },
+    {
+      "id": "f057",
+      "frame_start": 203.175,
+      "voice_start": 203.175,
+      "duration": 3.55,
+      "voice_end": 206.725,
+      "frame_end": 206.72500000000002,
+      "speaker": null,
+      "text": "A policy: no due diligence on other HSBC Group affiliates."
+    },
+    {
+      "id": "f058",
+      "frame_start": 206.725,
+      "voice_start": 206.725,
+      "duration": 2.175,
+      "voice_end": 208.9,
+      "frame_end": 208.9,
+      "speaker": null,
+      "text": "No recognizable compliance function."
+    },
+    {
+      "id": "f059",
+      "frame_start": 208.9,
+      "voice_start": 208.9,
+      "duration": 4.275,
+      "voice_end": 213.175,
+      "frame_end": 213.175,
+      "speaker": null,
+      "text": "The quote was about an acquisition. The compliance function was not recognizable."
+    },
+    {
+      "id": "f060",
+      "frame_start": 213.175,
+      "voice_start": 213.175,
+      "duration": 2.575,
+      "voice_end": 215.75,
+      "frame_end": 215.75,
+      "speaker": null,
+      "text": "The gap: acquisition to enforcement. Eight years."
+    },
+    {
+      "id": "f061",
+      "frame_start": 215.75,
+      "voice_start": 215.75,
+      "duration": 4.075,
+      "voice_end": 219.825,
+      "frame_end": 219.825,
+      "speaker": null,
+      "text": "The OCC found critical deficiencies. In October two thousand ten."
+    },
+    {
+      "id": "f062",
+      "frame_start": 219.825,
+      "voice_start": 219.825,
+      "duration": 4.7,
+      "voice_end": 224.525,
+      "frame_end": 224.52499999999998,
+      "speaker": null,
+      "text": "Failure to monitor bulk cash. International funds transfers. Customer backgrounds."
+    },
+    {
+      "id": "f063",
+      "frame_start": 224.525,
+      "voice_start": 224.525,
+      "duration": 2.125,
+      "voice_end": 226.65,
+      "frame_end": 226.65,
+      "speaker": null,
+      "text": "The order deferred the penalty decision."
+    },
+    {
+      "id": "f064",
+      "frame_start": 226.65,
+      "voice_start": 226.65,
+      "duration": 3.525,
+      "voice_end": 230.175,
+      "frame_end": 230.175,
+      "speaker": null,
+      "text": "The Senate found the OCC tolerated the weak system for years."
+    },
+    {
+      "id": "f065",
+      "frame_start": 230.175,
+      "voice_start": 230.175,
+      "duration": 2.075,
+      "voice_end": 232.25,
+      "frame_end": 232.25,
+      "speaker": null,
+      "text": "Eighty three matters requiring attention."
+    },
+    {
+      "id": "f066",
+      "frame_start": 232.25,
+      "voice_start": 232.25,
+      "duration": 1.65,
+      "voice_end": 233.9,
+      "frame_end": 233.9,
+      "speaker": null,
+      "text": "Eighty three. Before the order."
+    },
+    {
+      "id": "f067",
+      "frame_start": 233.9,
+      "voice_start": 233.9,
+      "duration": 3.075,
+      "voice_end": 236.975,
+      "frame_end": 236.975,
+      "speaker": null,
+      "text": "The regulator saw the backlog. It did not stop the flow."
+    },
+    {
+      "id": "f068",
+      "frame_start": 236.975,
+      "voice_start": 236.975,
+      "duration": 2.275,
+      "voice_end": 239.25,
+      "frame_end": 239.25,
+      "speaker": null,
+      "text": "Seventeen thousand alerts sat unreviewed."
+    },
+    {
+      "id": "f069",
+      "frame_start": 239.25,
+      "voice_start": 239.25,
+      "duration": 2.225,
+      "voice_end": 241.475,
+      "frame_end": 241.475,
+      "speaker": null,
+      "text": "Sixty trillion a year. Not monitored."
+    },
+    {
+      "id": "f070",
+      "frame_start": 241.475,
+      "voice_start": 241.475,
+      "duration": 5.2,
+      "voice_end": 246.675,
+      "frame_end": 246.67499999999998,
+      "speaker": null,
+      "text": "Sixty trillion is the ocean. Eight hundred eighty one million is the slice prosecutors could prove."
+    },
+    {
+      "id": "f071",
+      "frame_start": 246.675,
+      "voice_start": 246.675,
+      "duration": 2.525,
+      "voice_end": 249.2,
+      "frame_end": 249.20000000000002,
+      "speaker": null,
+      "text": "The forfeiture: one point two five six billion."
+    },
+    {
+      "id": "f072",
+      "frame_start": 249.2,
+      "voice_start": 249.2,
+      "duration": 2.525,
+      "voice_end": 251.725,
+      "frame_end": 251.725,
+      "speaker": null,
+      "text": "According to the OCC, five hundred million."
+    },
+    {
+      "id": "f073",
+      "frame_start": 251.725,
+      "voice_start": 251.725,
+      "duration": 3.425,
+      "voice_end": 255.15,
+      "frame_end": 255.15,
+      "speaker": null,
+      "text": "The Federal Reserve penalty: one hundred sixty five million."
+    },
+    {
+      "id": "f074",
+      "frame_start": 255.15,
+      "voice_start": 255.15,
+      "duration": 6.9,
+      "voice_end": 262.05,
+      "frame_end": 262.05,
+      "speaker": null,
+      "text": "One point two five six. Plus five hundred. Plus one hundred sixty five. Total: approximately one point nine two billion."
+    },
+    {
+      "id": "f075",
+      "frame_start": 262.05,
+      "voice_start": 262.05,
+      "duration": 4.325,
+      "voice_end": 266.375,
+      "frame_end": 266.375,
+      "speaker": null,
+      "text": "The Federal Reserve put the combined total at approximately one point nine billion."
+    },
+    {
+      "id": "f076",
+      "frame_start": 266.375,
+      "voice_start": 266.375,
+      "duration": 1.425,
+      "voice_end": 267.8,
+      "frame_end": 267.8,
+      "speaker": null,
+      "text": "One point nine billion."
+    },
+    {
+      "id": "f077",
+      "frame_start": 267.8,
+      "voice_start": 267.8,
+      "duration": 1.6,
+      "voice_end": 269.4,
+      "frame_end": 269.40000000000003,
+      "speaker": null,
+      "text": "The agreement: five years."
+    },
+    {
+      "id": "f078",
+      "frame_start": 269.4,
+      "voice_start": 269.4,
+      "duration": 2.4,
+      "voice_end": 271.8,
+      "frame_end": 271.79999999999995,
+      "speaker": null,
+      "text": "Breach could extend it. One additional year."
+    },
+    {
+      "id": "f079",
+      "frame_start": 271.8,
+      "voice_start": 271.8,
+      "duration": 2.725,
+      "voice_end": 274.525,
+      "frame_end": 274.52500000000003,
+      "speaker": null,
+      "text": "And the bank had to keep abiding by the OCC order."
+    },
+    {
+      "id": "f080",
+      "frame_start": 274.525,
+      "voice_start": 274.525,
+      "duration": 2.15,
+      "voice_end": 276.675,
+      "frame_end": 276.67499999999995,
+      "speaker": null,
+      "text": "Five years. Then the case would be dismissed."
+    },
+    {
+      "id": "f081",
+      "frame_start": 276.675,
+      "voice_start": 276.675,
+      "duration": 3.275,
+      "voice_end": 279.95,
+      "frame_end": 279.95,
+      "speaker": null,
+      "text": "If HSBC complied, the prosecution would be dismissed."
+    },
+    {
+      "id": "f082",
+      "frame_start": 279.95,
+      "voice_start": 279.95,
+      "duration": 3.575,
+      "voice_end": 283.525,
+      "frame_end": 283.525,
+      "speaker": null,
+      "text": "Forfeiture plus civil penalties: the full one point nine billion."
+    },
+    {
+      "id": "f083",
+      "frame_start": 283.525,
+      "voice_start": 283.525,
+      "duration": 1.925,
+      "voice_end": 285.45,
+      "frame_end": 285.45,
+      "speaker": null,
+      "text": "The signature was the end of the case."
+    },
+    {
+      "id": "f084",
+      "frame_start": 285.45,
+      "voice_start": 285.45,
+      "duration": 1.825,
+      "voice_end": 287.275,
+      "frame_end": 287.275,
+      "speaker": null,
+      "text": "The bank signed. The case closed."
+    },
+    {
+      "id": "f085",
+      "frame_start": 287.275,
+      "voice_start": 287.275,
+      "duration": 4.45,
+      "voice_end": 291.725,
+      "frame_end": 291.72499999999997,
+      "speaker": null,
+      "text": "HSBC's profit the year before the settlement: twenty one point nine billion."
+    },
+    {
+      "id": "f086",
+      "frame_start": 291.725,
+      "voice_start": 291.725,
+      "duration": 2.2,
+      "voice_end": 293.925,
+      "frame_end": 293.925,
+      "speaker": null,
+      "text": "The fine was a fraction of one year's profit."
+    },
+    {
+      "id": "f087",
+      "frame_start": 293.925,
+      "voice_start": 293.925,
+      "duration": 3.15,
+      "voice_end": 297.075,
+      "frame_end": 297.075,
+      "speaker": null,
+      "text": "Less than nine percent. Derived from the fine and the profit."
+    },
+    {
+      "id": "f088",
+      "frame_start": 297.075,
+      "voice_start": 297.075,
+      "duration": 4.075,
+      "voice_end": 301.15,
+      "frame_end": 301.15,
+      "speaker": null,
+      "text": "According to the Federal Reserve, the largest it had assessed for these violations."
+    },
+    {
+      "id": "f089",
+      "frame_start": 301.15,
+      "voice_start": 301.15,
+      "duration": 2.375,
+      "voice_end": 303.525,
+      "frame_end": 303.525,
+      "speaker": null,
+      "text": "The OCC: its largest penalty ever."
+    },
+    {
+      "id": "f090",
+      "frame_start": 303.525,
+      "voice_start": 303.525,
+      "duration": 1.225,
+      "voice_end": 304.75,
+      "frame_end": 304.75,
+      "speaker": null,
+      "text": "Largest ever."
+    },
+    {
+      "id": "f091",
+      "frame_start": 304.75,
+      "voice_start": 304.75,
+      "duration": 3.0,
+      "voice_end": 307.75,
+      "frame_end": 307.75,
+      "speaker": null,
+      "text": "The record was set in the same year as other bank settlements."
+    },
+    {
+      "id": "f092",
+      "frame_start": 307.75,
+      "voice_start": 307.75,
+      "duration": 3.05,
+      "voice_end": 310.8,
+      "frame_end": 310.8,
+      "speaker": null,
+      "text": "The Senate report described a pervasively polluted culture."
+    },
+    {
+      "id": "f093",
+      "frame_start": 310.8,
+      "voice_start": 310.8,
+      "duration": 4.675,
+      "voice_end": 315.475,
+      "frame_end": 315.475,
+      "speaker": null,
+      "text": "Mexico, the report said, was under siege from drug crime, violence, and money laundering."
+    },
+    {
+      "id": "f094",
+      "frame_start": 315.475,
+      "voice_start": 315.475,
+      "duration": 2.65,
+      "voice_end": 318.125,
+      "frame_end": 318.125,
+      "speaker": null,
+      "text": "The cartel needed dollars. The bank had dollars."
+    },
+    {
+      "id": "f095",
+      "frame_start": 318.125,
+      "voice_start": 318.125,
+      "duration": 3.2,
+      "voice_end": 321.325,
+      "frame_end": 321.325,
+      "speaker": null,
+      "text": "Pesos became dollars. Dollars became wire transfers."
+    },
+    {
+      "id": "f096",
+      "frame_start": 321.325,
+      "voice_start": 321.325,
+      "duration": 4.0,
+      "voice_end": 325.325,
+      "frame_end": 325.325,
+      "speaker": null,
+      "text": "The correspondent account was the door. The due diligence was the missing lock."
+    },
+    {
+      "id": "f097",
+      "frame_start": 325.325,
+      "voice_start": 325.325,
+      "duration": 1.2,
+      "voice_end": 326.525,
+      "frame_end": 326.525,
+      "speaker": null,
+      "text": "The door was open."
+    },
+    {
+      "id": "f098",
+      "frame_start": 326.525,
+      "voice_start": 326.525,
+      "duration": 2.325,
+      "voice_end": 328.85,
+      "frame_end": 328.84999999999997,
+      "speaker": null,
+      "text": "The charge was failure to maintain the program."
+    },
+    {
+      "id": "f099",
+      "frame_start": 328.85,
+      "voice_start": 328.85,
+      "duration": 1.825,
+      "voice_end": 330.675,
+      "frame_end": 330.675,
+      "speaker": null,
+      "text": "Failure to conduct due diligence."
+    },
+    {
+      "id": "f100",
+      "frame_start": 330.675,
+      "voice_start": 330.675,
+      "duration": 1.925,
+      "voice_end": 332.6,
+      "frame_end": 332.6,
+      "speaker": null,
+      "text": "Four requirements. Four failures."
+    },
+    {
+      "id": "f101",
+      "frame_start": 332.6,
+      "voice_start": 332.6,
+      "duration": 3.225,
+      "voice_end": 335.825,
+      "frame_end": 335.82500000000005,
+      "speaker": null,
+      "text": "The regulator had already said it: critical deficiencies."
+    },
+    {
+      "id": "f102",
+      "frame_start": 335.825,
+      "voice_start": 335.825,
+      "duration": 2.075,
+      "voice_end": 337.9,
+      "frame_end": 337.9,
+      "speaker": null,
+      "text": "Eighty three matters requiring attention."
+    },
+    {
+      "id": "f103",
+      "frame_start": 337.9,
+      "voice_start": 337.9,
+      "duration": 3.55,
+      "voice_end": 341.45,
+      "frame_end": 341.45,
+      "speaker": null,
+      "text": "Eighty three escalated. Seventeen thousand alerts accumulated."
+    },
+    {
+      "id": "f104",
+      "frame_start": 341.45,
+      "voice_start": 341.45,
+      "duration": 3.25,
+      "voice_end": 344.7,
+      "frame_end": 344.7,
+      "speaker": null,
+      "text": "The monitoring system existed. The monitoring did not."
+    },
+    {
+      "id": "f105",
+      "frame_start": 344.7,
+      "voice_start": 344.7,
+      "duration": 2.525,
+      "voice_end": 347.225,
+      "frame_end": 347.22499999999997,
+      "speaker": null,
+      "text": "Monitoring existed. Monitoring did not."
+    },
+    {
+      "id": "f106",
+      "frame_start": 347.225,
+      "voice_start": 347.225,
+      "duration": 2.625,
+      "voice_end": 349.85,
+      "frame_end": 349.85,
+      "speaker": null,
+      "text": "The Senate: the OCC tolerated it for years."
+    },
+    {
+      "id": "f107",
+      "frame_start": 349.85,
+      "voice_start": 349.85,
+      "duration": 2.05,
+      "voice_end": 351.9,
+      "frame_end": 351.90000000000003,
+      "speaker": null,
+      "text": "Five years of transaction activity."
+    },
+    {
+      "id": "f108",
+      "frame_start": 351.9,
+      "voice_start": 351.9,
+      "duration": 2.275,
+      "voice_end": 354.175,
+      "frame_end": 354.17499999999995,
+      "speaker": null,
+      "text": "The statement of facts described the conduct."
+    },
+    {
+      "id": "f109",
+      "frame_start": 354.175,
+      "voice_start": 354.175,
+      "duration": 2.65,
+      "voice_end": 356.825,
+      "frame_end": 356.825,
+      "speaker": null,
+      "text": "HSBC agreed the facts were true and accurate."
+    },
+    {
+      "id": "f110",
+      "frame_start": 356.825,
+      "voice_start": 356.825,
+      "duration": 1.2,
+      "voice_end": 358.025,
+      "frame_end": 358.025,
+      "speaker": null,
+      "text": "True and accurate."
+    },
+    {
+      "id": "f111",
+      "frame_start": 358.025,
+      "voice_start": 358.025,
+      "duration": 5.5,
+      "voice_end": 363.525,
+      "frame_end": 363.525,
+      "speaker": null,
+      "text": "Sixty trillion in activity. Eight hundred eighty one million proven. One point nine billion paid."
+    },
+    {
+      "id": "f112",
+      "frame_start": 363.525,
+      "voice_start": 363.525,
+      "duration": 2.525,
+      "voice_end": 366.05,
+      "frame_end": 366.04999999999995,
+      "speaker": null,
+      "text": "The forfeiture: one point two five six billion."
+    },
+    {
+      "id": "f113",
+      "frame_start": 366.05,
+      "voice_start": 366.05,
+      "duration": 2.025,
+      "voice_end": 368.075,
+      "frame_end": 368.075,
+      "speaker": null,
+      "text": "The OCC: five hundred million."
+    },
+    {
+      "id": "f114",
+      "frame_start": 368.075,
+      "voice_start": 368.075,
+      "duration": 2.75,
+      "voice_end": 370.825,
+      "frame_end": 370.825,
+      "speaker": null,
+      "text": "The Federal Reserve: one hundred sixty five million."
+    },
+    {
+      "id": "f115",
+      "frame_start": 370.825,
+      "voice_start": 370.825,
+      "duration": 2.65,
+      "voice_end": 373.475,
+      "frame_end": 373.47499999999997,
+      "speaker": null,
+      "text": "Total: approximately one point nine two billion."
+    },
+    {
+      "id": "f116",
+      "frame_start": 373.475,
+      "voice_start": 373.475,
+      "duration": 3.175,
+      "voice_end": 376.65,
+      "frame_end": 376.65000000000003,
+      "speaker": null,
+      "text": "The combined total: approximately one point nine billion."
+    },
+    {
+      "id": "f117",
+      "frame_start": 376.65,
+      "voice_start": 376.65,
+      "duration": 1.425,
+      "voice_end": 378.075,
+      "frame_end": 378.075,
+      "speaker": null,
+      "text": "One point nine billion."
+    },
+    {
+      "id": "f118",
+      "frame_start": 378.075,
+      "voice_start": 378.075,
+      "duration": 1.05,
+      "voice_end": 379.125,
+      "frame_end": 379.125,
+      "speaker": null,
+      "text": "Five years."
+    },
+    {
+      "id": "f119",
+      "frame_start": 379.125,
+      "voice_start": 379.125,
+      "duration": 1.175,
+      "voice_end": 380.3,
+      "frame_end": 380.3,
+      "speaker": null,
+      "text": "Then dismissal."
+    },
+    {
+      "id": "f120",
+      "frame_start": 380.3,
+      "voice_start": 380.3,
+      "duration": 0.975,
+      "voice_end": 381.275,
+      "frame_end": 381.27500000000003,
+      "speaker": null,
+      "text": "Dismissed."
+    },
+    {
+      "id": "f121",
+      "frame_start": 381.275,
+      "voice_start": 381.775,
+      "duration": 1.65,
+      "voice_end": 383.425,
+      "frame_end": 383.92499999999995,
+      "speaker": null,
+      "text": "Five years."
+    },
+    {
+      "id": "f122",
+      "frame_start": 383.925,
+      "voice_start": 383.925,
+      "duration": 1.4,
+      "voice_end": 385.325,
+      "frame_end": 385.325,
+      "speaker": null,
+      "text": "Breach could extend it."
+    },
+    {
+      "id": "f123",
+      "frame_start": 385.325,
+      "voice_start": 385.325,
+      "duration": 2.15,
+      "voice_end": 387.475,
+      "frame_end": 387.47499999999997,
+      "speaker": null,
+      "text": "And the OCC order remained in force."
+    },
+    {
+      "id": "f124",
+      "frame_start": 387.475,
+      "voice_start": 387.475,
+      "duration": 1.075,
+      "voice_end": 388.55,
+      "frame_end": 388.55,
+      "speaker": null,
+      "text": "Two clocks."
+    },
+    {
+      "id": "f125",
+      "frame_start": 388.55,
+      "voice_start": 388.55,
+      "duration": 4.225,
+      "voice_end": 392.775,
+      "frame_end": 392.77500000000003,
+      "speaker": null,
+      "text": "The OCC issued a separate order for the enterprise-wide compliance program."
+    },
+    {
+      "id": "f126",
+      "frame_start": 392.775,
+      "voice_start": 392.775,
+      "duration": 2.425,
+      "voice_end": 395.2,
+      "frame_end": 395.2,
+      "speaker": null,
+      "text": "And an agreement under the Gramm-Leach-Bliley Act."
+    },
+    {
+      "id": "f127",
+      "frame_start": 395.2,
+      "voice_start": 395.2,
+      "duration": 1.725,
+      "voice_end": 396.925,
+      "frame_end": 396.925,
+      "speaker": null,
+      "text": "The paperwork outlived the case."
+    },
+    {
+      "id": "f128",
+      "frame_start": 396.925,
+      "voice_start": 396.925,
+      "duration": 1.8,
+      "voice_end": 398.725,
+      "frame_end": 398.725,
+      "speaker": null,
+      "text": "Three documents. One bank."
+    },
+    {
+      "id": "f129",
+      "frame_start": 398.725,
+      "voice_start": 398.725,
+      "duration": 2.55,
+      "voice_end": 401.275,
+      "frame_end": 401.27500000000003,
+      "speaker": null,
+      "text": "The bank admitted responsibility for its people."
+    },
+    {
+      "id": "f130",
+      "frame_start": 401.275,
+      "voice_start": 401.275,
+      "duration": 2.325,
+      "voice_end": 403.6,
+      "frame_end": 403.59999999999997,
+      "speaker": null,
+      "text": "The agreement was not a final adjudication."
+    },
+    {
+      "id": "f131",
+      "frame_start": 403.6,
+      "voice_start": 403.6,
+      "duration": 1.65,
+      "voice_end": 405.25,
+      "frame_end": 405.25,
+      "speaker": null,
+      "text": "Admission. No individuals."
+    },
+    {
+      "id": "f132",
+      "frame_start": 405.25,
+      "voice_start": 405.25,
+      "duration": 6.0,
+      "voice_end": 411.25,
+      "frame_end": 411.25,
+      "speaker": null,
+      "text": "The case: United States versus HSBC Bank USA. Case number one two dash seven six three."
+    },
+    {
+      "id": "f133",
+      "frame_start": 411.25,
+      "voice_start": 411.25,
+      "duration": 5.0,
+      "voice_end": 416.25,
+      "frame_end": 416.25,
+      "speaker": null,
+      "text": "According to the agreement, the defendants: HSBC Bank USA. HSBC Holdings."
+    },
+    {
+      "id": "f134",
+      "frame_start": 416.25,
+      "voice_start": 416.25,
+      "duration": 1.625,
+      "voice_end": 417.875,
+      "frame_end": 417.875,
+      "speaker": null,
+      "text": "Two names. Two entities."
+    },
+    {
+      "id": "f135",
+      "frame_start": 417.875,
+      "voice_start": 417.875,
+      "duration": 2.0,
+      "voice_end": 419.875,
+      "frame_end": 419.875,
+      "speaker": null,
+      "text": "The agreement required cooperation."
+    },
+    {
+      "id": "f136",
+      "frame_start": 419.875,
+      "voice_start": 419.875,
+      "duration": 1.65,
+      "voice_end": 421.525,
+      "frame_end": 421.525,
+      "speaker": null,
+      "text": "The defense: cooperation."
+    },
+    {
+      "id": "f137",
+      "frame_start": 421.525,
+      "voice_start": 421.525,
+      "duration": 3.05,
+      "voice_end": 424.575,
+      "frame_end": 424.575,
+      "speaker": null,
+      "text": "HSBC said it had cooperated with regulators."
+    },
+    {
+      "id": "f138",
+      "frame_start": 424.575,
+      "voice_start": 424.575,
+      "duration": 1.825,
+      "voice_end": 426.4,
+      "frame_end": 426.4,
+      "speaker": null,
+      "text": "The agreement required compliance."
+    },
+    {
+      "id": "f139",
+      "frame_start": 426.4,
+      "voice_start": 426.4,
+      "duration": 1.65,
+      "voice_end": 428.05,
+      "frame_end": 428.04999999999995,
+      "speaker": null,
+      "text": "Five years. Then dismissal."
+    },
+    {
+      "id": "f140",
+      "frame_start": 428.05,
+      "voice_start": 428.05,
+      "duration": 4.15,
+      "voice_end": 432.2,
+      "frame_end": 432.2,
+      "speaker": null,
+      "text": "According to the Federal Reserve, the order was terminated in twenty twenty two."
+    },
+    {
+      "id": "f141",
+      "frame_start": 432.2,
+      "voice_start": 432.2,
+      "duration": 1.1,
+      "voice_end": 433.3,
+      "frame_end": 433.3,
+      "speaker": null,
+      "text": "A decade."
+    },
+    {
+      "id": "f142",
+      "frame_start": 433.3,
+      "voice_start": 433.3,
+      "duration": 2.075,
+      "voice_end": 435.375,
+      "frame_end": 435.375,
+      "speaker": null,
+      "text": "The order outlived the case by a decade."
+    },
+    {
+      "id": "f143",
+      "frame_start": 435.375,
+      "voice_start": 435.375,
+      "duration": 1.075,
+      "voice_end": 436.45,
+      "frame_end": 436.45,
+      "speaker": null,
+      "text": "Three dates."
+    },
+    {
+      "id": "f144",
+      "frame_start": 436.45,
+      "voice_start": 436.45,
+      "duration": 1.95,
+      "voice_end": 438.4,
+      "frame_end": 438.4,
+      "speaker": null,
+      "text": "The bank admitted responsibility."
+    },
+    {
+      "id": "f145",
+      "frame_start": 438.4,
+      "voice_start": 438.4,
+      "duration": 1.0,
+      "voice_end": 439.4,
+      "frame_end": 439.4,
+      "speaker": null,
+      "text": "Admitted."
+    },
+    {
+      "id": "f146",
+      "frame_start": 439.4,
+      "voice_start": 439.4,
+      "duration": 2.125,
+      "voice_end": 441.525,
+      "frame_end": 441.525,
+      "speaker": null,
+      "text": "The largest the OCC had ever assessed."
+    },
+    {
+      "id": "f147",
+      "frame_start": 441.525,
+      "voice_start": 441.525,
+      "duration": 1.325,
+      "voice_end": 442.85,
+      "frame_end": 442.84999999999997,
+      "speaker": null,
+      "text": "A record fine."
+    },
+    {
+      "id": "f148",
+      "frame_start": 442.85,
+      "voice_start": 442.85,
+      "duration": 2.2,
+      "voice_end": 445.05,
+      "frame_end": 445.05,
+      "speaker": null,
+      "text": "HSBC rated Puebla low risk."
+    },
+    {
+      "id": "f149",
+      "frame_start": 445.05,
+      "voice_start": 445.05,
+      "duration": 1.025,
+      "voice_end": 446.075,
+      "frame_end": 446.075,
+      "speaker": null,
+      "text": "Low risk."
+    },
+    {
+      "id": "f150",
+      "frame_start": 446.075,
+      "voice_start": 446.075,
+      "duration": 2.45,
+      "voice_end": 448.525,
+      "frame_end": 448.525,
+      "speaker": null,
+      "text": "The agreement required something else. Clawback."
+    },
+    {
+      "id": "f151",
+      "frame_start": 448.525,
+      "voice_start": 448.525,
+      "duration": 0.95,
+      "voice_end": 449.475,
+      "frame_end": 449.47499999999997,
+      "speaker": null,
+      "text": "Clawback."
+    },
+    {
+      "id": "f152",
+      "frame_start": 449.475,
+      "voice_start": 449.475,
+      "duration": 2.45,
+      "voice_end": 451.925,
+      "frame_end": 451.925,
+      "speaker": null,
+      "text": "Deferred compensation. From executives."
+    },
+    {
+      "id": "f153",
+      "frame_start": 451.925,
+      "voice_start": 451.925,
+      "duration": 1.2,
+      "voice_end": 453.125,
+      "frame_end": 453.125,
+      "speaker": null,
+      "text": "Executives."
+    },
+    {
+      "id": "f154",
+      "frame_start": 453.125,
+      "voice_start": 453.125,
+      "duration": 3.0,
+      "voice_end": 456.125,
+      "frame_end": 456.125,
+      "speaker": null,
+      "text": "The bonuses were deferred. The agreement required clawback."
+    },
+    {
+      "id": "f155",
+      "frame_start": 456.125,
+      "voice_start": 456.125,
+      "duration": 1.3,
+      "voice_end": 457.425,
+      "frame_end": 457.425,
+      "speaker": null,
+      "text": "Unprecedented."
+    },
+    {
+      "id": "f156",
+      "frame_start": 457.425,
+      "voice_start": 457.425,
+      "duration": 4.05,
+      "voice_end": 461.475,
+      "frame_end": 461.475,
+      "speaker": null,
+      "text": "The bank paid the fine. But the bank also had to claw back from individuals."
+    },
+    {
+      "id": "f157",
+      "frame_start": 461.475,
+      "voice_start": 461.475,
+      "duration": 0.95,
+      "voice_end": 462.425,
+      "frame_end": 462.425,
+      "speaker": null,
+      "text": "The fine."
+    },
+    {
+      "id": "f158",
+      "frame_start": 462.425,
+      "voice_start": 462.425,
+      "duration": 3.6,
+      "voice_end": 466.025,
+      "frame_end": 466.02500000000003,
+      "speaker": null,
+      "text": "One point nine billion. Against twenty one point nine in profit."
+    },
+    {
+      "id": "f159",
+      "frame_start": 466.025,
+      "voice_start": 466.025,
+      "duration": 1.85,
+      "voice_end": 467.875,
+      "frame_end": 467.875,
+      "speaker": null,
+      "text": "The agreement required a monitor."
+    },
+    {
+      "id": "f160",
+      "frame_start": 467.875,
+      "voice_start": 467.875,
+      "duration": 1.05,
+      "voice_end": 468.925,
+      "frame_end": 468.925,
+      "speaker": null,
+      "text": "A monitor."
+    },
+    {
+      "id": "f161",
+      "frame_start": 468.925,
+      "voice_start": 468.925,
+      "duration": 2.25,
+      "voice_end": 471.175,
+      "frame_end": 471.175,
+      "speaker": null,
+      "text": "Independent. Reporting to the government."
+    },
+    {
+      "id": "f162",
+      "frame_start": 471.175,
+      "voice_start": 471.175,
+      "duration": 1.125,
+      "voice_end": 472.3,
+      "frame_end": 472.3,
+      "speaker": null,
+      "text": "Independent."
+    },
+    {
+      "id": "f163",
+      "frame_start": 472.3,
+      "voice_start": 472.3,
+      "duration": 2.075,
+      "voice_end": 474.375,
+      "frame_end": 474.375,
+      "speaker": null,
+      "text": "Inside the bank. Reporting outside."
+    },
+    {
+      "id": "f164",
+      "frame_start": 474.375,
+      "voice_start": 474.375,
+      "duration": 1.6,
+      "voice_end": 475.975,
+      "frame_end": 475.975,
+      "speaker": null,
+      "text": "For the term of the agreement."
+    },
+    {
+      "id": "f165",
+      "frame_start": 475.975,
+      "voice_start": 475.975,
+      "duration": 1.05,
+      "voice_end": 477.025,
+      "frame_end": 477.02500000000003,
+      "speaker": null,
+      "text": "The monitor."
+    },
+    {
+      "id": "f166",
+      "frame_start": 477.025,
+      "voice_start": 477.025,
+      "duration": 1.6,
+      "voice_end": 478.625,
+      "frame_end": 478.625,
+      "speaker": null,
+      "text": "Reports to the government."
+    },
+    {
+      "id": "f167",
+      "frame_start": 478.625,
+      "voice_start": 478.625,
+      "duration": 1.825,
+      "voice_end": 480.45,
+      "frame_end": 480.45,
+      "speaker": null,
+      "text": "Inside. Outside. Reporting."
+    },
+    {
+      "id": "f168",
+      "frame_start": 480.45,
+      "voice_start": 480.45,
+      "duration": 2.3,
+      "voice_end": 482.75,
+      "frame_end": 482.75,
+      "speaker": null,
+      "text": "The scope: compliance. AML. Sanctions."
+    },
+    {
+      "id": "f169",
+      "frame_start": 482.75,
+      "voice_start": 482.75,
+      "duration": 1.025,
+      "voice_end": 483.775,
+      "frame_end": 483.775,
+      "speaker": null,
+      "text": "AML."
+    },
+    {
+      "id": "f170",
+      "frame_start": 483.775,
+      "voice_start": 483.775,
+      "duration": 1.125,
+      "voice_end": 484.9,
+      "frame_end": 484.9,
+      "speaker": null,
+      "text": "A program."
+    },
+    {
+      "id": "f171",
+      "frame_start": 484.9,
+      "voice_start": 484.9,
+      "duration": 1.125,
+      "voice_end": 486.025,
+      "frame_end": 486.025,
+      "speaker": null,
+      "text": "The program."
+    },
+    {
+      "id": "f172",
+      "frame_start": 486.025,
+      "voice_start": 486.025,
+      "duration": 2.3,
+      "voice_end": 488.325,
+      "frame_end": 488.325,
+      "speaker": null,
+      "text": "Three things. Clawback. Monitor. Program."
+    },
+    {
+      "id": "f173",
+      "frame_start": 488.325,
+      "voice_start": 488.325,
+      "duration": 1.575,
+      "voice_end": 489.9,
+      "frame_end": 489.9,
+      "speaker": null,
+      "text": "All three. In the agreement."
+    },
+    {
+      "id": "f174",
+      "frame_start": 489.9,
+      "voice_start": 489.9,
+      "duration": 1.1,
+      "voice_end": 491.0,
+      "frame_end": 491.0,
+      "speaker": null,
+      "text": "The structure."
+    },
+    {
+      "id": "f175",
+      "frame_start": 491.0,
+      "voice_start": 491.0,
+      "duration": 2.65,
+      "voice_end": 493.65,
+      "frame_end": 493.65,
+      "speaker": null,
+      "text": "The fine was one part. The reforms were the other."
+    },
+    {
+      "id": "f176",
+      "frame_start": 493.65,
+      "voice_start": 494.15,
+      "duration": 2.975,
+      "voice_end": 497.125,
+      "frame_end": 497.625,
+      "speaker": null,
+      "text": "No recognizable compliance function."
+    },
+    {
+      "id": "f177",
+      "frame_start": 497.625,
+      "voice_start": 497.625,
+      "duration": 1.05,
+      "voice_end": 498.675,
+      "frame_end": 498.675,
+      "speaker": null,
+      "text": "Five years."
+    },
+    {
+      "id": "f178",
+      "frame_start": 498.675,
+      "voice_start": 498.675,
+      "duration": 1.05,
+      "voice_end": 499.725,
+      "frame_end": 499.725,
+      "speaker": null,
+      "text": "Five years."
+    },
+    {
+      "id": "f179",
+      "frame_start": 499.725,
+      "voice_start": 499.725,
+      "duration": 2.225,
+      "voice_end": 501.95,
+      "frame_end": 501.95000000000005,
+      "speaker": null,
+      "text": "From twenty twelve. To twenty seventeen."
+    },
+    {
+      "id": "f180",
+      "frame_start": 501.95,
+      "voice_start": 501.95,
+      "duration": 1.85,
+      "voice_end": 503.8,
+      "frame_end": 503.8,
+      "speaker": null,
+      "text": "Then dismissal. Upon compliance."
+    },
+    {
+      "id": "f181",
+      "frame_start": 503.8,
+      "voice_start": 503.8,
+      "duration": 0.975,
+      "voice_end": 504.775,
+      "frame_end": 504.77500000000003,
+      "speaker": null,
+      "text": "Dismissed."
+    },
+    {
+      "id": "f182",
+      "frame_start": 504.775,
+      "voice_start": 504.775,
+      "duration": 1.575,
+      "voice_end": 506.35,
+      "frame_end": 506.34999999999997,
+      "speaker": null,
+      "text": "But the Fed order continued."
+    },
+    {
+      "id": "f183",
+      "frame_start": 506.35,
+      "voice_start": 506.35,
+      "duration": 1.025,
+      "voice_end": 507.375,
+      "frame_end": 507.375,
+      "speaker": null,
+      "text": "The order."
+    },
+    {
+      "id": "f184",
+      "frame_start": 507.375,
+      "voice_start": 507.375,
+      "duration": 2.925,
+      "voice_end": 510.3,
+      "frame_end": 510.3,
+      "speaker": null,
+      "text": "Twenty twelve. Twenty seventeen. Twenty twenty two."
+    },
+    {
+      "id": "f185",
+      "frame_start": 510.3,
+      "voice_start": 510.3,
+      "duration": 3.0,
+      "voice_end": 513.3,
+      "frame_end": 513.3,
+      "speaker": null,
+      "text": "According to the Federal Reserve, the order was terminated."
+    },
+    {
+      "id": "f186",
+      "frame_start": 513.3,
+      "voice_start": 513.3,
+      "duration": 1.025,
+      "voice_end": 514.325,
+      "frame_end": 514.3249999999999,
+      "speaker": null,
+      "text": "Ten years."
+    },
+    {
+      "id": "f187",
+      "frame_start": 514.325,
+      "voice_start": 514.325,
+      "duration": 1.1,
+      "voice_end": 515.425,
+      "frame_end": 515.4250000000001,
+      "speaker": null,
+      "text": "A decade."
+    },
+    {
+      "id": "f188",
+      "frame_start": 515.425,
+      "voice_start": 515.425,
+      "duration": 3.175,
+      "voice_end": 518.6,
+      "frame_end": 518.5999999999999,
+      "speaker": null,
+      "text": "The order ended. August twenty six. Twenty twenty two."
+    },
+    {
+      "id": "f189",
+      "frame_start": 518.6,
+      "voice_start": 518.6,
+      "duration": 1.375,
+      "voice_end": 519.975,
+      "frame_end": 519.975,
+      "speaker": null,
+      "text": "Twenty twenty two."
+    },
+    {
+      "id": "f190",
+      "frame_start": 519.975,
+      "voice_start": 519.975,
+      "duration": 1.275,
+      "voice_end": 521.25,
+      "frame_end": 521.25,
+      "speaker": null,
+      "text": "No individuals."
+    },
+    {
+      "id": "f191",
+      "frame_start": 521.25,
+      "voice_start": 521.25,
+      "duration": 1.275,
+      "voice_end": 522.525,
+      "frame_end": 522.525,
+      "speaker": null,
+      "text": "No individuals."
+    },
+    {
+      "id": "f192",
+      "frame_start": 522.525,
+      "voice_start": 522.525,
+      "duration": 2.475,
+      "voice_end": 525.0,
+      "frame_end": 525.0,
+      "speaker": null,
+      "text": "The bank admitted. The bank paid. The case closed."
+    },
+    {
+      "id": "f193",
+      "frame_start": 525.0,
+      "voice_start": 525.0,
+      "duration": 0.925,
+      "voice_end": 525.925,
+      "frame_end": 525.925,
+      "speaker": null,
+      "text": "Closed."
+    },
+    {
+      "id": "f194",
+      "frame_start": 525.925,
+      "voice_start": 525.925,
+      "duration": 2.0,
+      "voice_end": 527.925,
+      "frame_end": 527.925,
+      "speaker": null,
+      "text": "The case closed. The bank continued."
+    },
+    {
+      "id": "f195",
+      "frame_start": 527.925,
+      "voice_start": 527.925,
+      "duration": 1.675,
+      "voice_end": 529.6,
+      "frame_end": 529.5999999999999,
+      "speaker": null,
+      "text": "Seventeen thousand alerts."
+    },
+    {
+      "id": "f196",
+      "frame_start": 529.6,
+      "voice_start": 529.6,
+      "duration": 1.1,
+      "voice_end": 530.7,
+      "frame_end": 530.7,
+      "speaker": null,
+      "text": "Unreviewed."
+    },
+    {
+      "id": "f197",
+      "frame_start": 530.7,
+      "voice_start": 530.7,
+      "duration": 1.5,
+      "voice_end": 532.2,
+      "frame_end": 532.2,
+      "speaker": null,
+      "text": "Sixty trillion a year."
+    },
+    {
+      "id": "f198",
+      "frame_start": 532.2,
+      "voice_start": 532.2,
+      "duration": 1.1,
+      "voice_end": 533.3,
+      "frame_end": 533.3000000000001,
+      "speaker": null,
+      "text": "Not monitored."
+    },
+    {
+      "id": "f199",
+      "frame_start": 533.3,
+      "voice_start": 533.3,
+      "duration": 3.0,
+      "voice_end": 536.3,
+      "frame_end": 536.3,
+      "speaker": null,
+      "text": "Sixty trillion. Eight hundred eighty one million. The slice."
+    },
+    {
+      "id": "f200",
+      "frame_start": 536.3,
+      "voice_start": 536.8,
+      "duration": 1.5,
+      "voice_end": 538.3,
+      "frame_end": 538.8,
+      "speaker": null,
+      "text": "Dismissed."
+    },
+    {
+      "id": "f201",
+      "frame_start": 538.8,
+      "voice_start": 538.8,
+      "duration": 2.8,
+      "voice_end": 541.6,
+      "frame_end": 541.5999999999999,
+      "speaker": null,
+      "text": "Remediation was required. The order set the clock."
+    },
+    {
+      "id": "f202",
+      "frame_start": 541.6,
+      "voice_start": 541.6,
+      "duration": 1.25,
+      "voice_end": 542.85,
+      "frame_end": 542.85,
+      "speaker": null,
+      "text": "Remediation."
+    },
+    {
+      "id": "f203",
+      "frame_start": 542.85,
+      "voice_start": 542.85,
+      "duration": 1.625,
+      "voice_end": 544.475,
+      "frame_end": 544.475,
+      "speaker": null,
+      "text": "The order ran for a decade."
+    },
+    {
+      "id": "f204",
+      "frame_start": 544.475,
+      "voice_start": 544.475,
+      "duration": 1.1,
+      "voice_end": 545.575,
+      "frame_end": 545.575,
+      "speaker": null,
+      "text": "A decade."
+    },
+    {
+      "id": "f205",
+      "frame_start": 545.575,
+      "voice_start": 545.575,
+      "duration": 1.725,
+      "voice_end": 547.3,
+      "frame_end": 547.3000000000001,
+      "speaker": null,
+      "text": "The order span. Ten years."
+    },
+    {
+      "id": "f206",
+      "frame_start": 547.3,
+      "voice_start": 547.3,
+      "duration": 2.575,
+      "voice_end": 549.875,
+      "frame_end": 549.875,
+      "speaker": null,
+      "text": "The amount. At least eight hundred eighty one million."
+    },
+    {
+      "id": "f207",
+      "frame_start": 549.875,
+      "voice_start": 549.875,
+      "duration": 0.875,
+      "voice_end": 550.75,
+      "frame_end": 550.75,
+      "speaker": null,
+      "text": "At least."
+    },
+    {
+      "id": "f208",
+      "frame_start": 550.75,
+      "voice_start": 550.75,
+      "duration": 2.075,
+      "voice_end": 552.825,
+      "frame_end": 552.825,
+      "speaker": null,
+      "text": "The order ended. The bank continued."
+    },
+    {
+      "id": "f209",
+      "frame_start": 552.825,
+      "voice_start": 552.825,
+      "duration": 1.025,
+      "voice_end": 553.85,
+      "frame_end": 553.85,
+      "speaker": null,
+      "text": "Still here."
+    },
+    {
+      "id": "f210",
+      "frame_start": 553.85,
+      "voice_start": 553.85,
+      "duration": 1.95,
+      "voice_end": 555.8,
+      "frame_end": 555.8000000000001,
+      "speaker": null,
+      "text": "The bank admitted responsibility."
+    },
+    {
+      "id": "f211",
+      "frame_start": 555.8,
+      "voice_start": 555.8,
+      "duration": 1.0,
+      "voice_end": 556.8,
+      "frame_end": 556.8,
+      "speaker": null,
+      "text": "Admitted."
+    },
+    {
+      "id": "f212",
+      "frame_start": 556.8,
+      "voice_start": 556.8,
+      "duration": 2.375,
+      "voice_end": 559.175,
+      "frame_end": 559.175,
+      "speaker": null,
+      "text": "The OCC: its largest penalty ever."
+    },
+    {
+      "id": "f213",
+      "frame_start": 559.175,
+      "voice_start": 559.175,
+      "duration": 1.325,
+      "voice_end": 560.5,
+      "frame_end": 560.5,
+      "speaker": null,
+      "text": "A record fine."
+    },
+    {
+      "id": "f214",
+      "frame_start": 560.5,
+      "voice_start": 560.5,
+      "duration": 1.2,
+      "voice_end": 561.7,
+      "frame_end": 561.7,
+      "speaker": null,
+      "text": "Two entities."
+    },
+    {
+      "id": "f215",
+      "frame_start": 561.7,
+      "voice_start": 561.7,
+      "duration": 1.2,
+      "voice_end": 562.9,
+      "frame_end": 562.9000000000001,
+      "speaker": null,
+      "text": "Two entities."
+    },
+    {
+      "id": "f216",
+      "frame_start": 562.9,
+      "voice_start": 562.9,
+      "duration": 1.275,
+      "voice_end": 564.175,
+      "frame_end": 564.175,
+      "speaker": null,
+      "text": "No individuals."
+    },
+    {
+      "id": "f217",
+      "frame_start": 564.175,
+      "voice_start": 564.175,
+      "duration": 1.275,
+      "voice_end": 565.45,
+      "frame_end": 565.4499999999999,
+      "speaker": null,
+      "text": "No individuals."
+    },
+    {
+      "id": "f218",
+      "frame_start": 565.45,
+      "voice_start": 565.45,
+      "duration": 3.925,
+      "voice_end": 569.375,
+      "frame_end": 569.375,
+      "speaker": null,
+      "text": "The document. The DPA. Case number one two dash seven six three."
+    },
+    {
+      "id": "f219",
+      "frame_start": 569.375,
+      "voice_start": 569.375,
+      "duration": 1.1,
+      "voice_end": 570.475,
+      "frame_end": 570.475,
+      "speaker": null,
+      "text": "The document."
+    },
+    {
+      "id": "f220",
+      "frame_start": 570.475,
+      "voice_start": 570.975,
+      "duration": 3.925,
+      "voice_end": 574.9,
+      "frame_end": 575.4,
+      "speaker": null,
+      "text": "A record fine. Two entities. No individuals."
+    },
+    {
+      "id": "f221",
+      "frame_start": 575.4,
+      "voice_start": 575.4,
+      "duration": 1.325,
+      "voice_end": 576.725,
+      "frame_end": 576.725,
+      "speaker": null,
+      "text": "The bank continued."
+    },
+    {
+      "id": "f222",
+      "frame_start": 576.725,
+      "voice_start": 576.725,
+      "duration": 1.325,
+      "voice_end": 578.05,
+      "frame_end": 578.0500000000001,
+      "speaker": null,
+      "text": "The bank continued."
+    },
+    {
+      "id": "f223",
+      "frame_start": 578.05,
+      "voice_start": 578.05,
+      "duration": 2.475,
+      "voice_end": 580.525,
+      "frame_end": 580.525,
+      "speaker": null,
+      "text": "The order terminated. Twenty twenty two."
+    },
+    {
+      "id": "f224",
+      "frame_start": 580.525,
+      "voice_start": 580.525,
+      "duration": 1.125,
+      "voice_end": 581.65,
+      "frame_end": 581.65,
+      "speaker": null,
+      "text": "Terminated."
+    },
+    {
+      "id": "f225",
+      "frame_start": 581.65,
+      "voice_start": 581.65,
+      "duration": 1.1,
+      "voice_end": 582.75,
+      "frame_end": 582.75,
+      "speaker": null,
+      "text": "A decade."
+    },
+    {
+      "id": "f226",
+      "frame_start": 582.75,
+      "voice_start": 582.75,
+      "duration": 1.1,
+      "voice_end": 583.85,
+      "frame_end": 583.85,
+      "speaker": null,
+      "text": "A decade."
+    },
+    {
+      "id": "f227",
+      "frame_start": 583.85,
+      "voice_start": 583.85,
+      "duration": 1.275,
+      "voice_end": 585.125,
+      "frame_end": 585.125,
+      "speaker": null,
+      "text": "The system held."
+    },
+    {
+      "id": "f228",
+      "frame_start": 585.125,
+      "voice_start": 585.125,
+      "duration": 1.275,
+      "voice_end": 586.4,
+      "frame_end": 586.4,
+      "speaker": null,
+      "text": "The system held."
+    },
+    {
+      "id": "f229",
+      "frame_start": 586.4,
+      "voice_start": 586.4,
+      "duration": 3.475,
+      "voice_end": 589.875,
+      "frame_end": 589.875,
+      "speaker": null,
+      "text": "The DPA said. Case number one two dash seven six three."
+    },
+    {
+      "id": "f230",
+      "frame_start": 589.875,
+      "voice_start": 589.875,
+      "duration": 2.425,
+      "voice_end": 592.3,
+      "frame_end": 592.3,
+      "speaker": null,
+      "text": "Case number one two dash seven six three."
+    },
+    {
+      "id": "f231",
+      "frame_start": 592.3,
+      "voice_start": 592.3,
+      "duration": 3.125,
+      "voice_end": 595.425,
+      "frame_end": 595.425,
+      "speaker": null,
+      "text": "A bank gets caught. The customer moves. Another bank opens."
+    },
+    {
+      "id": "f232",
+      "frame_start": 595.425,
+      "voice_start": 595.425,
+      "duration": 0.975,
+      "voice_end": 596.4,
+      "frame_end": 596.4,
+      "speaker": null,
+      "text": "The pattern."
+    },
+    {
+      "id": "f233",
+      "frame_start": 596.4,
+      "voice_start": 596.4,
+      "duration": 1.8,
+      "voice_end": 598.2,
+      "frame_end": 598.1999999999999,
+      "speaker": null,
+      "text": "The same bank. Ten years later."
+    },
+    {
+      "id": "f234",
+      "frame_start": 598.2,
+      "voice_start": 598.2,
+      "duration": 1.05,
+      "voice_end": 599.25,
+      "frame_end": 599.25,
+      "speaker": null,
+      "text": "Same bank."
+    },
+    {
+      "id": "f235",
+      "frame_start": 599.25,
+      "voice_start": 599.25,
+      "duration": 2.025,
+      "voice_end": 601.275,
+      "frame_end": 601.275,
+      "speaker": null,
+      "text": "Seventeen thousand. Unreviewed."
+    },
+    {
+      "id": "f236",
+      "frame_start": 601.275,
+      "voice_start": 601.275,
+      "duration": 1.1,
+      "voice_end": 602.375,
+      "frame_end": 602.375,
+      "speaker": null,
+      "text": "Unreviewed."
+    },
+    {
+      "id": "f237",
+      "frame_start": 602.375,
+      "voice_start": 602.375,
+      "duration": 1.65,
+      "voice_end": 604.025,
+      "frame_end": 604.025,
+      "speaker": null,
+      "text": "Sixty trillion. A year."
+    },
+    {
+      "id": "f238",
+      "frame_start": 604.025,
+      "voice_start": 604.025,
+      "duration": 1.1,
+      "voice_end": 605.125,
+      "frame_end": 605.125,
+      "speaker": null,
+      "text": "Not monitored."
+    },
+    {
+      "id": "f239",
+      "frame_start": 605.125,
+      "voice_start": 605.125,
+      "duration": 1.95,
+      "voice_end": 607.075,
+      "frame_end": 607.075,
+      "speaker": null,
+      "text": "The bank admitted responsibility."
+    },
+    {
+      "id": "f240",
+      "frame_start": 607.075,
+      "voice_start": 607.075,
+      "duration": 1.0,
+      "voice_end": 608.075,
+      "frame_end": 608.075,
+      "speaker": null,
+      "text": "Admitted."
+    },
+    {
+      "id": "f241",
+      "frame_start": 608.075,
+      "voice_start": 608.075,
+      "duration": 1.625,
+      "voice_end": 609.7,
+      "frame_end": 609.7,
+      "speaker": null,
+      "text": "Four facts. One system."
+    },
+    {
+      "id": "f242",
+      "frame_start": 609.7,
+      "voice_start": 609.7,
+      "duration": 1.05,
+      "voice_end": 610.75,
+      "frame_end": 610.75,
+      "speaker": null,
+      "text": "Four facts."
+    },
+    {
+      "id": "f243",
+      "frame_start": 610.75,
+      "voice_start": 610.75,
+      "duration": 1.725,
+      "voice_end": 612.475,
+      "frame_end": 612.475,
+      "speaker": null,
+      "text": "One system. Still running."
+    },
+    {
+      "id": "f244",
+      "frame_start": 612.475,
+      "voice_start": 612.475,
+      "duration": 1.125,
+      "voice_end": 613.6,
+      "frame_end": 613.6,
+      "speaker": null,
+      "text": "Still running."
+    },
+    {
+      "id": "f245",
+      "frame_start": 613.6,
+      "voice_start": 613.6,
+      "duration": 1.375,
+      "voice_end": 614.975,
+      "frame_end": 614.975,
+      "speaker": null,
+      "text": "The system moved on."
+    },
+    {
+      "id": "f246",
+      "frame_start": 614.975,
+      "voice_start": 614.975,
+      "duration": 1.375,
+      "voice_end": 616.35,
+      "frame_end": 616.35,
+      "speaker": null,
+      "text": "The system moved on."
+    },
+    {
+      "id": "f247",
+      "frame_start": 616.35,
+      "voice_start": 616.35,
+      "duration": 1.275,
+      "voice_end": 617.625,
+      "frame_end": 617.625,
+      "speaker": null,
+      "text": "Until the next one."
+    }
+  ],
+  "music_markers": {
+    "BED": 153,
+    "DUCK": 91,
+    "SILENT": 5
+  },
+  "tracks_used": [
+    "bgm_01",
+    "bgm_02",
+    "bgm_03",
+    "bgm_04",
+    "bgm_05",
+    "bgm_06"
+  ],
+  "sfx_transient": [
+    "sub_thud",
+    "hdd_click",
+    "relay_click",
+    "marker_noise",
+    "paper_noise"
+  ],
+  "sfx_ambient": [
+    "electrical_hum",
+    "pressure_rise"
+  ],
+  "verdict_warnings": [],
+  "release_islands": 0
+}
