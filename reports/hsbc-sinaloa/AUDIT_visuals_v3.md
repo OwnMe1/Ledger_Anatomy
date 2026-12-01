@@ -85,7 +85,18 @@ AGENTS §4. If you supply or approve a licensed clip, it can be swapped in
 
 Preview: `out/stills_v3fix/f084_plate_v2_286.png`.
 
-## 4. Verdict
+## 4. Fix render (pushed and re-rendered)
+
+After the fix, CI run https://github.com/OwnMe1/Ledger_Anatomy/actions/runs/46649520463
+completed **success** and produced a new 577 s master.
+
+Frames pulled from that new MP4:
+
+- `CI_render_f084_plate_4-46.png` — map at 4:45 in a 60% HUD window over the
+  licensed HSBC-branch archive plate (+ `ARCHIVE PLATE` / `LICENSED STILL` HUDs).
+- `CI_render_f008_artifact_0-29.png` — artifact f008 still full-bleed at 0:29.
+
+## 5. Verdict
 
 - Artifacts: **6/6 delivered**, none substituted. Not a falsified report; the
   discrepancy was a brief-time vs retimed-time mismatch.
