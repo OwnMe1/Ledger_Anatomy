@@ -153,7 +153,13 @@
       "description": "Merida Yucatan Mexico - Calle 47 x Montejo",
       "width": 4608,
       "height": 2592,
-      "bytes": 322081
+      "bytes": 322081,
+      "plate_usage": {
+        "frames": [
+          "f084"
+        ],
+        "note": "background archive plate under the Puebla→NY flow HUD window (pilot v3.0 footage-accent slot); graph remains type=graph"
+      }
     },
     "teller_window": {
       "title": "File:Teller window, First National Bank, Indiana, 2026-05-15.jpg",

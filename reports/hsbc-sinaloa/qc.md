@@ -16,6 +16,7 @@ composition frame (t × 30).
 | 6:00 / 10806 | status card | `DEFERRED PROSECUTION / FIVE YEARS`; `SOURCE DPA — Cr. No. 12-763`. |
 | 8:26 / 15198 | verdict card (mid-type) | Typing animation advancing (expected at frame start). |
 | 8:29 / 15270 | verdict card (full) | `A RECORD FINE. / TWO ENTITIES. / NO INDIVIDUALS.` lime, `SOURCE OCC NR 2012-173 / DPA`. |
+| 4:45 / 8553 | graph `PLATE` | Puebla→Mexico City→New York in a 60% HUD window over a licensed HSBC-branch archive plate; license HUDs visible. |
 | 9:36 / 17295 | final type | `LEDGER ANATOMY.`, amber rule, safe. |
 
 ## Fixes / changes in this build
@@ -26,6 +27,9 @@ composition frame (t × 30).
 - Added `MicroPush` (1.00→1.04 camera push) inside every frame ≥2.5 s to hold the
   24/min perceived-density floor without adding frames (density report: 34.84/min,
   0 windows below 12).
+- Added a licensed archival background plate + 60% HUD window for the 3:18-brief
+  map (`f084`, actual 4:45) as the concept §7 footage-accent slot; no news video
+  is licensed, so an attributed still is used.
 - Earlier fixes retained: live HUD/tag separation, OCC text body cleanup, FRB
   `Terminated August 26, 2022`, `SOURCE NOTE` plaque on the 0:02 pair.
 

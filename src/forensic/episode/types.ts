@@ -86,6 +86,12 @@ export type CardSpec = {
   verdict?: boolean;
 };
 
+export type GraphPlate = {
+  image: string;
+  label?: string;
+  source?: string;
+};
+
 export type GraphSpec = {
   kind:
     | 'sankey'
@@ -121,6 +127,7 @@ export type GraphSpec = {
   label?: string;
   showWhoPays?: boolean;
   data?: any;
+  plate?: GraphPlate;
 };
 
 export type Frame = {

@@ -4774,6 +4774,11 @@
             }
           ],
           "path": "amber"
+        },
+        "plate": {
+          "image": "documents/hsbc-sinaloa/artifacts/hsbc_branch.jpg",
+          "label": "HSBC BRANCH / MEXICO",
+          "source": "Wikimedia Commons — CC BY 2.0 / VasenkaPhotography"
         }
       },
       "deliveredType": "graph",
