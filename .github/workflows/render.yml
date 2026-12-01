@@ -1,4 +1,4 @@
-name: Render Synapse / Ledger Collapse
+name: Render HSBC / Sinaloa Cartel
 
 on:
   workflow_dispatch:
@@ -7,9 +7,14 @@ on:
     paths:
       - 'src/forensic/episode/**'
       - 'public/episode/**'
-      - 'public/documents/synapse-collapse/**'
+      - 'public/documents/hsbc-sinaloa/**'
       - 'public/audio_bank/**'
+      - 'scripts/build_hsbc_audio.py'
       - 'scripts/build_episode_audio.py'
+      - 'scripts/retime_hsbc.py'
+      - 'scripts/hsbc_audio_common.py'
+      - 'scripts/synth_bed.py'
+      - 'scripts/legal_check.py'
       - '.github/workflows/render.yml'
 
 jobs:
@@ -32,7 +37,7 @@ jobs:
         run: npm ci
 
       - name: Install audio deps
-        run: python -m pip install --upgrade pip numpy soundfile scipy pyloudnorm
+        run: python -m pip install --upgrade pip numpy scipy soundfile
 
       - name: Install ffmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -44,23 +49,21 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Legal lexical gate
-        run: python scripts/legal_check.py public/episode/voice/*.txt --out out/legal_check_episode.txt
+        run: python scripts/legal_check.py public/episode/hsbc_voice_txt/*.txt --out reports/hsbc-sinaloa/legal_check.txt
 
-      - name: Build episode audio
-        run: python scripts/build_episode_audio.py
+      - name: Build HSBC episode audio
+        run: python scripts/build_hsbc_audio.py
 
       - name: Render full episode
-        run: npx remotion render EpisodeSynapse out/episode_synapse.mp4 --gl=swangle --concurrency=4 --codec=h264 --crf=18
+        run: npx remotion render EpisodeHSBC out/hsbc_sinaloa.mp4 --gl=swangle --concurrency=4 --codec=h264 --crf=18
 
       - name: Upload episode
         uses: actions/upload-artifact@v4
         with:
-          name: synapse-ledger-collapse
+          name: hsbc-sinaloa-pilot
           path: |
-            out/episode_synapse.mp4
-            public/audio/episode_final.wav
-            out/episode/audio_report.json
-            out/episode/voice_timeline.json
-            out/legal_check_episode.txt
-            reports/synapse/**
+            out/hsbc_sinaloa.mp4
+            public/audio/hsbc_episode_final.wav
+            out/hsbc/audio_report.json
+            reports/hsbc-sinaloa/**
           if-no-files-found: error

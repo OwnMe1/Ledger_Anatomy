@@ -1,0 +1,80 @@
+{
+  "hsbc_branch": {
+    "title": "File:Merida Yucatan Mexico - Calle 47 x Montejo - HSBC.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/hsbc_branch.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Merida_Yucatan_Mexico_-_Calle_47_x_Montejo_-_HSBC.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Merida_Yucatan_Mexico_-_Calle_47_x_Montejo_-_HSBC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY 2.0",
+    "artist": "VasenkaPhotography",
+    "credit": "https://www.flickr.com/photos/vasenka/11982355675/",
+    "description": "Merida Yucatan Mexico - Calle 47 x Montejo",
+    "width": 4608,
+    "height": 2592,
+    "bytes": 322081
+  },
+  "teller_window": {
+    "title": "File:Teller window, First National Bank, Indiana, 2026-05-15.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/teller_window.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Teller_window,_First_National_Bank,_Indiana,_2026-05-15.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Teller_window%2C_First_National_Bank%2C_Indiana%2C_2026-05-15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "artist": "Cbaile19",
+    "credit": "Own work",
+    "description": "Former teller window in the First National Bank, Indiana, Pennsylvania",
+    "width": 4000,
+    "height": 3000,
+    "bytes": 636531
+  },
+  "cash_truck": {
+    "title": "File:Armored Cash-in-Transit Route Truck delta 1.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/cash_truck.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Armored_Cash-in-Transit_Route_Truck_delta_1.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Armored_Cash-in-Transit_Route_Truck_delta_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 4.0",
+    "artist": "Lynx-extra",
+    "credit": "Own work",
+    "description": "Armored cash-in-transit van",
+    "width": 2000,
+    "height": 1127,
+    "bytes": 121180
+  },
+  "occ_building": {
+    "title": "File:Comptroller of the Currency HQ sign by Matthew Bisanz.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/occ_building.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Comptroller_of_the_Currency_HQ_sign_by_Matthew_Bisanz.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Comptroller_of_the_Currency_HQ_sign_by_Matthew_Bisanz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 3.0",
+    "artist": "MBisanz",
+    "credit": "Own work",
+    "description": "Sign at One Independent Square, former headquarters of the Office of the Comptroller of the Currency.",
+    "width": 2560,
+    "height": 1253,
+    "bytes": 480736
+  },
+  "courtroom": {
+    "title": "File:Beverley Guildhall Courtroom.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/courtroom.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beverley_Guildhall_Courtroom.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Beverley_Guildhall_Courtroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC0",
+    "artist": "Michael D Beckwith",
+    "credit": "Own work",
+    "description": "Here is an hdr photograph taken from the courtroom inside Beverley Guildhall.  Located in Beverley, East Riding of Yorkshire, England.",
+    "width": 8687,
+    "height": 5791,
+    "bytes": 496992
+  },
+  "server_room": {
+    "title": "File:Virginia Tech - data center.jpg",
+    "file": "public/documents/hsbc-sinaloa/artifacts/server_room.jpg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Virginia_Tech_-_data_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "license": "CC BY-SA 2.0",
+    "artist": "Christopher Bowns",
+    "credit": "https://www.flickr.com/photos/cipherswarm/2414578731/",
+    "description": "Virginia Tech - data center",
+    "width": 3264,
+    "height": 2448,
+    "bytes": 807581
+  }
+}

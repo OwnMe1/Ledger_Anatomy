@@ -157,9 +157,10 @@ def validate_markers(frames: list[dict], routing: dict):
         if marker != "SILENT":
             continue
         dur = float(f["to"]) - float(f["from"])
+        card = f.get("card") or {}
         is_verdict = (
             f.get("type") == "card"
-            and str((f.get("card") or {}).get("kind", "")).lower() == "verdict"
+            and (str(card.get("kind", "")).lower() == "verdict" or bool(card.get("verdict")))
         )
         if dur > max_s and not is_verdict:
             violations.append({"id": f.get("id"), "duration_s": round(dur, 3), "type": f.get("type")})

@@ -1,0 +1,97 @@
+time|type|event|voice|transition|dur|role|music
+4:45|документ|0:00 DPA §3: dismissal upon compliance; 0:02 маркер; HUD: DPA|The agreement said dismissal. Upon compliance.|к «compliance»|3|act2_docs|BED
+4:48|type|0:00 `DID IT HAPPEN?` инверсия 1 кадр|Did it happen?|—|2|act1_hook|DUCK
+4:50|документ|0:00 Senate PSI: Puebla as hub; 0:02 маркер; HUD: Senate PSI|Casa de Cambio Puebla. The hub.|к «hub»|3|act2_docs|BED
+4:53|type|0:00 `WHERE DID IT GO?`|Where did it go?|—|2|act1_hook|DUCK
+4:55|график|0:00 Puebla growth: $18M (2005) → $113M (2007); 0:03 столбцы; HUD: Senate PSI|Puebla grew from eighteen million to one hundred thirteen million.|к «million»|3|act3_scale|BED
+4:58|type|0:00 `THEN WHAT?`|Then what?|—|2|act1_hook|DUCK
+5:00|документ|0:00 Senate PSI: Puebla moved accounts from Wachovia to HSBC after Wachovia investigation; 0:02 маркер; HUD: Senate PSI|Puebla moved its accounts. From Wachovia. To HSBC.|к «HSBC»|3|act2_docs|BED
+5:03|type|0:00 `WHY HSBC?`|Why HSBC?|—|2|act1_hook|DUCK
+5:05|документ|0:00 DPA: defendants — two entities; 0:02 маркер на перечне сторон; HUD: DPA|According to the agreement, the defendants: two entities.|к «entities»|3|act2_docs|BED
+5:08|type|0:00 `WHY NO INDIVIDUALS?`|Why no individuals?|—|2|act1_hook|DUCK
+5:10|документ|0:00 OCC NR 2010-121: order required specific fixes; 0:02 маркер; HUD: OCC NR 2010-121|The OCC ordered specific fixes. AML program. Bulk cash monitoring. Due diligence.|к «diligence»|3|act2_docs|BED
+5:13|type|0:00 `DID THE BANK COMPLY?`|Did the bank comply?|—|2|act1_hook|DUCK
+5:15|документ|0:00 SEC Form 6-K (27 Feb 2012): profit $21.9B; 0:02 маркер; HUD: SEC Form 6-K|The year before: twenty one point nine billion in profit.|к «profit»|3|act2_docs|BED
+5:18|график|0:00 $1.921B / $21.9B = 8.78%; 0:03 анимация; HUD: derived|Less than nine percent.|к «percent»|3|act3_scale|DUCK
+5:21|вердикт-карточка (Цифра)|0:00 карточка `$881,000,000` / «at least»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI|At least eight hundred eighty one million dollars.|—|2|act3_4_verdict|SILENT
+5:23|документ|0:00 DPA §3: five-year term; 0:02 маркер; HUD: DPA|Five years.|к «years»|3|act2_docs|BED
+5:26|type|0:00 `THEN DISMISSAL.`|Then dismissal.|—|2|act1_hook|DUCK
+5:28|документ|0:00 OCC NR 2010-121: separate order; 0:02 маркер; HUD: OCC NR 2010-121|The OCC order was separate.|к «separate»|3|act2_docs|BED
+5:31|type|0:00 `DID IT OUTLIVE THE CASE?`|Did it outlive the case?|—|2|act1_hook|DUCK
+5:33|документ|0:00 FRB press release (Sept 1 2022): order terminated Aug 26 2022; 0:02 маркер; HUD: FRB 2022|According to the Federal Reserve, the order was terminated in twenty twenty two.|к «two»|3|act2_docs|BED
+5:36|type|0:00 `A DECADE.`|A decade.|—|2|act1_hook|DUCK
+5:38|документ|0:00 DPA §2: admission of responsibility for officers, directors, employees, agents; 0:02 маркер; HUD: DPA|The bank admitted responsibility for its people.|к «people»|3|act2_docs|BED
+5:41|type|0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; HUD: DPA|The defendants: two entities.|—|2|act1_hook|DUCK
+5:43|документ|0:00 Senate PSI: internal email «no recognizable compliance»; 0:02 маркер; HUD: Senate PSI|The email preceded the agreement by two years.|к «years»|3|act2_docs|BED
+5:46|type|0:00 `WHAT HAPPENED IN BETWEEN?`|What happened in between?|—|2|act1_hook|DUCK
+5:48|вердикт-карточка (Строка документа)|0:00 карточка: `«NO RECOGNIZABLE COMPLIANCE FUNCTION»` / internal email, Senate PSI; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI|No recognizable compliance function.|—|2|act3_4_verdict|SILENT
+5:50|документ|0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121|The regulator called them critical deficiencies.|к «deficiencies»|3|act2_docs|BED
+5:53|type|0:00 `THE REGULATOR SAW IT.` инверсия 1 кадр|The regulator saw it.|—|2|act1_hook|DUCK
+5:55|документ|0:00 DPA: four-count Information; 0:02 маркер; HUD: DPA|The charge: failure. Not theft.|к «theft»|3|act2_docs|BED
+5:58|type|0:00 `FAILURE. NOT THEFT.`|Failure. Not theft.|—|2|act1_hook|DUCK
+6:00|документ|0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI|The Senate: pervasively polluted culture.|к «culture»|3|act2_docs|BED
+6:03|type|0:00 `PERVASIVELY POLLUTED.`|Pervasively polluted.|—|2|act1_hook|DUCK
+6:05|документ|0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173|According to the OCC, five hundred million.|к «million»|3|act2_docs|BED
+6:08|документ|0:00 FRB 20121211b: $165M; 0:02 маркер; HUD: FRB 20121211b|According to the Federal Reserve, one hundred sixty five million.|к «million»|3|act2_docs|BED
+6:11|документ|0:00 DOJ CRM-1478: $1.256B forfeiture; 0:02 маркер; HUD: DOJ CRM-1478|According to the Justice Department, one point two five six billion.|к «billion»|3|act2_docs|BED
+6:14|график|0:00 stacked bar: $1.256B + $500M + $165M = $1.921B; 0:03; HUD: derived|Total: approximately one point nine two billion.|к «billion»|3|act3_scale|DUCK
+6:17|type|0:00 `$1.9B.`|One point nine billion.|—|2|act3_scale|BED
+6:19|документ|0:00 DPA: five-year term; 0:02 маркер; HUD: DPA|Five years.|к «years»|3|act2_docs|BED
+6:22|type|0:00 `THEN DISMISSAL.`|Then dismissal.|—|2|act1_hook|DUCK
+6:24|документ|0:00 DPA: defendants — two entities; 0:02 маркер; HUD: DPA|The defendants: two entities.|к «entities»|3|act2_docs|BED
+6:27|type|0:00 `NO INDIVIDUALS.`|No individuals.|—|2|act1_hook|DUCK
+6:29|документ|0:00 OCC NR 2012-173: largest ever; 0:02 маркер; HUD: OCC NR 2012-173|The largest the OCC had ever assessed.|к «assessed»|3|act2_docs|BED
+6:32|type|0:00 `A RECORD FINE.`|A record fine.|—|2|act3_4_verdict|BED
+6:34|документ|0:00 FRB 20121211b: largest for AML/BSA; 0:02 маркер; HUD: FRB 20121211b|The largest for these violations.|к «violations»|3|act2_docs|BED
+6:37|type|0:00 `A RECORD FINE. TWO ENTITIES.`|A record fine. Two entities.|—|2|act3_4_verdict|DUCK
+6:39|документ|0:00 DPA: dismissal upon compliance; 0:02 маркер; HUD: DPA|The case: dismissed.|к «dismissed»|3|act2_docs|BED
+6:42|type|0:00 `THE ORDER REMAINED.`|The order remained.|—|2|act3_4_verdict|BED
+6:44|документ|0:00 OCC NR 2010-121: order still in force; 0:02 маркер; HUD: OCC NR 2010-121|The OCC order: still in force.|к «force»|3|act2_docs|BED
+6:47|type|0:00 `THE BANK: STILL HERE.`|The bank: still here.|—|2|act3_4_verdict|DUCK
+6:49|документ|0:00 Senate PSI: 17,000 alerts; 0:02 маркер; HUD: Senate PSI|Seventeen thousand alerts.|к «alerts»|3|act2_docs|BED
+6:52|type|0:00 `UNREVIEWED.`|Unreviewed.|—|2|act3_4_verdict|BED
+6:54|документ|0:00 Senate PSI: $60T/year not monitored; 0:02 маркер; HUD: Senate PSI|Sixty trillion a year. Not monitored.|к «monitored»|3|act2_docs|BED
+6:57|type|0:00 `THE PATTERN.`|The pattern.|—|2|act3_4_verdict|DUCK
+6:59|график|0:00 four tiles: $1.9B / two entities / dismissed / order remained; 0:03|Four facts. One system.|к «system»|3|act3_scale|BED
+7:02|type|0:00 `FOUR FACTS. ONE SYSTEM.`|Four facts. One system.|—|2|act3_4_verdict|DUCK
+7:04|документ|0:00 DPA: full case citation; 0:02 маркер; HUD: DPA|The document: the DPA. Case number one two dash seven six three.|к «three»|3|act2_docs|BED
+7:07|type|0:00 `THE DOCUMENT.`|The document.|—|2|act3_4_verdict|BED
+7:09|документ|0:00 OCC NR 2012-173; 0:02 маркер; HUD: OCC NR 2012-173|The OCC penalty: five hundred million.|к «million»|3|act2_docs|BED
+7:12|документ|0:00 FRB 20121211b; 0:02 маркер; HUD: FRB 20121211b|The Federal Reserve penalty: one hundred sixty five million.|к «million»|3|act2_docs|DUCK
+7:15|документ|0:00 Senate PSI report cover; 0:02 маркер; HUD: Senate PSI|The Senate report: seventeen thousand alerts. Sixty trillion dollars.|к «dollars»|3|act2_docs|BED
+7:18|type|0:00 `THE RECORD.`|The record.|—|2|act3_4_verdict|DUCK
+7:20|вердикт-карточка (Приговор)|0:00 карточка `A RECORD FINE. TWO ENTITIES. NO INDIVIDUALS.`; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: OCC NR 2012-173 / DPA|A record fine. Two entities. No individuals.|—|3|act3_4_verdict|SILENT
+7:23|type|0:00 `THE SYSTEM MOVED ON.`|The system moved on.|—|2|act3_4_verdict|BED
+7:25|документ|0:00 DPA: full case citation; 0:02 зум на case number; HUD: DPA|The case: United States versus HSBC Bank USA. Case number one two dash seven six three. Eastern District of New York.|к «York»|3|act2_docs|BED
+7:28|документ|0:00 DPA: signature page; 0:02 зум 1.00→1.05; HUD: DPA|Signed.|к «signed»|2|act2_docs|DUCK
+7:30|документ|0:00 DPA: dismissal provision; 0:01 маркер; HUD: DPA|Dismissed.|к «dismissed»|2|act2_docs|BED
+7:32|type|0:00 `A RECORD. A DISMISSAL.`|A record. A dismissal.|—|2|act3_4_verdict|BED
+7:34|график|0:00 финальная сумма: $1.9B; 0:03|One point nine billion.|к «billion»|3|act3_scale|DUCK
+7:37|документ|0:00 FRB 20121211b; HUD: FRB 20121211b|According to the Federal Reserve, approximately one point nine.|к «nine»|2|act2_docs|BED
+7:39|type|0:00 `APPROXIMATELY.`|Approximately.|—|2|act3_4_verdict|DUCK
+7:41|документ|0:00 DOJ CRM-1478: $1.256B forfeiture; HUD: DOJ CRM-1478|One point two five six forfeited.|к «forfeited»|2|act2_docs|BED
+7:43|документ|0:00 OCC NR 2012-173; 0:01 маркер; HUD: OCC NR 2012-173|Five hundred million.|к «million»|2|act2_docs|DUCK
+7:45|документ|0:00 FRB 20121211b; 0:01 маркер; HUD: FRB 20121211b|One hundred sixty five million.|к «million»|2|act2_docs|BED
+7:47|график|0:00 сумма: $1.921B; 0:03|One point nine two one.|к «one»|3|act3_scale|DUCK
+7:50|type|0:00 `THE NUMBER.`|The number.|—|2|act3_4_verdict|BED
+7:52|документ|0:00 DPA: defendants — two entities; HUD: DPA|The defendants: two entities.|к «entities»|2|act2_docs|DUCK
+7:54|type|0:00 `THE DEFENDANTS.`|The defendants.|—|2|act3_4_verdict|BED
+7:56|документ|0:00 DPA: admission of responsibility; HUD: DPA|Responsibility: admitted.|к «admitted»|2|act2_docs|DUCK
+7:58|type|0:00 `THE ADMISSION.`|The admission.|—|2|act3_4_verdict|BED
+8:00|документ|0:00 DPA: five-year term; HUD: DPA|The term: five years.|к «years»|2|act2_docs|DUCK
+8:02|type|0:00 `THE TERM.`|The term.|—|2|act3_4_verdict|BED
+8:04|документ|0:00 DPA: dismissal upon compliance; HUD: DPA|The end: dismissal.|к «dismissal»|2|act2_docs|DUCK
+8:06|type|0:00 `THE END.`|The end.|—|2|act3_4_verdict|BED
+8:08|график|0:00 четыре плитки: $1.9B / two entities / admitted / dismissed; 0:03|Four facts. One system.|к «system»|3|act3_scale|DUCK
+8:11|type|0:00 `FOUR FACTS. ONE SYSTEM.`|Four facts. One system.|—|2|act3_4_verdict|BED
+8:13|документ|0:00 DPA: full case citation; 0:02 маркер на case number; HUD: DPA|The document: the deferred prosecution agreement. Case number one two dash seven six three.|к «three»|3|act2_docs|BED
+8:16|type|0:00 `THE DOCUMENT.`|The document.|—|2|act3_4_verdict|DUCK
+8:18|документ|0:00 OCC NR 2012-173; 0:01 маркер; HUD: OCC NR 2012-173|According to the OCC, five hundred million.|к «million»|2|act2_docs|BED
+8:20|документ|0:00 FRB 20121211b; 0:01 маркер; HUD: FRB 20121211b|According to the Federal Reserve, one hundred sixty five million.|к «million»|2|act2_docs|DUCK
+8:22|документ|0:00 Senate PSI report cover; 0:01 маркер; HUD: Senate PSI|According to the Senate report, seventeen thousand alerts. Sixty trillion dollars.|к «dollars»|2|act2_docs|BED
+8:24|type|0:00 `THE RECORD.`|The record.|—|2|act3_4_verdict|DUCK
+8:26|type|0:00 `THE FINE. THE DISMISSAL.`|The fine. The dismissal.|—|2|act3_4_verdict|BED
+8:28|type|0:00 `TWO ENTITIES. NO INDIVIDUALS.`|Two entities. No individuals.|—|2|act3_4_verdict|DUCK
+8:30|вердикт-карточка (Статус)|0:00 карточка `DISMISSED.` / «DPA §3»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: DPA|Dismissed.|—|3|act3_4_verdict|SILENT
+8:33|type|0:00 `THE SYSTEM MOVED ON.`; 0:02 затухание|The system moved on.|—|3|act3_4_verdict|BED
+8:36|type|0:00 чёрный фон; `LEDGER ANATOMY.`; 0:02 затухание|—|—|2|rotation|BED

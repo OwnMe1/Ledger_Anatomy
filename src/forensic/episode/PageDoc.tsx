@@ -212,11 +212,70 @@ const Inset: React.FC<{ spec: InsetSpec; duration: number }> = ({ spec, duration
 };
 
 export const DocFrame: React.FC<{ spec: DocSpec; duration: number }> = ({ spec, duration }) => {
+  const frame = useCurrentFrame();
   const hasInset = Boolean(spec.inset);
+  const cursorX = 760 + Math.sin(frame / 14) * 90;
+  const cursorY = 430 + Math.cos(frame / 17) * 34;
   const mainW = hasInset ? 1180 : PANEL_W;
   const mainH = hasInset ? 780 : PANEL_H;
   return (
     <React.Fragment>
+      {spec.live ? (
+        <React.Fragment>
+          <div
+            style={{
+              position: 'absolute',
+              left: hasInset ? 58 : 180,
+              top: hasInset ? 108 : 66,
+              width: hasInset ? 1804 : PANEL_W,
+              height: 34,
+              background: '#0A0A0F',
+              border: '1px solid rgba(0,255,255,0.45)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 8,
+              padding: '0 12px',
+              fontFamily: MONO,
+              fontSize: 10,
+              letterSpacing: '0.16em',
+              color: C.cyan,
+            }}
+          >
+            <span style={{ width: 8, height: 8, borderRadius: 8, background: C.red }} />
+            <span style={{ width: 8, height: 8, borderRadius: 8, background: C.amber }} />
+            <span style={{ width: 8, height: 8, borderRadius: 8, background: C.lime }} />
+            <span style={{ marginLeft: 10 }}>LIVE / SCREENSHOT — SENATE PSI EXHIBIT</span>
+          </div>
+          <div
+            style={{
+              position: 'absolute',
+              left: cursorX,
+              top: cursorY,
+              width: 0,
+              height: 0,
+              borderLeft: '12px solid transparent',
+              borderRight: '4px solid transparent',
+              borderTop: '18px solid #F8FAFC',
+              filter: 'drop-shadow(0 2px 3px rgba(0,0,0,0.9))',
+              zIndex: 20,
+              transform: 'rotate(-18deg)',
+            }}
+          />
+          <div
+            style={{
+              position: 'absolute',
+              left: cursorX + 14,
+              top: cursorY + 16,
+              width: 26,
+              height: 26,
+              borderRadius: 26,
+              border: `2px solid ${C.cyan}`,
+              opacity: 0.5 + 0.5 * Math.abs(Math.sin(frame / 9)),
+              zIndex: 19,
+            }}
+          />
+        </React.Fragment>
+      ) : null}
       <div
         style={{
           position: 'absolute',
@@ -229,6 +288,7 @@ export const DocFrame: React.FC<{ spec: DocSpec; duration: number }> = ({ spec, 
         }}
       >
         <div style={{ position: 'relative', width: mainW }}>
+          {!spec.live ? (
           <div
             style={{
               position: 'absolute',
@@ -246,6 +306,7 @@ export const DocFrame: React.FC<{ spec: DocSpec; duration: number }> = ({ spec, 
           >
             {spec.tag}
           </div>
+          ) : null}
           {spec.pageLabel ? (
             <div
               style={{
@@ -313,7 +374,7 @@ export const DocFrame: React.FC<{ spec: DocSpec; duration: number }> = ({ spec, 
             }}
           >
             <span>
-              CASE NO. <span style={{ color: C.cyan }}>{spec.caseNumber}</span>
+              {spec.hudLabel ?? 'CASE NO.'} <span style={{ color: C.cyan }}>{spec.caseNumber}</span>
             </span>
             <span style={{ letterSpacing: '0.12em' }}>LEDGER ANATOMY / DOCUMENT</span>
           </div>
@@ -335,7 +396,7 @@ export const DocFrame: React.FC<{ spec: DocSpec; duration: number }> = ({ spec, 
                   marginBottom: 5,
                 }}
               >
-                {spec.plaqueColor === 'red' ? 'DEFENSE RESPONSE' : 'DEFENSE POSITION'}
+                {spec.plaqueLabel ? spec.plaqueLabel : spec.plaqueColor === 'red' ? 'DEFENSE RESPONSE' : 'DEFENSE POSITION'}
               </div>
               <div style={{ fontFamily: MONO, fontSize: 20, lineHeight: 1.25, color: C.paper }}>{spec.plaque}</div>
             </div>

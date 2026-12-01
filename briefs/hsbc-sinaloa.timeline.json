@@ -1,0 +1,4182 @@
+{
+  "title": "HSBC and the Sinaloa Cartel: how a global bank became a laundry",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "duration": 576.975,
+  "frames": [
+    {
+      "id": "f001",
+      "time": "0:00",
+      "from": 0.0,
+      "to": 2.025,
+      "dur": 2.025,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:01 `$881,000,000` на чёрном; 0:03 рассыпается на пиксели",
+      "voice": {
+        "text": "Eight hundred eighty one million dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "BED",
+      "index": 1
+    },
+    {
+      "id": "f002",
+      "time": "0:02",
+      "from": 2.025,
+      "to": 8.225,
+      "dur": 6.2,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 стр. 1 Senate PSI (July 16 2012); 0:02 маркер «at least $881 million»; HUD: Senate PSI",
+      "voice": {
+        "text": "According to the Senate Permanent Subcommittee on Investigations, that is how much drug proceeds moved through one bank.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «bank»",
+      "role": "act1_hook",
+      "music": "BED",
+      "index": 2
+    },
+    {
+      "id": "f003",
+      "time": "0:08",
+      "from": 8.225,
+      "to": 11.05,
+      "dur": 2.825,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 карта Мексика → США; 0:02 стрелка-река янтарным; 0:03 метка «Sinaloa Cartel»",
+      "voice": {
+        "text": "The money came from Mexico. The Sinaloa Cartel.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Mexico»",
+      "role": "act1_hook",
+      "music": "BED",
+      "index": 3
+    },
+    {
+      "id": "f004",
+      "time": "0:11",
+      "from": 11.05,
+      "to": 14.975,
+      "dur": 3.925,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA, Cr. No. 12-763; 0:02 выделен заголовок «DEFERRED PROSECUTION AGREEMENT»; HUD: DPA",
+      "voice": {
+        "text": "The bank did not go to trial. It signed a deferred prosecution agreement.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «agreement»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 4
+    },
+    {
+      "id": "f005",
+      "time": "0:14",
+      "from": 14.975,
+      "to": 17.15,
+      "dur": 2.175,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 чёрный фон; `THE BANK ADMITTED IT.` инверсия 1 кадр",
+      "voice": {
+        "text": "HSBC admitted responsibility.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 5
+    },
+    {
+      "id": "f006",
+      "time": "0:17",
+      "from": 17.15,
+      "to": 22.25,
+      "dur": 5.1,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §2: «The HSBC Parties admit, accept and acknowledge that they are responsible»; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The bank accepted responsibility. For its officers. Its directors. Its employees. Its agents.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «agents»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 6
+    },
+    {
+      "id": "f007",
+      "time": "0:22",
+      "from": 22.25,
+      "to": 28.425,
+      "dur": 6.175,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; 0:01 HUD: `DPA, Cr. No. 12-763`",
+      "voice": {
+        "text": "According to the agreement, the defendants are two entities. HSBC Bank USA. HSBC Holdings.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 7
+    },
+    {
+      "id": "f008",
+      "time": "0:28",
+      "from": 28.425,
+      "to": 30.85,
+      "dur": 2.425,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 архивное фото: отделение HSBC в Мексике; 0:02 Ken Burns",
+      "voice": {
+        "text": "The gateway was a currency exchange in Mexico.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Mexico»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 8
+    },
+    {
+      "id": "f009",
+      "time": "0:30",
+      "from": 30.85,
+      "to": 32.425,
+      "dur": 1.575,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «Casa de Cambio Puebla»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Casa de Cambio Puebla.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Puebla»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 9
+    },
+    {
+      "id": "f010",
+      "time": "0:32",
+      "from": 32.425,
+      "to": 35.425,
+      "dur": 3.0,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 Sankey: наличные → Puebla → счёт HSBC Mexico → correspondent account в HSBC Bank USA; 0:03 красная подсветка",
+      "voice": {
+        "text": "The cash went in at the exchange. It came out in New York.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «York»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 10
+    },
+    {
+      "id": "f011",
+      "time": "0:35",
+      "from": 35.425,
+      "to": 37.775,
+      "dur": 2.35,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «17,000 unreviewed account alerts»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Seventeen thousand alerts. Unreviewed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «unreviewed»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 11
+    },
+    {
+      "id": "f012",
+      "time": "0:37",
+      "from": 37.775,
+      "to": 42.05,
+      "dur": 4.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «$60 trillion in wire transfer and account activity»; 0:02 зум 1.00→1.06; HUD: Senate PSI",
+      "voice": {
+        "text": "Sixty trillion dollars a year. From customers the bank rated lower risk.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «risk»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 12
+    },
+    {
+      "id": "f013",
+      "time": "0:42",
+      "from": 42.05,
+      "to": 46.775,
+      "dur": 4.725,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 крупный план: коробка под окно кассира; 0:02 поверх — цитата из DPA Statement of Facts",
+      "voice": {
+        "text": "Prosecutors described couriers bringing cash in boxes built to fit the teller window.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «window»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 13
+    },
+    {
+      "id": "f014",
+      "time": "0:46",
+      "from": 46.775,
+      "to": 52.45,
+      "dur": 5.675,
+      "type": "live",
+      "type_label": "live",
+      "event": "0:00 скриншот внутреннего email из Senate PSI: «no recognizable compliance or money laundering function»; 0:02 курсор выделяет строку; HUD: Senate PSI",
+      "voice": {
+        "text": "An internal email described one affiliate: no recognizable compliance or money laundering function.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «function»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 14
+    },
+    {
+      "id": "f015",
+      "time": "0:52",
+      "from": 52.45,
+      "to": 57.025,
+      "dur": 4.575,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 таймлайн 2006–2010; линия объёма растёт; 0:03 красная зона «at least $881M»",
+      "voice": {
+        "text": "From two thousand six to two thousand ten. At least eight hundred eighty one million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «ten»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 15
+    },
+    {
+      "id": "f016",
+      "time": "0:57",
+      "from": 57.025,
+      "to": 61.675,
+      "dur": 4.65,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ press release (Dec 11 2012): forfeiture $1.256 billion; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "The Justice Department announced a forfeiture of one point two five six billion dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 16
+    },
+    {
+      "id": "f017",
+      "time": "1:01",
+      "from": 61.675,
+      "to": 63.875,
+      "dur": 2.2,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `$1.9 BILLION. TOTAL.`",
+      "voice": {
+        "text": "Total penalty: one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 17
+    },
+    {
+      "id": "f018",
+      "time": "1:03",
+      "from": 63.875,
+      "to": 68.6,
+      "dur": 4.725,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Federal Reserve press release (Dec 11 2012): combined payments approximately $1.9 billion; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve confirmed the combined total: approximately one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 18
+    },
+    {
+      "id": "f019",
+      "time": "1:08",
+      "from": 68.6,
+      "to": 71.125,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC News Release 2012-173: $500 million civil money penalty; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "According to the OCC, five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 19
+    },
+    {
+      "id": "f020",
+      "time": "1:11",
+      "from": 71.125,
+      "to": 73.875,
+      "dur": 2.75,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: $165 million civil money penalty; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve: one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 20
+    },
+    {
+      "id": "f021",
+      "time": "1:13",
+      "from": 73.875,
+      "to": 76.95,
+      "dur": 3.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ CRM-1478: $665 million civil penalties total; FinCEN $500M satisfied by OCC; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "Total civil penalties: six hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 21
+    },
+    {
+      "id": "f022",
+      "time": "1:16",
+      "from": 76.95,
+      "to": 84.5,
+      "dur": 7.55,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: five-year term; Cr. No. 12-763; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The case: United States versus HSBC Bank USA. Case number one two dash seven six three. Eastern District of New York.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «York»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 22
+    },
+    {
+      "id": "f023",
+      "time": "1:24",
+      "from": 84.5,
+      "to": 88.825,
+      "dur": 4.325,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Цифра)",
+      "event": "0:00 карточка `$881,000,000` / «at least»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI",
+      "voice": {
+        "text": "At least eight hundred eighty one million dollars.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 23
+    },
+    {
+      "id": "f024",
+      "time": "1:28",
+      "from": 88.825,
+      "to": 91.45,
+      "dur": 2.625,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate described a pervasively polluted culture.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «culture»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 24
+    },
+    {
+      "id": "f025",
+      "time": "1:31",
+      "from": 91.45,
+      "to": 94.125,
+      "dur": 2.675,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 $15B bulk cash (Senate PSI); 0:03 столбец; HUD: Senate PSI",
+      "voice": {
+        "text": "Fifteen billion in bulk cash. Not monitored.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «monitored»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 25
+    },
+    {
+      "id": "f026",
+      "time": "1:34",
+      "from": 94.125,
+      "to": 97.475,
+      "dur": 3.35,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 рост Puebla: $18M (Feb 2005) → $113M (Mar 2007); 0:03 столбцы; HUD: Senate PSI",
+      "voice": {
+        "text": "Puebla grew from eighteen million to one hundred thirteen million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 26
+    },
+    {
+      "id": "f027",
+      "time": "1:37",
+      "from": 97.475,
+      "to": 99.55,
+      "dur": 2.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: 83 MRAs; 0:02 маркер; HUD: S.Hrg. 112-597",
+      "voice": {
+        "text": "Eighty three matters requiring attention.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «attention»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 27
+    },
+    {
+      "id": "f028",
+      "time": "1:39",
+      "from": 99.55,
+      "to": 105.075,
+      "dur": 5.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: order requirements (AML program, bulk cash monitoring, due diligence); 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The OCC ordered specific fixes. AML program. Bulk cash monitoring. Due diligence.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «diligence»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 28
+    },
+    {
+      "id": "f029",
+      "time": "1:45",
+      "from": 105.075,
+      "to": 107.375,
+      "dur": 2.3,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §2: cooperation language; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The agreement also required cooperation.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «cooperation»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 29
+    },
+    {
+      "id": "f030",
+      "time": "1:47",
+      "from": 107.375,
+      "to": 108.75,
+      "dur": 1.375,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE REGULATOR SAW IT.` инверсия 1 кадр; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The regulator saw it.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "BED",
+      "index": 30
+    },
+    {
+      "id": "f031",
+      "time": "1:48",
+      "from": 108.75,
+      "to": 112.25,
+      "dur": 3.5,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 block diagram: HSBC Holdings → HSBC North America → HSBC Bank USA; 0:03 подсветка стрелок",
+      "voice": {
+        "text": "The structure matters. London. The holding company. The U.S. bank.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «bank»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 31
+    },
+    {
+      "id": "f032",
+      "time": "1:52",
+      "from": 112.25,
+      "to": 121.1,
+      "dur": 8.85,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: HSBC Bank USA — federally chartered; HSBC Holdings — UK; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "HSBC Bank USA was the federally chartered subsidiary. HSBC Holdings was the parent. Organized under the laws of England and Wales.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Wales»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 32
+    },
+    {
+      "id": "f033",
+      "time": "2:01",
+      "from": 121.1,
+      "to": 126.15,
+      "dur": 5.05,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §1: count (a) failure to maintain effective AML program, §5318(h); 0:02 маркер на count (b) §5318(i); HUD: DPA",
+      "voice": {
+        "text": "Four counts. The first: wilfully failing to maintain an effective anti-money laundering program.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «program»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 33
+    },
+    {
+      "id": "f034",
+      "time": "2:06",
+      "from": 126.15,
+      "to": 131.325,
+      "dur": 5.175,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §1: count (b) due diligence on correspondent accounts, §5318(i); 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The second: failing to conduct due diligence on correspondent bank accounts held for foreign persons.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «persons»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 34
+    },
+    {
+      "id": "f035",
+      "time": "2:11",
+      "from": 131.325,
+      "to": 137.5,
+      "dur": 6.175,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §1: count (c) TWEA; (d) IEEPA; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The third and fourth: sanctions. The Trading with the Enemy Act. And the International Emergency Economic Powers Act.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Act»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 35
+    },
+    {
+      "id": "f036",
+      "time": "2:17",
+      "from": 137.5,
+      "to": 141.275,
+      "dur": 3.775,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 correspondent banking: HSBC Mexico → HSBC Bank USA dollar account → U.S. system; 0:03 стрелки янтарным",
+      "voice": {
+        "text": "The mechanism was correspondent banking. A dollar account in New York.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «York»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 36
+    },
+    {
+      "id": "f037",
+      "time": "2:21",
+      "from": 141.275,
+      "to": 145.7,
+      "dur": 4.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: HSBC Mexico «high-risk» affiliate; correspondent account; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "HSBC Mexico held a correspondent account at HSBC Bank USA.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «USA»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 37
+    },
+    {
+      "id": "f038",
+      "time": "2:25",
+      "from": 145.7,
+      "to": 152.775,
+      "dur": 7.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA Statement of Facts: «at least $881,000,000 was involved in transactions»; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The statement of facts: at least eight hundred eighty one million was involved in transactions in violation of the money laundering statutes.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «statutes»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 38
+    },
+    {
+      "id": "f039",
+      "time": "2:32",
+      "from": 152.775,
+      "to": 156.525,
+      "dur": 3.75,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: «at least $375,000,000» sanctions violations; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "A separate three hundred seventy five million: sanctions violations.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «violations»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 39
+    },
+    {
+      "id": "f040",
+      "time": "2:36",
+      "from": 156.525,
+      "to": 158.775,
+      "dur": 2.25,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 две полосы: $881M / $375M; 0:03 красная и янтарная",
+      "voice": {
+        "text": "Two streams. One correspondent account.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «account»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 40
+    },
+    {
+      "id": "f041",
+      "time": "2:38",
+      "from": 158.775,
+      "to": 160.725,
+      "dur": 1.95,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 архивное фото: грузовик с наличными / кассир; 0:02 Ken Burns",
+      "voice": {
+        "text": "The cash entered through bulk deposits.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «deposits»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 41
+    },
+    {
+      "id": "f042",
+      "time": "2:40",
+      "from": 160.725,
+      "to": 163.1,
+      "dur": 2.375,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «bulk cash purchases»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Bulk cash purchases. Physical dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dollars»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 42
+    },
+    {
+      "id": "f043",
+      "time": "2:43",
+      "from": 163.1,
+      "to": 165.45,
+      "dur": 2.35,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA / Senate PSI: «boxes designed to fit teller windows»; 0:02 выделение; HUD: DPA",
+      "voice": {
+        "text": "The boxes were built to fit the teller window.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «window»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 43
+    },
+    {
+      "id": "f044",
+      "time": "2:45",
+      "from": 165.45,
+      "to": 168.55,
+      "dur": 3.1,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 карта: Puebla → Mexico City → New York; 0:03 анимированный маршрут",
+      "voice": {
+        "text": "Puebla to Mexico City. Mexico City to New York.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «York»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 44
+    },
+    {
+      "id": "f045",
+      "time": "2:48",
+      "from": 168.55,
+      "to": 170.65,
+      "dur": 2.1,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: Puebla — hub; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Casa de Cambio Puebla was the hub.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «hub»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 45
+    },
+    {
+      "id": "f046",
+      "time": "2:50",
+      "from": 170.65,
+      "to": 172.375,
+      "dur": 1.725,
+      "type": "live",
+      "type_label": "live",
+      "event": "0:00 скриншот записи о клиенте HSBC Mexico (Senate PSI); 0:02 курсор на «no due diligence»; HUD: Senate PSI",
+      "voice": {
+        "text": "No due diligence on the affiliate.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «affiliate»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 46
+    },
+    {
+      "id": "f047",
+      "time": "2:52",
+      "from": 172.375,
+      "to": 175.925,
+      "dur": 3.55,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «a policy not to conduct due diligence on other HSBC Group Affiliates»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "A policy: no due diligence on other HSBC Group affiliates.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «affiliates»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 47
+    },
+    {
+      "id": "f048",
+      "time": "2:55",
+      "from": 175.925,
+      "to": 178.1,
+      "dur": 2.175,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `NO RECOGNIZABLE COMPLIANCE FUNCTION.` инверсия 1 кадр",
+      "voice": {
+        "text": "No recognizable compliance function.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act2_3_universal",
+      "music": "DUCK",
+      "index": 48
+    },
+    {
+      "id": "f049",
+      "time": "2:58",
+      "from": 178.1,
+      "to": 182.375,
+      "dur": 4.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI / DPA: internal email quote; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The quote was about an acquisition. The compliance function was not recognizable.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «recognizable»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 49
+    },
+    {
+      "id": "f050",
+      "time": "3:02",
+      "from": 182.375,
+      "to": 184.95,
+      "dur": 2.575,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 таймлайн: 2002 acquisition → 2010 OCC order; 0:03 красная зона «eight years»",
+      "voice": {
+        "text": "The gap: acquisition to enforcement. Eight years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 50
+    },
+    {
+      "id": "f051",
+      "time": "3:04",
+      "from": 184.95,
+      "to": 189.025,
+      "dur": 4.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The OCC found critical deficiencies. In October two thousand ten.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «ten»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 51
+    },
+    {
+      "id": "f052",
+      "time": "3:09",
+      "from": 189.025,
+      "to": 193.725,
+      "dur": 4.7,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC 2010 order: failure to monitor bulk cash, international transfers, customer background; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "Failure to monitor bulk cash. International funds transfers. Customer backgrounds.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «backgrounds»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 52
+    },
+    {
+      "id": "f053",
+      "time": "3:13",
+      "from": 193.725,
+      "to": 195.85,
+      "dur": 2.125,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC 2010 order: «does not preclude the OCC from assessing a civil money penalty»; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The order deferred the penalty decision.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «decision»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 53
+    },
+    {
+      "id": "f054",
+      "time": "3:15",
+      "from": 195.85,
+      "to": 199.375,
+      "dur": 3.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «OCC tolerated HSBC’s weak AML system for years»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate found the OCC tolerated the weak system for years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 54
+    },
+    {
+      "id": "f055",
+      "time": "3:19",
+      "from": 199.375,
+      "to": 201.45,
+      "dur": 2.075,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 83 MRAs на таймлайне; 0:03 счётчик",
+      "voice": {
+        "text": "Eighty three matters requiring attention.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «attention»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 55
+    },
+    {
+      "id": "f056",
+      "time": "3:21",
+      "from": 201.45,
+      "to": 203.1,
+      "dur": 1.65,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 S.Hrg. 112-597: 83 MRAs prior to 2010 order; 0:02 маркер; HUD: S.Hrg. 112-597",
+      "voice": {
+        "text": "Eighty three. Before the order.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «order»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 56
+    },
+    {
+      "id": "f057",
+      "time": "3:23",
+      "from": 203.1,
+      "to": 206.175,
+      "dur": 3.075,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 архивное фото: здание OCC / зал Сената; 0:02 Ken Burns",
+      "voice": {
+        "text": "The regulator saw the backlog. It did not stop the flow.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «flow»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 57
+    },
+    {
+      "id": "f058",
+      "time": "3:26",
+      "from": 206.175,
+      "to": 208.45,
+      "dur": 2.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: 17,000 unreviewed alerts; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Seventeen thousand alerts sat unreviewed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «unreviewed»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 58
+    },
+    {
+      "id": "f059",
+      "time": "3:28",
+      "from": 208.45,
+      "to": 210.675,
+      "dur": 2.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: $60 trillion/year not monitored; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Sixty trillion a year. Not monitored.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «monitored»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 59
+    },
+    {
+      "id": "f060",
+      "time": "3:30",
+      "from": 210.675,
+      "to": 215.875,
+      "dur": 5.2,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 $60T как стена; $881M как узкая полоса; 0:03 контраст",
+      "voice": {
+        "text": "Sixty trillion is the ocean. Eight hundred eighty one million is the slice prosecutors could prove.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «prove»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 60
+    },
+    {
+      "id": "f061",
+      "time": "3:35",
+      "from": 215.875,
+      "to": 218.4,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: forfeiture $1.256B; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The forfeiture: one point two five six billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 61
+    },
+    {
+      "id": "f062",
+      "time": "3:38",
+      "from": 218.4,
+      "to": 220.925,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "According to the OCC, five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 62
+    },
+    {
+      "id": "f063",
+      "time": "3:40",
+      "from": 220.925,
+      "to": 224.35,
+      "dur": 3.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: $165M; 0:01 маркер на строке; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve penalty: one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 63
+    },
+    {
+      "id": "f064",
+      "time": "3:44",
+      "from": 224.35,
+      "to": 231.25,
+      "dur": 6.9,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 stacked bar: $1.256B + $500M + $165M = $1.921B; 0:03 итог",
+      "voice": {
+        "text": "One point two five six. Plus five hundred. Plus one hundred sixty five. Total: approximately one point nine two billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 64
+    },
+    {
+      "id": "f065",
+      "time": "3:51",
+      "from": 231.25,
+      "to": 235.575,
+      "dur": 4.325,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: combined total approximately $1.9B; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve put the combined total at approximately one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 65
+    },
+    {
+      "id": "f066",
+      "time": "3:55",
+      "from": 235.575,
+      "to": 237.0,
+      "dur": 1.425,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `$1.9B.` инверсия 1 кадр",
+      "voice": {
+        "text": "One point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 66
+    },
+    {
+      "id": "f067",
+      "time": "3:57",
+      "from": 237.0,
+      "to": 238.6,
+      "dur": 1.6,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: five-year term; §3; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The agreement: five years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 67
+    },
+    {
+      "id": "f068",
+      "time": "3:58",
+      "from": 238.6,
+      "to": 241.0,
+      "dur": 2.4,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: breach → extension up to one year; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Breach could extend it. One additional year.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «year»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 68
+    },
+    {
+      "id": "f069",
+      "time": "4:01",
+      "from": 241.0,
+      "to": 243.725,
+      "dur": 2.725,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: continue abiding by OCC Cease and Desist Order (Oct 6 2010); 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "And the bank had to keep abiding by the OCC order.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «order»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 69
+    },
+    {
+      "id": "f070",
+      "time": "4:03",
+      "from": 243.725,
+      "to": 245.875,
+      "dur": 2.15,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 двойной таймлайн: 2012 DPA term → 2017; 0:03 маркер «no prosecution»",
+      "voice": {
+        "text": "Five years. Then the case would be dismissed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissed»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 70
+    },
+    {
+      "id": "f071",
+      "time": "4:05",
+      "from": 245.875,
+      "to": 249.15,
+      "dur": 3.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: dismissal upon compliance; §3; 0:01 маркер на «dismissal»; HUD: DPA",
+      "voice": {
+        "text": "If HSBC complied, the prosecution would be dismissed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissed»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 71
+    },
+    {
+      "id": "f072",
+      "time": "4:09",
+      "from": 249.15,
+      "to": 252.725,
+      "dur": 3.575,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ CRM-1478: $1.256B forfeiture + $665M civil penalties; 0:02 маркер; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "Forfeiture plus civil penalties: the full one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 72
+    },
+    {
+      "id": "f073",
+      "time": "4:12",
+      "from": 252.725,
+      "to": 255.075,
+      "dur": 2.35,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 архивное фото: подписание документа / зал суда; 0:02 Ken Burns",
+      "voice": {
+        "text": "The signature was the end of the criminal case.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «case»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 73
+    },
+    {
+      "id": "f074",
+      "time": "4:15",
+      "from": 255.075,
+      "to": 256.9,
+      "dur": 1.825,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE BANK SIGNED. THE CASE CLOSED.` инверсия 1 кадр",
+      "voice": {
+        "text": "The bank signed. The case closed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act2_3_universal",
+      "music": "DUCK",
+      "index": 74
+    },
+    {
+      "id": "f075",
+      "time": "4:16",
+      "from": 256.9,
+      "to": 261.35,
+      "dur": 4.45,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 сравнение: profit 2011 ($21.9B) vs. штраф ($1.9B); 0:03 столбцы; HUD: SEC Form 6-K",
+      "voice": {
+        "text": "HSBC’s profit the year before the settlement: twenty one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 75
+    },
+    {
+      "id": "f076",
+      "time": "4:21",
+      "from": 261.35,
+      "to": 263.55,
+      "dur": 2.2,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 SEC Form 6-K (27 Feb 2012): pre-tax profit $21.9B; 0:02 маркер; HUD: SEC Form 6-K",
+      "voice": {
+        "text": "The fine was a fraction of one year’s profit.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «profit»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 76
+    },
+    {
+      "id": "f077",
+      "time": "4:23",
+      "from": 263.55,
+      "to": 266.7,
+      "dur": 3.15,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 проценты: $1.921B / $21.9B ≈ 8.78%; 0:03 анимация; HUD: derived",
+      "voice": {
+        "text": "Less than nine percent. Derived from the fine and the profit.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «percent»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 77
+    },
+    {
+      "id": "f078",
+      "time": "4:26",
+      "from": 266.7,
+      "to": 270.775,
+      "dur": 4.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: «largest the Federal Reserve has assessed» for AML/BSA; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "According to the Federal Reserve, the largest it had assessed for these violations.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «violations»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 78
+    },
+    {
+      "id": "f079",
+      "time": "4:30",
+      "from": 270.775,
+      "to": 273.15,
+      "dur": 2.375,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: «largest penalty ever assessed by the OCC»; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "The OCC: its largest penalty ever.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «ever»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 79
+    },
+    {
+      "id": "f080",
+      "time": "4:33",
+      "from": 273.15,
+      "to": 274.375,
+      "dur": 1.225,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `LARGEST EVER.` инверсия 1 кадр",
+      "voice": {
+        "text": "Largest ever.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 80
+    },
+    {
+      "id": "f081",
+      "time": "4:34",
+      "from": 274.375,
+      "to": 277.375,
+      "dur": 3.0,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 контекст: другие урегулирования 2012 (обзор, без утверждений о вине); 0:03 столбцы",
+      "voice": {
+        "text": "The record was set in the same year as other bank settlements.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «settlements»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 81
+    },
+    {
+      "id": "f082",
+      "time": "4:37",
+      "from": 277.375,
+      "to": 280.425,
+      "dur": 3.05,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate report described a pervasively polluted culture.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «culture»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 82
+    },
+    {
+      "id": "f083",
+      "time": "4:40",
+      "from": 280.425,
+      "to": 285.1,
+      "dur": 4.675,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: Mexico «under siege from drug crime, violence and money laundering»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Mexico, the report said, was under siege from drug crime, violence, and money laundering.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «laundering»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 83
+    },
+    {
+      "id": "f084",
+      "time": "4:45",
+      "from": 285.1,
+      "to": 287.75,
+      "dur": 2.65,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 карта Puebla → Mexico City → New York (замена футажа); 0:03 анимация",
+      "voice": {
+        "text": "The cartel needed dollars. The bank had dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dollars»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 84
+    },
+    {
+      "id": "f085",
+      "time": "4:47",
+      "from": 287.75,
+      "to": 290.95,
+      "dur": 3.2,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 Sankey: песо → доллары → correspondent account → США; 0:03 янтарная линия",
+      "voice": {
+        "text": "Pesos became dollars. Dollars became wire transfers.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «transfers»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 85
+    },
+    {
+      "id": "f086",
+      "time": "4:50",
+      "from": 290.95,
+      "to": 294.95,
+      "dur": 4.0,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: correspondent account due diligence failure, §5318(i); 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The correspondent account was the door. The due diligence was the missing lock.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «lock»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 86
+    },
+    {
+      "id": "f087",
+      "time": "4:54",
+      "from": 294.95,
+      "to": 296.65,
+      "dur": 1.7,
+      "type": "live",
+      "type_label": "live",
+      "event": "0:00 скриншот внутренней переписки HSBC (DPA / Senate PSI); 0:02 курсор; HUD: DPA",
+      "voice": {
+        "text": "Internal warnings existed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «existed»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 87
+    },
+    {
+      "id": "f088",
+      "time": "4:56",
+      "from": 296.65,
+      "to": 298.3,
+      "dur": 1.65,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: internal email «no recognizable…»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The warnings described the gap.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «gap»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 88
+    },
+    {
+      "id": "f089",
+      "time": "4:58",
+      "from": 298.3,
+      "to": 299.5,
+      "dur": 1.2,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DOOR WAS OPEN.` инверсия 1 кадр",
+      "voice": {
+        "text": "The door was open.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act2_3_universal",
+      "music": "DUCK",
+      "index": 89
+    },
+    {
+      "id": "f090",
+      "time": "4:59",
+      "from": 299.5,
+      "to": 302.85,
+      "dur": 3.35,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: four-count Information; failure to maintain AML program; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The charge was not theft. It was failure to maintain the program.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «program»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 90
+    },
+    {
+      "id": "f091",
+      "time": "5:02",
+      "from": 302.85,
+      "to": 304.675,
+      "dur": 1.825,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: failure to conduct due diligence; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Failure to conduct due diligence.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «diligence»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 91
+    },
+    {
+      "id": "f092",
+      "time": "5:04",
+      "from": 304.675,
+      "to": 306.6,
+      "dur": 1.925,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 чек-лист: AML / due diligence / sanctions / monitoring; 0:03 галочки отсутствуют",
+      "voice": {
+        "text": "Four requirements. Four failures.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «failures»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 92
+    },
+    {
+      "id": "f093",
+      "time": "5:06",
+      "from": 306.6,
+      "to": 309.825,
+      "dur": 3.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The regulator had already said it: critical deficiencies.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «deficiencies»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 93
+    },
+    {
+      "id": "f094",
+      "time": "5:09",
+      "from": 309.825,
+      "to": 311.9,
+      "dur": 2.075,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 S.Hrg. 112-597: 83 MRAs; 0:02 маркер; HUD: S.Hrg. 112-597",
+      "voice": {
+        "text": "Eighty three matters requiring attention.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «attention»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 94
+    },
+    {
+      "id": "f095",
+      "time": "5:11",
+      "from": 311.9,
+      "to": 315.45,
+      "dur": 3.55,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 счётчик 83 → 17,000; 0:03",
+      "voice": {
+        "text": "Eighty three escalated. Seventeen thousand alerts accumulated.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «accumulated»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 95
+    },
+    {
+      "id": "f096",
+      "time": "5:15",
+      "from": 315.45,
+      "to": 317.475,
+      "dur": 2.025,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: 17,000 unreviewed; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Seventeen thousand. Unreviewed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «unreviewed»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 96
+    },
+    {
+      "id": "f097",
+      "time": "5:17",
+      "from": 317.475,
+      "to": 319.7,
+      "dur": 2.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: $60T/year not monitored; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Sixty trillion a year. Not monitored.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «monitored»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 97
+    },
+    {
+      "id": "f098",
+      "time": "5:19",
+      "from": 319.7,
+      "to": 322.95,
+      "dur": 3.25,
+      "type": "артефакт",
+      "type_label": "артефакт",
+      "event": "0:00 архивное фото: комната с мониторами / серверная; 0:02 Ken Burns",
+      "voice": {
+        "text": "The monitoring system existed. The monitoring did not.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «did»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 98
+    },
+    {
+      "id": "f099",
+      "time": "5:22",
+      "from": 322.95,
+      "to": 325.475,
+      "dur": 2.525,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `MONITORING EXISTED. MONITORING DID NOT.` инверсия 1 кадр",
+      "voice": {
+        "text": "Monitoring existed. Monitoring did not.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act2_3_universal",
+      "music": "DUCK",
+      "index": 99
+    },
+    {
+      "id": "f100",
+      "time": "5:25",
+      "from": 325.475,
+      "to": 328.1,
+      "dur": 2.625,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: OCC tolerated weak system for years; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate: the OCC tolerated it for years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 100
+    },
+    {
+      "id": "f101",
+      "time": "5:28",
+      "from": 328.1,
+      "to": 330.15,
+      "dur": 2.05,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 таймлайн: 2006–2010; 0:03 красная полоса",
+      "voice": {
+        "text": "Five years of transaction activity.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «activity»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 101
+    },
+    {
+      "id": "f102",
+      "time": "5:30",
+      "from": 330.15,
+      "to": 332.425,
+      "dur": 2.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: Statement of Facts; Attachment A; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The statement of facts described the conduct.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «conduct»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 102
+    },
+    {
+      "id": "f103",
+      "time": "5:32",
+      "from": 332.425,
+      "to": 335.075,
+      "dur": 2.65,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: «the allegations… and the facts… are true and accurate»; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "HSBC agreed the facts were true and accurate.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «accurate»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 103
+    },
+    {
+      "id": "f104",
+      "time": "5:35",
+      "from": 335.075,
+      "to": 336.275,
+      "dur": 1.2,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `TRUE AND ACCURATE.` инверсия 1 кадр",
+      "voice": {
+        "text": "True and accurate.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 104
+    },
+    {
+      "id": "f105",
+      "time": "5:36",
+      "from": 336.275,
+      "to": 341.775,
+      "dur": 5.5,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 воронка: $60T → $881M → $1.9B; 0:03 три уровня",
+      "voice": {
+        "text": "Sixty trillion in activity. Eight hundred eighty one million proven. One point nine billion paid.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «paid»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 105
+    },
+    {
+      "id": "f106",
+      "time": "5:41",
+      "from": 341.775,
+      "to": 344.3,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ CRM-1478: $1.256B forfeiture; 0:02 маркер; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "The forfeiture: one point two five six billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 106
+    },
+    {
+      "id": "f107",
+      "time": "5:44",
+      "from": 344.3,
+      "to": 346.325,
+      "dur": 2.025,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "The OCC: five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 107
+    },
+    {
+      "id": "f108",
+      "time": "5:46",
+      "from": 346.325,
+      "to": 349.075,
+      "dur": 2.75,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: $165M; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve: one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 108
+    },
+    {
+      "id": "f109",
+      "time": "5:49",
+      "from": 349.075,
+      "to": 351.725,
+      "dur": 2.65,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 сумма: $1.921B; 0:03",
+      "voice": {
+        "text": "Total: approximately one point nine two billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 109
+    },
+    {
+      "id": "f110",
+      "time": "5:51",
+      "from": 351.725,
+      "to": 354.9,
+      "dur": 3.175,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: combined total approximately $1.9B; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The combined total: approximately one point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 110
+    },
+    {
+      "id": "f111",
+      "time": "5:54",
+      "from": 354.9,
+      "to": 356.325,
+      "dur": 1.425,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `$1.9B.`",
+      "voice": {
+        "text": "One point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 111
+    },
+    {
+      "id": "f112",
+      "time": "5:56",
+      "from": 356.325,
+      "to": 357.375,
+      "dur": 1.05,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: five-year term; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Five years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 112
+    },
+    {
+      "id": "f113",
+      "time": "5:57",
+      "from": 357.375,
+      "to": 358.55,
+      "dur": 1.175,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: dismissal upon compliance; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Then dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissal»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 113
+    },
+    {
+      "id": "f114",
+      "time": "5:58",
+      "from": 358.55,
+      "to": 359.525,
+      "dur": 0.975,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `DISMISSED.` инверсия 1 кадр",
+      "voice": {
+        "text": "Dismissed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 114
+    },
+    {
+      "id": "f115",
+      "time": "5:59",
+      "from": 359.525,
+      "to": 363.65,
+      "dur": 4.125,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Статус)",
+      "event": "0:00 карточка `DEFERRED PROSECUTION` / «five years»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: DPA",
+      "voice": {
+        "text": "Deferred prosecution. Five years.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 115
+    },
+    {
+      "id": "f116",
+      "time": "6:03",
+      "from": 363.65,
+      "to": 365.05,
+      "dur": 1.4,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §3: breach → extension; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Breach could extend it.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «extend»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 116
+    },
+    {
+      "id": "f117",
+      "time": "6:05",
+      "from": 365.05,
+      "to": 367.2,
+      "dur": 2.15,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: OCC Consent Cease and Desist Order (Oct 6 2010) must be obeyed; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "And the OCC order remained in force.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «force»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 117
+    },
+    {
+      "id": "f118",
+      "time": "6:07",
+      "from": 367.2,
+      "to": 368.275,
+      "dur": 1.075,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 двойная линия: DPA term / OCC order; 0:03",
+      "voice": {
+        "text": "Two clocks.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «clocks»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 118
+    },
+    {
+      "id": "f119",
+      "time": "6:08",
+      "from": 368.275,
+      "to": 372.5,
+      "dur": 4.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: separate cease and desist order for enterprise-wide compliance program; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "The OCC issued a separate order for the enterprise-wide compliance program.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «program»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 119
+    },
+    {
+      "id": "f120",
+      "time": "6:12",
+      "from": 372.5,
+      "to": 374.925,
+      "dur": 2.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC: Gramm-Leach-Bliley Act agreement; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "And an agreement under the Gramm-Leach-Bliley Act.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «Act»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 120
+    },
+    {
+      "id": "f121",
+      "time": "6:14",
+      "from": 374.925,
+      "to": 376.65,
+      "dur": 1.725,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE PAPERWORK OUTLIVED THE CASE.` инверсия 1 кадр",
+      "voice": {
+        "text": "The paperwork outlived the case.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 121
+    },
+    {
+      "id": "f122",
+      "time": "6:16",
+      "from": 376.65,
+      "to": 378.45,
+      "dur": 1.8,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 три документа: DPA / OCC order / GLBA agreement; 0:03",
+      "voice": {
+        "text": "Three documents. One bank.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «bank»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 122
+    },
+    {
+      "id": "f123",
+      "time": "6:18",
+      "from": 378.45,
+      "to": 380.075,
+      "dur": 1.625,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; HUD: DPA",
+      "voice": {
+        "text": "The defendants: two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act2_3_universal",
+      "music": "DUCK",
+      "index": 123
+    },
+    {
+      "id": "f124",
+      "time": "6:20",
+      "from": 380.075,
+      "to": 382.575,
+      "dur": 2.5,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §3: dismissal upon compliance; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The agreement said dismissal. Upon compliance.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «compliance»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 124
+    },
+    {
+      "id": "f125",
+      "time": "6:22",
+      "from": 382.575,
+      "to": 383.65,
+      "dur": 1.075,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `DID IT HAPPEN?` инверсия 1 кадр",
+      "voice": {
+        "text": "Did it happen?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 125
+    },
+    {
+      "id": "f126",
+      "time": "6:23",
+      "from": 383.65,
+      "to": 385.75,
+      "dur": 2.1,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: Puebla as hub; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Casa de Cambio Puebla. The hub.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «hub»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 126
+    },
+    {
+      "id": "f127",
+      "time": "6:25",
+      "from": 385.75,
+      "to": 386.85,
+      "dur": 1.1,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `WHERE DID IT GO?`",
+      "voice": {
+        "text": "Where did it go?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 127
+    },
+    {
+      "id": "f128",
+      "time": "6:26",
+      "from": 386.85,
+      "to": 390.2,
+      "dur": 3.35,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 Puebla growth: $18M (2005) → $113M (2007); 0:03 столбцы; HUD: Senate PSI",
+      "voice": {
+        "text": "Puebla grew from eighteen million to one hundred thirteen million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 128
+    },
+    {
+      "id": "f129",
+      "time": "6:30",
+      "from": 390.2,
+      "to": 391.25,
+      "dur": 1.05,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THEN WHAT?`",
+      "voice": {
+        "text": "Then what?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 129
+    },
+    {
+      "id": "f130",
+      "time": "6:31",
+      "from": 391.25,
+      "to": 394.475,
+      "dur": 3.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: Puebla moved accounts from Wachovia to HSBC after Wachovia investigation; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Puebla moved its accounts. From Wachovia. To HSBC.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «HSBC»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 130
+    },
+    {
+      "id": "f131",
+      "time": "6:34",
+      "from": 394.475,
+      "to": 395.925,
+      "dur": 1.45,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `WHY HSBC?`",
+      "voice": {
+        "text": "Why HSBC?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 131
+    },
+    {
+      "id": "f132",
+      "time": "6:35",
+      "from": 395.925,
+      "to": 398.775,
+      "dur": 2.85,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: defendants — two entities; 0:02 маркер на перечне сторон; HUD: DPA",
+      "voice": {
+        "text": "According to the agreement, the defendants: two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «entities»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 132
+    },
+    {
+      "id": "f133",
+      "time": "6:38",
+      "from": 398.775,
+      "to": 400.225,
+      "dur": 1.45,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `WHY NO INDIVIDUALS?`",
+      "voice": {
+        "text": "Why no individuals?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 133
+    },
+    {
+      "id": "f134",
+      "time": "6:40",
+      "from": 400.225,
+      "to": 405.75,
+      "dur": 5.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: order required specific fixes; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The OCC ordered specific fixes. AML program. Bulk cash monitoring. Due diligence.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «diligence»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 134
+    },
+    {
+      "id": "f135",
+      "time": "6:45",
+      "from": 405.75,
+      "to": 407.1,
+      "dur": 1.35,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `DID THE BANK COMPLY?`",
+      "voice": {
+        "text": "Did the bank comply?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 135
+    },
+    {
+      "id": "f136",
+      "time": "6:47",
+      "from": 407.1,
+      "to": 410.2,
+      "dur": 3.1,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 SEC Form 6-K (27 Feb 2012): profit $21.9B; 0:02 маркер; HUD: SEC Form 6-K",
+      "voice": {
+        "text": "The year before: twenty one point nine billion in profit.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «profit»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 136
+    },
+    {
+      "id": "f137",
+      "time": "6:50",
+      "from": 410.2,
+      "to": 411.6,
+      "dur": 1.4,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 $1.921B / $21.9B = 8.78%; 0:03 анимация; HUD: derived",
+      "voice": {
+        "text": "Less than nine percent.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «percent»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 137
+    },
+    {
+      "id": "f138",
+      "time": "6:51",
+      "from": 411.6,
+      "to": 415.925,
+      "dur": 4.325,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Цифра)",
+      "event": "0:00 карточка `$881,000,000` / «at least»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI",
+      "voice": {
+        "text": "At least eight hundred eighty one million dollars.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 138
+    },
+    {
+      "id": "f139",
+      "time": "6:55",
+      "from": 415.925,
+      "to": 416.975,
+      "dur": 1.05,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §3: five-year term; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Five years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 139
+    },
+    {
+      "id": "f140",
+      "time": "6:56",
+      "from": 416.975,
+      "to": 418.15,
+      "dur": 1.175,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THEN DISMISSAL.`",
+      "voice": {
+        "text": "Then dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 140
+    },
+    {
+      "id": "f141",
+      "time": "6:58",
+      "from": 418.15,
+      "to": 419.925,
+      "dur": 1.775,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: separate order; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The OCC order was separate.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «separate»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 141
+    },
+    {
+      "id": "f142",
+      "time": "6:59",
+      "from": 419.925,
+      "to": 421.325,
+      "dur": 1.4,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `DID IT OUTLIVE THE CASE?`",
+      "voice": {
+        "text": "Did it outlive the case?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 142
+    },
+    {
+      "id": "f143",
+      "time": "7:01",
+      "from": 421.325,
+      "to": 425.475,
+      "dur": 4.15,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB press release (Sept 1 2022): order terminated Aug 26 2022; 0:02 маркер; HUD: FRB 2022",
+      "voice": {
+        "text": "According to the Federal Reserve, the order was terminated in twenty twenty two.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «two»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 143
+    },
+    {
+      "id": "f144",
+      "time": "7:05",
+      "from": 425.475,
+      "to": 426.575,
+      "dur": 1.1,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `A DECADE.`",
+      "voice": {
+        "text": "A decade.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 144
+    },
+    {
+      "id": "f145",
+      "time": "7:06",
+      "from": 426.575,
+      "to": 429.125,
+      "dur": 2.55,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA §2: admission of responsibility for officers, directors, employees, agents; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The bank admitted responsibility for its people.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «people»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 145
+    },
+    {
+      "id": "f146",
+      "time": "7:09",
+      "from": 429.125,
+      "to": 430.75,
+      "dur": 1.625,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; HUD: DPA",
+      "voice": {
+        "text": "The defendants: two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 146
+    },
+    {
+      "id": "f147",
+      "time": "7:10",
+      "from": 430.75,
+      "to": 433.175,
+      "dur": 2.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: internal email «no recognizable compliance»; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The email preceded the agreement by two years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 147
+    },
+    {
+      "id": "f148",
+      "time": "7:13",
+      "from": 433.175,
+      "to": 434.6,
+      "dur": 1.425,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `WHAT HAPPENED IN BETWEEN?`",
+      "voice": {
+        "text": "What happened in between?",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 148
+    },
+    {
+      "id": "f149",
+      "time": "7:14",
+      "from": 434.6,
+      "to": 438.575,
+      "dur": 3.975,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Строка документа)",
+      "event": "0:00 карточка: `«NO RECOGNIZABLE COMPLIANCE FUNCTION»` / internal email, Senate PSI; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI",
+      "voice": {
+        "text": "No recognizable compliance function.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 149
+    },
+    {
+      "id": "f150",
+      "time": "7:18",
+      "from": 438.575,
+      "to": 441.1,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The regulator called them critical deficiencies.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «deficiencies»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 150
+    },
+    {
+      "id": "f151",
+      "time": "7:21",
+      "from": 441.1,
+      "to": 442.475,
+      "dur": 1.375,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE REGULATOR SAW IT.` инверсия 1 кадр",
+      "voice": {
+        "text": "The regulator saw it.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 151
+    },
+    {
+      "id": "f152",
+      "time": "7:22",
+      "from": 442.475,
+      "to": 444.15,
+      "dur": 1.675,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: four-count Information; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The charge: failure. Not theft.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «theft»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 152
+    },
+    {
+      "id": "f153",
+      "time": "7:24",
+      "from": 444.15,
+      "to": 445.5,
+      "dur": 1.35,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `FAILURE. NOT THEFT.`",
+      "voice": {
+        "text": "Failure. Not theft.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 153
+    },
+    {
+      "id": "f154",
+      "time": "7:25",
+      "from": 445.5,
+      "to": 447.75,
+      "dur": 2.25,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate: pervasively polluted culture.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «culture»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 154
+    },
+    {
+      "id": "f155",
+      "time": "7:27",
+      "from": 447.75,
+      "to": 449.25,
+      "dur": 1.5,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `PERVASIVELY POLLUTED.`",
+      "voice": {
+        "text": "Pervasively polluted.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 155
+    },
+    {
+      "id": "f156",
+      "time": "7:29",
+      "from": 449.25,
+      "to": 451.775,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "According to the OCC, five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 156
+    },
+    {
+      "id": "f157",
+      "time": "7:31",
+      "from": 451.775,
+      "to": 455.175,
+      "dur": 3.4,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: $165M; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "According to the Federal Reserve, one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 157
+    },
+    {
+      "id": "f158",
+      "time": "7:35",
+      "from": 455.175,
+      "to": 458.975,
+      "dur": 3.8,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ CRM-1478: $1.256B forfeiture; 0:02 маркер; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "According to the Justice Department, one point two five six billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 158
+    },
+    {
+      "id": "f159",
+      "time": "7:38",
+      "from": 458.975,
+      "to": 461.625,
+      "dur": 2.65,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 stacked bar: $1.256B + $500M + $165M = $1.921B; 0:03; HUD: derived",
+      "voice": {
+        "text": "Total: approximately one point nine two billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 159
+    },
+    {
+      "id": "f160",
+      "time": "7:41",
+      "from": 461.625,
+      "to": 463.05,
+      "dur": 1.425,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `$1.9B.`",
+      "voice": {
+        "text": "One point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 160
+    },
+    {
+      "id": "f161",
+      "time": "7:43",
+      "from": 463.05,
+      "to": 464.1,
+      "dur": 1.05,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: five-year term; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "Five years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 161
+    },
+    {
+      "id": "f162",
+      "time": "7:44",
+      "from": 464.1,
+      "to": 465.275,
+      "dur": 1.175,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THEN DISMISSAL.`",
+      "voice": {
+        "text": "Then dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 162
+    },
+    {
+      "id": "f163",
+      "time": "7:45",
+      "from": 465.275,
+      "to": 466.9,
+      "dur": 1.625,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: defendants — two entities; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The defendants: two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «entities»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 163
+    },
+    {
+      "id": "f164",
+      "time": "7:46",
+      "from": 466.9,
+      "to": 468.175,
+      "dur": 1.275,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `NO INDIVIDUALS.`",
+      "voice": {
+        "text": "No individuals.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act1_hook",
+      "music": "DUCK",
+      "index": 164
+    },
+    {
+      "id": "f165",
+      "time": "7:48",
+      "from": 468.175,
+      "to": 470.3,
+      "dur": 2.125,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173: largest ever; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "The largest the OCC had ever assessed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «assessed»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 165
+    },
+    {
+      "id": "f166",
+      "time": "7:50",
+      "from": 470.3,
+      "to": 471.625,
+      "dur": 1.325,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `A RECORD FINE.`",
+      "voice": {
+        "text": "A record fine.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 166
+    },
+    {
+      "id": "f167",
+      "time": "7:51",
+      "from": 471.625,
+      "to": 473.375,
+      "dur": 1.75,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b: largest for AML/BSA; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The largest for these violations.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «violations»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 167
+    },
+    {
+      "id": "f168",
+      "time": "7:53",
+      "from": 473.375,
+      "to": 475.225,
+      "dur": 1.85,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `A RECORD FINE. TWO ENTITIES.`",
+      "voice": {
+        "text": "A record fine. Two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 168
+    },
+    {
+      "id": "f169",
+      "time": "7:55",
+      "from": 475.225,
+      "to": 476.5,
+      "dur": 1.275,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: dismissal upon compliance; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The case: dismissed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissed»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 169
+    },
+    {
+      "id": "f170",
+      "time": "7:56",
+      "from": 476.5,
+      "to": 477.75,
+      "dur": 1.25,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE ORDER REMAINED.`",
+      "voice": {
+        "text": "The order remained.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 170
+    },
+    {
+      "id": "f171",
+      "time": "7:57",
+      "from": 477.75,
+      "to": 479.85,
+      "dur": 2.1,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2010-121: order still in force; 0:02 маркер; HUD: OCC NR 2010-121",
+      "voice": {
+        "text": "The OCC order: still in force.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «force»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 171
+    },
+    {
+      "id": "f172",
+      "time": "7:59",
+      "from": 479.85,
+      "to": 481.1,
+      "dur": 1.25,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE BANK: STILL HERE.`",
+      "voice": {
+        "text": "The bank: still here.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 172
+    },
+    {
+      "id": "f173",
+      "time": "8:01",
+      "from": 481.1,
+      "to": 482.775,
+      "dur": 1.675,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: 17,000 alerts; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Seventeen thousand alerts.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «alerts»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 173
+    },
+    {
+      "id": "f174",
+      "time": "8:02",
+      "from": 482.775,
+      "to": 483.875,
+      "dur": 1.1,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `UNREVIEWED.`",
+      "voice": {
+        "text": "Unreviewed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 174
+    },
+    {
+      "id": "f175",
+      "time": "8:03",
+      "from": 483.875,
+      "to": 486.1,
+      "dur": 2.225,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI: $60T/year not monitored; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "Sixty trillion a year. Not monitored.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «monitored»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 175
+    },
+    {
+      "id": "f176",
+      "time": "8:06",
+      "from": 486.1,
+      "to": 487.075,
+      "dur": 0.975,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE PATTERN.`",
+      "voice": {
+        "text": "The pattern.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 176
+    },
+    {
+      "id": "f177",
+      "time": "8:07",
+      "from": 487.075,
+      "to": 488.7,
+      "dur": 1.625,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 four tiles: $1.9B / two entities / dismissed / order remained; 0:03",
+      "voice": {
+        "text": "Four facts. One system.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «system»",
+      "role": "act3_scale",
+      "music": "BED",
+      "index": 177
+    },
+    {
+      "id": "f178",
+      "time": "8:08",
+      "from": 488.7,
+      "to": 490.325,
+      "dur": 1.625,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `FOUR FACTS. ONE SYSTEM.`",
+      "voice": {
+        "text": "Four facts. One system.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 178
+    },
+    {
+      "id": "f179",
+      "time": "8:10",
+      "from": 490.325,
+      "to": 494.25,
+      "dur": 3.925,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: full case citation; 0:02 маркер; HUD: DPA",
+      "voice": {
+        "text": "The document: the DPA. Case number one two dash seven six three.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «three»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 179
+    },
+    {
+      "id": "f180",
+      "time": "8:14",
+      "from": 494.25,
+      "to": 495.35,
+      "dur": 1.1,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DOCUMENT.`",
+      "voice": {
+        "text": "The document.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 180
+    },
+    {
+      "id": "f181",
+      "time": "8:15",
+      "from": 495.35,
+      "to": 497.775,
+      "dur": 2.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173; 0:02 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "The OCC penalty: five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 181
+    },
+    {
+      "id": "f182",
+      "time": "8:17",
+      "from": 497.775,
+      "to": 501.2,
+      "dur": 3.425,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b; 0:02 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "The Federal Reserve penalty: one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 182
+    },
+    {
+      "id": "f183",
+      "time": "8:21",
+      "from": 501.2,
+      "to": 505.025,
+      "dur": 3.825,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI report cover; 0:02 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "The Senate report: seventeen thousand alerts. Sixty trillion dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dollars»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 183
+    },
+    {
+      "id": "f184",
+      "time": "8:25",
+      "from": 505.025,
+      "to": 506.025,
+      "dur": 1.0,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE RECORD.`",
+      "voice": {
+        "text": "The record.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 184
+    },
+    {
+      "id": "f185",
+      "time": "8:26",
+      "from": 506.025,
+      "to": 510.95,
+      "dur": 4.925,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Приговор)",
+      "event": "0:00 карточка `A RECORD FINE. TWO ENTITIES. NO INDIVIDUALS.`; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: OCC NR 2012-173 / DPA",
+      "voice": {
+        "text": "A record fine. Two entities. No individuals.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 185
+    },
+    {
+      "id": "f186",
+      "time": "8:30",
+      "from": 510.95,
+      "to": 512.325,
+      "dur": 1.375,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE SYSTEM MOVED ON.`",
+      "voice": {
+        "text": "The system moved on.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 186
+    },
+    {
+      "id": "f187",
+      "time": "8:32",
+      "from": 512.325,
+      "to": 519.875,
+      "dur": 7.55,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: full case citation; 0:02 зум на case number; HUD: DPA",
+      "voice": {
+        "text": "The case: United States versus HSBC Bank USA. Case number one two dash seven six three. Eastern District of New York.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «York»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 187
+    },
+    {
+      "id": "f188",
+      "time": "8:39",
+      "from": 519.875,
+      "to": 520.7,
+      "dur": 0.825,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: signature page; 0:02 зум 1.00→1.05; HUD: DPA",
+      "voice": {
+        "text": "Signed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «signed»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 188
+    },
+    {
+      "id": "f189",
+      "time": "8:40",
+      "from": 520.7,
+      "to": 521.675,
+      "dur": 0.975,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: dismissal provision; 0:01 маркер; HUD: DPA",
+      "voice": {
+        "text": "Dismissed.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissed»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 189
+    },
+    {
+      "id": "f190",
+      "time": "8:41",
+      "from": 521.675,
+      "to": 523.225,
+      "dur": 1.55,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `A RECORD. A DISMISSAL.`",
+      "voice": {
+        "text": "A record. A dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 190
+    },
+    {
+      "id": "f191",
+      "time": "8:43",
+      "from": 523.225,
+      "to": 524.65,
+      "dur": 1.425,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 финальная сумма: $1.9B; 0:03",
+      "voice": {
+        "text": "One point nine billion.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «billion»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 191
+    },
+    {
+      "id": "f192",
+      "time": "8:44",
+      "from": 524.65,
+      "to": 527.975,
+      "dur": 3.325,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b; HUD: FRB 20121211b",
+      "voice": {
+        "text": "According to the Federal Reserve, approximately one point nine.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «nine»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 192
+    },
+    {
+      "id": "f193",
+      "time": "8:47",
+      "from": 527.975,
+      "to": 529.225,
+      "dur": 1.25,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `APPROXIMATELY.`",
+      "voice": {
+        "text": "Approximately.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 193
+    },
+    {
+      "id": "f194",
+      "time": "8:49",
+      "from": 529.225,
+      "to": 531.225,
+      "dur": 2.0,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DOJ CRM-1478: $1.256B forfeiture; HUD: DOJ CRM-1478",
+      "voice": {
+        "text": "One point two five six forfeited.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «forfeited»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 194
+    },
+    {
+      "id": "f195",
+      "time": "8:51",
+      "from": 531.225,
+      "to": 532.525,
+      "dur": 1.3,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173; 0:01 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "Five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 195
+    },
+    {
+      "id": "f196",
+      "time": "8:52",
+      "from": 532.525,
+      "to": 534.325,
+      "dur": 1.8,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b; 0:01 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "One hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 196
+    },
+    {
+      "id": "f197",
+      "time": "8:54",
+      "from": 534.325,
+      "to": 535.875,
+      "dur": 1.55,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 сумма: $1.921B; 0:03",
+      "voice": {
+        "text": "One point nine two one.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «one»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 197
+    },
+    {
+      "id": "f198",
+      "time": "8:55",
+      "from": 535.875,
+      "to": 536.85,
+      "dur": 0.975,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE NUMBER.`",
+      "voice": {
+        "text": "The number.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 198
+    },
+    {
+      "id": "f199",
+      "time": "8:56",
+      "from": 536.85,
+      "to": 538.475,
+      "dur": 1.625,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: defendants — two entities; HUD: DPA",
+      "voice": {
+        "text": "The defendants: two entities.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «entities»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 199
+    },
+    {
+      "id": "f200",
+      "time": "8:58",
+      "from": 538.475,
+      "to": 539.55,
+      "dur": 1.075,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DEFENDANTS.`",
+      "voice": {
+        "text": "The defendants.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 200
+    },
+    {
+      "id": "f201",
+      "time": "8:59",
+      "from": 539.55,
+      "to": 541.375,
+      "dur": 1.825,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: admission of responsibility; HUD: DPA",
+      "voice": {
+        "text": "Responsibility: admitted.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «admitted»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 201
+    },
+    {
+      "id": "f202",
+      "time": "9:01",
+      "from": 541.375,
+      "to": 542.525,
+      "dur": 1.15,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE ADMISSION.`",
+      "voice": {
+        "text": "The admission.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 202
+    },
+    {
+      "id": "f203",
+      "time": "9:02",
+      "from": 542.525,
+      "to": 543.975,
+      "dur": 1.45,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: five-year term; HUD: DPA",
+      "voice": {
+        "text": "The term: five years.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «years»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 203
+    },
+    {
+      "id": "f204",
+      "time": "9:03",
+      "from": 543.975,
+      "to": 544.9,
+      "dur": 0.925,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE TERM.`",
+      "voice": {
+        "text": "The term.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 204
+    },
+    {
+      "id": "f205",
+      "time": "9:04",
+      "from": 544.9,
+      "to": 546.35,
+      "dur": 1.45,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: dismissal upon compliance; HUD: DPA",
+      "voice": {
+        "text": "The end: dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dismissal»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 205
+    },
+    {
+      "id": "f206",
+      "time": "9:06",
+      "from": 546.35,
+      "to": 547.275,
+      "dur": 0.925,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE END.`",
+      "voice": {
+        "text": "The end.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 206
+    },
+    {
+      "id": "f207",
+      "time": "9:07",
+      "from": 547.275,
+      "to": 548.9,
+      "dur": 1.625,
+      "type": "график",
+      "type_label": "график",
+      "event": "0:00 четыре плитки: $1.9B / two entities / admitted / dismissed; 0:03",
+      "voice": {
+        "text": "Four facts. One system.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «system»",
+      "role": "act3_scale",
+      "music": "DUCK",
+      "index": 207
+    },
+    {
+      "id": "f208",
+      "time": "9:08",
+      "from": 548.9,
+      "to": 550.525,
+      "dur": 1.625,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `FOUR FACTS. ONE SYSTEM.`",
+      "voice": {
+        "text": "Four facts. One system.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 208
+    },
+    {
+      "id": "f209",
+      "time": "9:10",
+      "from": 550.525,
+      "to": 555.725,
+      "dur": 5.2,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 DPA: full case citation; 0:02 маркер на case number; HUD: DPA",
+      "voice": {
+        "text": "The document: the deferred prosecution agreement. Case number one two dash seven six three.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «three»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 209
+    },
+    {
+      "id": "f210",
+      "time": "9:15",
+      "from": 555.725,
+      "to": 556.825,
+      "dur": 1.1,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE DOCUMENT.`",
+      "voice": {
+        "text": "The document.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 210
+    },
+    {
+      "id": "f211",
+      "time": "9:16",
+      "from": 556.825,
+      "to": 559.35,
+      "dur": 2.525,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 OCC NR 2012-173; 0:01 маркер; HUD: OCC NR 2012-173",
+      "voice": {
+        "text": "According to the OCC, five hundred million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 211
+    },
+    {
+      "id": "f212",
+      "time": "9:19",
+      "from": 559.35,
+      "to": 562.75,
+      "dur": 3.4,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 FRB 20121211b; 0:01 маркер; HUD: FRB 20121211b",
+      "voice": {
+        "text": "According to the Federal Reserve, one hundred sixty five million.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «million»",
+      "role": "act2_docs",
+      "music": "DUCK",
+      "index": 212
+    },
+    {
+      "id": "f213",
+      "time": "9:22",
+      "from": 562.75,
+      "to": 567.05,
+      "dur": 4.3,
+      "type": "документ",
+      "type_label": "документ",
+      "event": "0:00 Senate PSI report cover; 0:01 маркер; HUD: Senate PSI",
+      "voice": {
+        "text": "According to the Senate report, seventeen thousand alerts. Sixty trillion dollars.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "к «dollars»",
+      "role": "act2_docs",
+      "music": "BED",
+      "index": 213
+    },
+    {
+      "id": "f214",
+      "time": "9:27",
+      "from": 567.05,
+      "to": 568.05,
+      "dur": 1.0,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE RECORD.`",
+      "voice": {
+        "text": "The record.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 214
+    },
+    {
+      "id": "f215",
+      "time": "9:28",
+      "from": 568.05,
+      "to": 569.475,
+      "dur": 1.425,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE FINE. THE DISMISSAL.`",
+      "voice": {
+        "text": "The fine. The dismissal.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 215
+    },
+    {
+      "id": "f216",
+      "time": "9:29",
+      "from": 569.475,
+      "to": 571.4,
+      "dur": 1.925,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `TWO ENTITIES. NO INDIVIDUALS.`",
+      "voice": {
+        "text": "Two entities. No individuals.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "DUCK",
+      "index": 216
+    },
+    {
+      "id": "f217",
+      "time": "9:31",
+      "from": 571.4,
+      "to": 573.9,
+      "dur": 2.5,
+      "type": "вердикт-карточка",
+      "type_label": "вердикт-карточка (Статус)",
+      "event": "0:00 карточка `DISMISSED.` / «DPA §3»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: DPA",
+      "voice": {
+        "text": "Dismissed.",
+        "voice": "af_bella",
+        "speed": 1.0
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "SILENT",
+      "index": 217
+    },
+    {
+      "id": "f218",
+      "time": "9:33",
+      "from": 573.9,
+      "to": 575.275,
+      "dur": 1.375,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 `THE SYSTEM MOVED ON.`; 0:02 затухание",
+      "voice": {
+        "text": "The system moved on.",
+        "voice": "am_fenrir",
+        "speed": 1.31
+      },
+      "transition": "—",
+      "role": "act3_4_verdict",
+      "music": "BED",
+      "index": 218
+    },
+    {
+      "id": "f219",
+      "time": "9:35",
+      "from": 575.275,
+      "to": 576.975,
+      "dur": 1.7,
+      "type": "type",
+      "type_label": "type",
+      "event": "0:00 чёрный фон; `LEDGER ANATOMY.`; 0:02 затухание",
+      "voice": null,
+      "transition": "—",
+      "role": "rotation",
+      "music": "BED",
+      "index": 219
+    }
+  ],
+  "retime": {
+    "reason": "pilot v3.0: host am_fenrir synthesized at 1.31, system af_bella at 1.00; no post-tempo",
+    "host_speed": 1.31,
+    "system_speed": 1.0,
+    "raw_voice_s": 569.275,
+    "total_s": 576.975,
+    "atempo": 1.0,
+    "gap_s": 0.0,
+    "tail_s": 1.7,
+    "act_boundaries": {
+      "Act 1": 0.0,
+      "Act 2": 108.75,
+      "Act 3": 380.075,
+      "Act 3-4": 512.325
+    }
+  }
+}

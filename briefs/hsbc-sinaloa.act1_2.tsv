@@ -1,0 +1,124 @@
+time|type|event|voice|transition|dur|role|music
+0:00|type|0:01 `$881,000,000` на чёрном; 0:03 рассыпается на пиксели|Eight hundred eighty one million dollars.|—|3|act1_hook|BED
+0:03|документ|0:00 стр. 1 Senate PSI (July 16 2012); 0:02 маркер «at least $881 million»; HUD: Senate PSI|According to the Senate Permanent Subcommittee on Investigations, that is how much drug proceeds moved through one bank.|к «bank»|3|act1_hook|BED
+0:06|график|0:00 карта Мексика → США; 0:02 стрелка-река янтарным; 0:03 метка «Sinaloa Cartel»|The money came from Mexico. The Sinaloa Cartel.|к «Mexico»|3|act1_hook|BED
+0:09|документ|0:00 DPA, Cr. No. 12-763; 0:02 выделен заголовок «DEFERRED PROSECUTION AGREEMENT»; HUD: DPA|The bank did not go to trial. It signed a deferred prosecution agreement.|к «agreement»|2|act2_docs|BED
+0:11|type|0:00 чёрный фон; `THE BANK ADMITTED IT.` инверсия 1 кадр|HSBC admitted responsibility.|—|2|act1_hook|DUCK
+0:13|документ|0:00 DPA §2: «The HSBC Parties admit, accept and acknowledge that they are responsible»; 0:02 маркер; HUD: DPA|The bank accepted responsibility. For its officers. Its directors. Its employees. Its agents.|к «agents»|2|act2_docs|BED
+0:15|type|0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; 0:01 HUD: `DPA, Cr. No. 12-763`|According to the agreement, the defendants are two entities. HSBC Bank USA. HSBC Holdings.|—|2|act1_hook|DUCK
+0:17|артефакт|0:00 архивное фото: отделение HSBC в Мексике; 0:02 Ken Burns|The gateway was a currency exchange in Mexico.|к «Mexico»|3|act2_docs|BED
+0:20|документ|0:00 Senate PSI: «Casa de Cambio Puebla»; 0:02 маркер; HUD: Senate PSI|Casa de Cambio Puebla.|к «Puebla»|2|act2_docs|BED
+0:22|график|0:00 Sankey: наличные → Puebla → счёт HSBC Mexico → correspondent account в HSBC Bank USA; 0:03 красная подсветка|The cash went in at the exchange. It came out in New York.|к «York»|3|act3_scale|BED
+0:25|документ|0:00 Senate PSI: «17,000 unreviewed account alerts»; 0:02 маркер; HUD: Senate PSI|Seventeen thousand alerts. Unreviewed.|к «unreviewed»|2|act2_docs|DUCK
+0:27|документ|0:00 Senate PSI: «$60 trillion in wire transfer and account activity»; 0:02 зум 1.00→1.06; HUD: Senate PSI|Sixty trillion dollars a year. From customers the bank rated lower risk.|к «risk»|3|act2_docs|BED
+0:30|артефакт|0:00 крупный план: коробка под окно кассира; 0:02 поверх — цитата из DPA Statement of Facts|Prosecutors described couriers bringing cash in boxes built to fit the teller window.|к «window»|3|act2_docs|BED
+0:33|live|0:00 скриншот внутреннего email из Senate PSI: «no recognizable compliance or money laundering function»; 0:02 курсор выделяет строку; HUD: Senate PSI|An internal email described one affiliate: no recognizable compliance or money laundering function.|к «function»|2|act2_docs|DUCK
+0:35|график|0:00 таймлайн 2006–2010; линия объёма растёт; 0:03 красная зона «at least $881M»|From two thousand six to two thousand ten. At least eight hundred eighty one million.|к «ten»|3|act3_scale|BED
+0:38|документ|0:00 DOJ press release (Dec 11 2012): forfeiture $1.256 billion; HUD: DOJ CRM-1478|The Justice Department announced a forfeiture of one point two five six billion dollars.|к «billion»|2|act2_docs|BED
+0:40|type|0:00 `$1.9 BILLION. TOTAL.`|Total penalty: one point nine billion.|—|2|act3_scale|DUCK
+0:42|документ|0:00 Federal Reserve press release (Dec 11 2012): combined payments approximately $1.9 billion; 0:02 маркер; HUD: FRB 20121211b|The Federal Reserve confirmed the combined total: approximately one point nine billion.|к «billion»|2|act2_docs|BED
+0:44|документ|0:00 OCC News Release 2012-173: $500 million civil money penalty; 0:02 маркер; HUD: OCC NR 2012-173|According to the OCC, five hundred million.|к «million»|2|act2_docs|BED
+0:46|документ|0:00 FRB 20121211b: $165 million civil money penalty; HUD: FRB 20121211b|The Federal Reserve: one hundred sixty five million.|к «million»|2|act2_docs|DUCK
+0:48|документ|0:00 DOJ CRM-1478: $665 million civil penalties total; FinCEN $500M satisfied by OCC; HUD: DOJ CRM-1478|Total civil penalties: six hundred sixty five million.|к «million»|2|act2_docs|BED
+0:50|документ|0:00 DPA: five-year term; Cr. No. 12-763; 0:02 маркер; HUD: DPA|The case: United States versus HSBC Bank USA. Case number one two dash seven six three. Eastern District of New York.|к «York»|3|act2_docs|BED
+0:53|вердикт-карточка (Цифра)|0:00 карточка `$881,000,000` / «at least»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: Senate PSI|At least eight hundred eighty one million dollars.|—|2|act3_4_verdict|SILENT
+0:55|документ|0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI|The Senate described a pervasively polluted culture.|к «culture»|3|act2_docs|BED
+0:58|график|0:00 $15B bulk cash (Senate PSI); 0:03 столбец; HUD: Senate PSI|Fifteen billion in bulk cash. Not monitored.|к «monitored»|3|act3_scale|BED
+1:01|график|0:00 рост Puebla: $18M (Feb 2005) → $113M (Mar 2007); 0:03 столбцы; HUD: Senate PSI|Puebla grew from eighteen million to one hundred thirteen million.|к «million»|3|act3_scale|DUCK
+1:04|документ|0:00 Senate PSI: 83 MRAs; 0:02 маркер; HUD: S.Hrg. 112-597|Eighty three matters requiring attention.|к «attention»|3|act2_docs|BED
+1:07|документ|0:00 OCC NR 2010-121: order requirements (AML program, bulk cash monitoring, due diligence); 0:02 маркер; HUD: OCC NR 2010-121|The OCC ordered specific fixes. AML program. Bulk cash monitoring. Due diligence.|к «diligence»|3|act2_docs|BED
+1:10|документ|0:00 DPA §2: cooperation language; 0:02 маркер; HUD: DPA|The agreement also required cooperation.|к «cooperation»|3|act2_docs|DUCK
+1:13|type|0:00 `THE REGULATOR SAW IT.` инверсия 1 кадр; HUD: OCC NR 2010-121|The regulator saw it.|—|2|act1_hook|BED
+1:15|график|0:00 block diagram: HSBC Holdings → HSBC North America → HSBC Bank USA; 0:03 подсветка стрелок|The structure matters. London. The holding company. The U.S. bank.|к «bank»|3|act2_docs|BED
+1:18|документ|0:00 DPA: HSBC Bank USA — federally chartered; HSBC Holdings — UK; 0:02 маркер; HUD: DPA|HSBC Bank USA was the federally chartered subsidiary. HSBC Holdings was the parent. Organized under the laws of England and Wales.|к «Wales»|3|act2_docs|BED
+1:21|документ|0:00 DPA §1: count (a) failure to maintain effective AML program, §5318(h); 0:02 маркер на count (b) §5318(i); HUD: DPA|Four counts. The first: wilfully failing to maintain an effective anti-money laundering program.|к «program»|3|act2_docs|DUCK
+1:24|документ|0:00 DPA §1: count (b) due diligence on correspondent accounts, §5318(i); 0:02 маркер; HUD: DPA|The second: failing to conduct due diligence on correspondent bank accounts held for foreign persons.|к «persons»|2|act2_docs|BED
+1:26|документ|0:00 DPA §1: count (c) TWEA; (d) IEEPA; 0:02 маркер; HUD: DPA|The third and fourth: sanctions. The Trading with the Enemy Act. And the International Emergency Economic Powers Act.|к «Act»|3|act2_docs|BED
+1:29|график|0:00 correspondent banking: HSBC Mexico → HSBC Bank USA dollar account → U.S. system; 0:03 стрелки янтарным|The mechanism was correspondent banking. A dollar account in New York.|к «York»|3|act3_scale|DUCK
+1:32|документ|0:00 Senate PSI: HSBC Mexico «high-risk» affiliate; correspondent account; 0:02 маркер; HUD: Senate PSI|HSBC Mexico held a correspondent account at HSBC Bank USA.|к «USA»|2|act2_docs|BED
+1:34|документ|0:00 DPA Statement of Facts: «at least $881,000,000 was involved in transactions»; 0:02 маркер; HUD: DPA|The statement of facts: at least eight hundred eighty one million was involved in transactions in violation of the money laundering statutes.|к «statutes»|3|act2_docs|BED
+1:37|документ|0:00 DPA: «at least $375,000,000» sanctions violations; 0:02 маркер; HUD: DPA|A separate three hundred seventy five million: sanctions violations.|к «violations»|2|act2_docs|DUCK
+1:39|график|0:00 две полосы: $881M / $375M; 0:03 красная и янтарная|Two streams. One correspondent account.|к «account»|3|act3_scale|BED
+1:42|артефакт|0:00 архивное фото: грузовик с наличными / кассир; 0:02 Ken Burns|The cash entered through bulk deposits.|к «deposits»|2|act2_docs|BED
+1:44|документ|0:00 Senate PSI: «bulk cash purchases»; 0:02 маркер; HUD: Senate PSI|Bulk cash purchases. Physical dollars.|к «dollars»|2|act2_docs|BED
+1:46|документ|0:00 DPA / Senate PSI: «boxes designed to fit teller windows»; 0:02 выделение; HUD: DPA|The boxes were built to fit the teller window.|к «window»|2|act2_docs|DUCK
+1:48|график|0:00 карта: Puebla → Mexico City → New York; 0:03 анимированный маршрут|Puebla to Mexico City. Mexico City to New York.|к «York»|3|act3_scale|BED
+1:51|документ|0:00 Senate PSI: Puebla — hub; 0:02 маркер; HUD: Senate PSI|Casa de Cambio Puebla was the hub.|к «hub»|2|act2_docs|BED
+1:53|live|0:00 скриншот записи о клиенте HSBC Mexico (Senate PSI); 0:02 курсор на «no due diligence»; HUD: Senate PSI|No due diligence on the affiliate.|к «affiliate»|2|act2_docs|DUCK
+1:55|документ|0:00 Senate PSI: «a policy not to conduct due diligence on other HSBC Group Affiliates»; 0:02 маркер; HUD: Senate PSI|A policy: no due diligence on other HSBC Group affiliates.|к «affiliates»|2|act2_docs|BED
+1:57|type|0:00 `NO RECOGNIZABLE COMPLIANCE FUNCTION.` инверсия 1 кадр|No recognizable compliance function.|—|2|act2_3_universal|DUCK
+1:59|документ|0:00 Senate PSI / DPA: internal email quote; 0:02 маркер; HUD: Senate PSI|The quote was about an acquisition. The compliance function was not recognizable.|к «recognizable»|2|act2_docs|BED
+2:01|график|0:00 таймлайн: 2002 acquisition → 2010 OCC order; 0:03 красная зона «eight years»|The gap: acquisition to enforcement. Eight years.|к «years»|3|act3_scale|BED
+2:04|документ|0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121|The OCC found critical deficiencies. In October two thousand ten.|к «ten»|2|act2_docs|BED
+2:06|документ|0:00 OCC 2010 order: failure to monitor bulk cash, international transfers, customer background; 0:02 маркер; HUD: OCC NR 2010-121|Failure to monitor bulk cash. International funds transfers. Customer backgrounds.|к «backgrounds»|2|act2_docs|DUCK
+2:08|документ|0:00 OCC 2010 order: «does not preclude the OCC from assessing a civil money penalty»; 0:02 маркер; HUD: OCC NR 2010-121|The order deferred the penalty decision.|к «decision»|2|act2_docs|BED
+2:10|документ|0:00 Senate PSI: «OCC tolerated HSBC’s weak AML system for years»; 0:02 маркер; HUD: Senate PSI|The Senate found the OCC tolerated the weak system for years.|к «years»|2|act2_docs|DUCK
+2:12|график|0:00 83 MRAs на таймлайне; 0:03 счётчик|Eighty three matters requiring attention.|к «attention»|3|act3_scale|BED
+2:15|документ|0:00 S.Hrg. 112-597: 83 MRAs prior to 2010 order; 0:02 маркер; HUD: S.Hrg. 112-597|Eighty three. Before the order.|к «order»|2|act2_docs|BED
+2:17|артефакт|0:00 архивное фото: здание OCC / зал Сената; 0:02 Ken Burns|The regulator saw the backlog. It did not stop the flow.|к «flow»|3|act2_docs|BED
+2:20|документ|0:00 Senate PSI: 17,000 unreviewed alerts; 0:02 маркер; HUD: Senate PSI|Seventeen thousand alerts sat unreviewed.|к «unreviewed»|2|act2_docs|DUCK
+2:22|документ|0:00 Senate PSI: $60 trillion/year not monitored; 0:02 маркер; HUD: Senate PSI|Sixty trillion a year. Not monitored.|к «monitored»|2|act2_docs|BED
+2:24|график|0:00 $60T как стена; $881M как узкая полоса; 0:03 контраст|Sixty trillion is the ocean. Eight hundred eighty one million is the slice prosecutors could prove.|к «prove»|3|act3_scale|DUCK
+2:27|документ|0:00 DPA: forfeiture $1.256B; 0:02 маркер; HUD: DPA|The forfeiture: one point two five six billion.|к «billion»|2|act2_docs|BED
+2:29|документ|0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173|According to the OCC, five hundred million.|к «million»|2|act2_docs|BED
+2:31|документ|0:00 FRB 20121211b: $165M; 0:01 маркер на строке; HUD: FRB 20121211b|The Federal Reserve penalty: one hundred sixty five million.|к «million»|2|act2_docs|DUCK
+2:33|график|0:00 stacked bar: $1.256B + $500M + $165M = $1.921B; 0:03 итог|One point two five six. Plus five hundred. Plus one hundred sixty five. Total: approximately one point nine two billion.|к «billion»|3|act3_scale|BED
+2:36|документ|0:00 FRB 20121211b: combined total approximately $1.9B; 0:02 маркер; HUD: FRB 20121211b|The Federal Reserve put the combined total at approximately one point nine billion.|к «billion»|2|act2_docs|BED
+2:38|type|0:00 `$1.9B.` инверсия 1 кадр|One point nine billion.|—|2|act3_scale|DUCK
+2:40|документ|0:00 DPA: five-year term; §3; 0:02 маркер; HUD: DPA|The agreement: five years.|к «years»|2|act2_docs|BED
+2:42|документ|0:00 DPA: breach → extension up to one year; 0:02 маркер; HUD: DPA|Breach could extend it. One additional year.|к «year»|2|act2_docs|DUCK
+2:44|документ|0:00 DPA: continue abiding by OCC Cease and Desist Order (Oct 6 2010); 0:02 маркер; HUD: DPA|And the bank had to keep abiding by the OCC order.|к «order»|2|act2_docs|BED
+2:46|график|0:00 двойной таймлайн: 2012 DPA term → 2017; 0:03 маркер «no prosecution»|Five years. Then the case would be dismissed.|к «dismissed»|3|act3_scale|BED
+2:49|документ|0:00 DPA: dismissal upon compliance; §3; 0:01 маркер на «dismissal»; HUD: DPA|If HSBC complied, the prosecution would be dismissed.|к «dismissed»|2|act2_docs|DUCK
+2:51|документ|0:00 DOJ CRM-1478: $1.256B forfeiture + $665M civil penalties; 0:02 маркер; HUD: DOJ CRM-1478|Forfeiture plus civil penalties: the full one point nine billion.|к «billion»|2|act2_docs|BED
+2:53|артефакт|0:00 архивное фото: подписание документа / зал суда; 0:02 Ken Burns|The signature was the end of the criminal case.|к «case»|2|act2_docs|BED
+2:55|type|0:00 `THE BANK SIGNED. THE CASE CLOSED.` инверсия 1 кадр|The bank signed. The case closed.|—|2|act2_3_universal|DUCK
+2:57|график|0:00 сравнение: profit 2011 ($21.9B) vs. штраф ($1.9B); 0:03 столбцы; HUD: SEC Form 6-K|HSBC’s profit the year before the settlement: twenty one point nine billion.|к «billion»|3|act3_scale|BED
+3:00|документ|0:00 SEC Form 6-K (27 Feb 2012): pre-tax profit $21.9B; 0:02 маркер; HUD: SEC Form 6-K|The fine was a fraction of one year’s profit.|к «profit»|2|act2_docs|DUCK
+3:02|график|0:00 проценты: $1.921B / $21.9B ≈ 8.78%; 0:03 анимация; HUD: derived|Less than nine percent. Derived from the fine and the profit.|к «percent»|3|act3_scale|BED
+3:05|документ|0:00 FRB 20121211b: «largest the Federal Reserve has assessed» for AML/BSA; 0:02 маркер; HUD: FRB 20121211b|According to the Federal Reserve, the largest it had assessed for these violations.|к «violations»|2|act2_docs|BED
+3:07|документ|0:00 OCC NR 2012-173: «largest penalty ever assessed by the OCC»; 0:02 маркер; HUD: OCC NR 2012-173|The OCC: its largest penalty ever.|к «ever»|2|act2_docs|DUCK
+3:09|type|0:00 `LARGEST EVER.` инверсия 1 кадр|Largest ever.|—|2|act3_scale|BED
+3:11|график|0:00 контекст: другие урегулирования 2012 (обзор, без утверждений о вине); 0:03 столбцы|The record was set in the same year as other bank settlements.|к «settlements»|3|act3_scale|DUCK
+3:14|документ|0:00 Senate PSI: «pervasively polluted» culture; 0:02 маркер; HUD: Senate PSI|The Senate report described a pervasively polluted culture.|к «culture»|2|act2_docs|BED
+3:16|документ|0:00 Senate PSI: Mexico «under siege from drug crime, violence and money laundering»; 0:02 маркер; HUD: Senate PSI|Mexico, the report said, was under siege from drug crime, violence, and money laundering.|к «laundering»|2|act2_docs|DUCK
+3:18|график|0:00 карта Puebla → Mexico City → New York (замена футажа); 0:03 анимация|The cartel needed dollars. The bank had dollars.|к «dollars»|3|act2_docs|BED
+3:21|график|0:00 Sankey: песо → доллары → correspondent account → США; 0:03 янтарная линия|Pesos became dollars. Dollars became wire transfers.|к «transfers»|3|act3_scale|BED
+3:24|документ|0:00 DPA: correspondent account due diligence failure, §5318(i); 0:02 маркер; HUD: DPA|The correspondent account was the door. The due diligence was the missing lock.|к «lock»|2|act2_docs|DUCK
+3:26|live|0:00 скриншот внутренней переписки HSBC (DPA / Senate PSI); 0:02 курсор; HUD: DPA|Internal warnings existed.|к «existed»|2|act2_docs|BED
+3:28|документ|0:00 Senate PSI: internal email «no recognizable…»; 0:02 маркер; HUD: Senate PSI|The warnings described the gap.|к «gap»|2|act2_docs|BED
+3:30|type|0:00 `THE DOOR WAS OPEN.` инверсия 1 кадр|The door was open.|—|2|act2_3_universal|DUCK
+3:32|документ|0:00 DPA: four-count Information; failure to maintain AML program; 0:02 маркер; HUD: DPA|The charge was not theft. It was failure to maintain the program.|к «program»|2|act2_docs|BED
+3:34|документ|0:00 DPA: failure to conduct due diligence; 0:02 маркер; HUD: DPA|Failure to conduct due diligence.|к «diligence»|2|act2_docs|DUCK
+3:36|график|0:00 чек-лист: AML / due diligence / sanctions / monitoring; 0:03 галочки отсутствуют|Four requirements. Four failures.|к «failures»|3|act3_scale|BED
+3:38|документ|0:00 OCC NR 2010-121: «critical deficiencies»; 0:02 маркер; HUD: OCC NR 2010-121|The regulator had already said it: critical deficiencies.|к «deficiencies»|2|act2_docs|BED
+3:40|документ|0:00 S.Hrg. 112-597: 83 MRAs; 0:02 маркер; HUD: S.Hrg. 112-597|Eighty three matters requiring attention.|к «attention»|2|act2_docs|DUCK
+3:42|график|0:00 счётчик 83 → 17,000; 0:03|Eighty three escalated. Seventeen thousand alerts accumulated.|к «accumulated»|3|act3_scale|BED
+3:45|документ|0:00 Senate PSI: 17,000 unreviewed; 0:02 маркер; HUD: Senate PSI|Seventeen thousand. Unreviewed.|к «unreviewed»|2|act2_docs|DUCK
+3:47|документ|0:00 Senate PSI: $60T/year not monitored; 0:02 маркер; HUD: Senate PSI|Sixty trillion a year. Not monitored.|к «monitored»|2|act2_docs|BED
+3:49|артефакт|0:00 архивное фото: комната с мониторами / серверная; 0:02 Ken Burns|The monitoring system existed. The monitoring did not.|к «did»|2|act2_docs|BED
+3:51|type|0:00 `MONITORING EXISTED. MONITORING DID NOT.` инверсия 1 кадр|Monitoring existed. Monitoring did not.|—|2|act2_3_universal|DUCK
+3:53|документ|0:00 Senate PSI: OCC tolerated weak system for years; 0:02 маркер; HUD: Senate PSI|The Senate: the OCC tolerated it for years.|к «years»|2|act2_docs|BED
+3:55|график|0:00 таймлайн: 2006–2010; 0:03 красная полоса|Five years of transaction activity.|к «activity»|3|act3_scale|BED
+3:58|документ|0:00 DPA: Statement of Facts; Attachment A; 0:02 маркер; HUD: DPA|The statement of facts described the conduct.|к «conduct»|2|act2_docs|DUCK
+4:00|документ|0:00 DPA: «the allegations… and the facts… are true and accurate»; 0:02 маркер; HUD: DPA|HSBC agreed the facts were true and accurate.|к «accurate»|2|act2_docs|BED
+4:02|type|0:00 `TRUE AND ACCURATE.` инверсия 1 кадр|True and accurate.|—|2|act3_4_verdict|BED
+4:04|график|0:00 воронка: $60T → $881M → $1.9B; 0:03 три уровня|Sixty trillion in activity. Eight hundred eighty one million proven. One point nine billion paid.|к «paid»|3|act3_scale|DUCK
+4:07|документ|0:00 DOJ CRM-1478: $1.256B forfeiture; 0:02 маркер; HUD: DOJ CRM-1478|The forfeiture: one point two five six billion.|к «billion»|2|act2_docs|BED
+4:09|документ|0:00 OCC NR 2012-173: $500M; 0:02 маркер; HUD: OCC NR 2012-173|The OCC: five hundred million.|к «million»|2|act2_docs|BED
+4:11|документ|0:00 FRB 20121211b: $165M; 0:02 маркер; HUD: FRB 20121211b|The Federal Reserve: one hundred sixty five million.|к «million»|2|act2_docs|DUCK
+4:13|график|0:00 сумма: $1.921B; 0:03|Total: approximately one point nine two billion.|к «billion»|3|act3_scale|BED
+4:16|документ|0:00 FRB 20121211b: combined total approximately $1.9B; 0:02 маркер; HUD: FRB 20121211b|The combined total: approximately one point nine billion.|к «billion»|2|act2_docs|BED
+4:18|type|0:00 `$1.9B.`|One point nine billion.|—|2|act3_scale|DUCK
+4:20|документ|0:00 DPA: five-year term; 0:02 маркер; HUD: DPA|Five years.|к «years»|2|act2_docs|BED
+4:22|документ|0:00 DPA: dismissal upon compliance; 0:02 маркер; HUD: DPA|Then dismissal.|к «dismissal»|2|act2_docs|DUCK
+4:24|type|0:00 `DISMISSED.` инверсия 1 кадр|Dismissed.|—|2|act3_4_verdict|BED
+4:26|вердикт-карточка (Статус)|0:00 карточка `DEFERRED PROSECUTION` / «five years»; 0:01 инверсия 1 кадр; 0:01 пауза 0.5 s; af_bella; HUD: DPA|Deferred prosecution. Five years.|—|2|act3_4_verdict|SILENT
+4:28|документ|0:00 DPA §3: breach → extension; 0:02 маркер; HUD: DPA|Breach could extend it.|к «extend»|2|act2_docs|BED
+4:30|документ|0:00 DPA: OCC Consent Cease and Desist Order (Oct 6 2010) must be obeyed; 0:02 маркер; HUD: DPA|And the OCC order remained in force.|к «force»|2|act2_docs|DUCK
+4:32|график|0:00 двойная линия: DPA term / OCC order; 0:03|Two clocks.|к «clocks»|3|act3_scale|BED
+4:35|документ|0:00 OCC NR 2012-173: separate cease and desist order for enterprise-wide compliance program; 0:02 маркер; HUD: OCC NR 2012-173|The OCC issued a separate order for the enterprise-wide compliance program.|к «program»|2|act2_docs|BED
+4:37|документ|0:00 OCC: Gramm-Leach-Bliley Act agreement; 0:02 маркер; HUD: OCC NR 2012-173|And an agreement under the Gramm-Leach-Bliley Act.|к «Act»|2|act2_docs|DUCK
+4:39|type|0:00 `THE PAPERWORK OUTLIVED THE CASE.` инверсия 1 кадр|The paperwork outlived the case.|—|2|act3_4_verdict|BED
+4:41|график|0:00 три документа: DPA / OCC order / GLBA agreement; 0:03|Three documents. One bank.|к «bank»|2|act3_scale|BED
+4:43|type|0:00 `THE DEFENDANTS: TWO ENTITIES.` инверсия 1 кадр; HUD: DPA|The defendants: two entities.|—|2|act2_3_universal|DUCK

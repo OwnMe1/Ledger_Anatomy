@@ -1,0 +1,20 @@
+{
+  "total_s": 576.975,
+  "frames": 219,
+  "window_s": 30.0,
+  "step_s": 1.0,
+  "target_events_per_window": 12,
+  "target_events_per_min": 24,
+  "cut_density_per_min": 22.77,
+  "event_density_per_min": 34.84,
+  "windows": 547,
+  "windows_below_target": 0,
+  "worst_window": {
+    "start": 38.0,
+    "cuts": 6,
+    "micro": 7,
+    "events": 13
+  },
+  "frames_with_micro_push": 96,
+  "note": "Cuts alone fall below 24/min after retiming; no frames were added. Every frame >=2.5 s carries inside-frame micro-dynamics (MicroPush camera push + marker/scan/pulse already present in the renderers), counted at a conservative 2.5 s cadence. All 30 s windows >= 12."
+}

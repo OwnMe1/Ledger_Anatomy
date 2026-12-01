@@ -7,6 +7,48 @@ const appear = 15;
 
 const invertIf = (frame: number) => frame === appear;
 
+const SourceHud: React.FC<{ source?: string; inverted?: boolean }> = ({ source, inverted }) => {
+  if (!source) return null;
+  return (
+    <div
+      style={{
+        position: 'absolute',
+        left: 64,
+        bottom: 46,
+        display: 'flex',
+        alignItems: 'center',
+        gap: 10,
+        fontFamily: MONO,
+        fontSize: 12,
+        letterSpacing: '0.16em',
+        color: inverted ? C.black : C.cyan,
+        border: `1px solid ${inverted ? C.black : C.cyan}`,
+        padding: '6px 12px',
+        background: inverted ? 'rgba(248,250,252,0)' : 'rgba(0,0,0,0.6)',
+      }}
+    >
+      <span style={{ opacity: 0.6 }}>SOURCE</span>
+      <span>{source}</span>
+    </div>
+  );
+};
+
+const VerdictLabel: React.FC<{ inverted?: boolean }> = ({ inverted }) => (
+  <div
+    style={{
+      position: 'absolute',
+      top: 50,
+      right: 64,
+      fontFamily: MONO,
+      fontSize: 11,
+      letterSpacing: '0.28em',
+      color: inverted ? C.black : 'rgba(248,250,252,0.55)',
+    }}
+  >
+    VERDICT CARD / SILENT
+  </div>
+);
+
 export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
   const frame = useCurrentFrame();
   const inverted = invertIf(frame);
@@ -39,7 +81,14 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
               {i === 0 ? <br /> : null}
             </React.Fragment>
           ))}
+          {spec.sub ? (
+            <div style={{ fontFamily: MONO, fontSize: 34, letterSpacing: '0.24em', color: inverted ? C.black : C.cyan, marginTop: 34 }}>
+              {spec.sub}
+            </div>
+          ) : null}
         </div>
+        <VerdictLabel inverted={inverted} />
+        <SourceHud source={spec.source} inverted={inverted} />
       </AbsoluteFill>
     );
   }
@@ -74,6 +123,8 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
             {spec.sub}
           </div>
         </div>
+        <VerdictLabel inverted={inverted} />
+        <SourceHud source={spec.source} inverted={inverted} />
       </AbsoluteFill>
     );
   }
@@ -101,9 +152,11 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
             />
           </div>
           <div style={{ marginTop: 36, fontFamily: MONO, fontSize: 12, letterSpacing: '0.16em', color: 'rgba(10,10,15,0.6)' }}>
-            CASE NO. 1:25-ap-01052-MB / 1:24-bk-10646-MB
+            SOURCE / {spec.source}
           </div>
         </div>
+        <VerdictLabel />
+        <SourceHud source={spec.source} />
       </AbsoluteFill>
     );
   }
@@ -138,6 +191,8 @@ export const CardFrame: React.FC<{ spec: CardSpec }> = ({ spec }) => {
           );
         })}
       </div>
+      <VerdictLabel />
+      <SourceHud source={spec.source} />
     </AbsoluteFill>
   );
 };

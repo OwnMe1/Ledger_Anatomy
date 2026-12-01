@@ -79,8 +79,8 @@ def main():
         lines.append(f"    terms: {', '.join(hits)}")
     lines.append("")
     lines.append("Notes: non-blocking report. Manual review required. "
-                 "All accusations in this release are attributed to CFPB, the "
-                 "Chapter 11 Trustee, Yotta's complaint, or Evolve's defense filing.")
+                 "This lexical scan only flags un-attributed forbidden terms; "
+                 "attribution and HUD sources are checked by the build's visual gate.")
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
