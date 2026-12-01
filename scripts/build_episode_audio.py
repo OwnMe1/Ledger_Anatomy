@@ -371,7 +371,9 @@ def build_voice_bus(frames: list[dict], out_dir: Path, n_total: int):
     return voice_bus, rows
 
 
-def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir, voice_peak_db=None):
+def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir,
+                    voice_peak_db=None, voice_bus=None, music_target_lufs=None, duck_db=0.0,
+                    duck_release_s=0.15, duck_threshold_db=-35.0):
     id_to_file = {
         e["id"]: e["file"]
         for e in catalog.get("entries", [])
@@ -415,29 +417,72 @@ def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir,
         env[a:b] = 0.0
     env = smooth(env, max(1, int(0.02 * SR)))
     bed *= env[:, None]
+
+    mode = "static_peak"
+    range_db = None
+    target_peak_db = None
+    pre_lufs = None
     if np.any(bed):
-        # Tracks are already LUFS-matched to TARGET_BGM_LUFS. Set ONE static
-        # music level below the voice (concept §8: 18-20 dB under speech),
-        # clamped to routing.constraints.music_level_static_db_peak.
-        rng = ((routing.get("constraints") or {}).get("music_level_static_db_peak") or [-28, -22])
-        lo, hi = float(rng[0]), float(rng[1])
-        target_peak_db = hi
-        if voice_peak_db is not None and np.isfinite(voice_peak_db):
-            target_peak_db = min(max(voice_peak_db - 19.0, lo), hi)
-        peak = float(np.max(np.abs(bed))) if bed.size else 0.0
-        if peak > 0:
-            bed = bed * ((10.0 ** (target_peak_db / 20.0)) / peak)
-        (out_dir / "music_level.json").write_text(json.dumps({
-            "voice_peak_db": voice_peak_db,
-            "target_music_peak_db": round(target_peak_db, 3),
-            "range_db": [lo, hi],
-            "relative_db": round(target_peak_db - voice_peak_db, 3) if voice_peak_db is not None else None,
-        }, indent=2) + "\n")
+        if music_target_lufs is not None:
+            mode = "target_lufs"
+            pre = out_dir / "music_bed_preduck.wav"
+            write_wav(pre, bed)
+            measured = measure_lufs(pre)
+            pre_lufs = float(measured) if np.isfinite(measured) else None
+            if pre_lufs is not None:
+                bed = bed * (10.0 ** ((float(music_target_lufs) - pre_lufs) / 20.0))
+            pre.unlink(missing_ok=True)
+        else:
+            rng = ((routing.get("constraints") or {}).get("music_level_static_db_peak") or [-28, -22])
+            lo, hi = float(rng[0]), float(rng[1])
+            range_db = [lo, hi]
+            target_peak_db = hi
+            if voice_peak_db is not None and np.isfinite(voice_peak_db):
+                target_peak_db = min(max(voice_peak_db - 19.0, lo), hi)
+            peak = float(np.max(np.abs(bed))) if bed.size else 0.0
+            if peak > 0:
+                bed = bed * ((10.0 ** (target_peak_db / 20.0)) / peak)
+
+    duck_stats = None
+    if duck_db and float(duck_db) > 0 and voice_bus is not None and np.any(bed):
+        v = np.abs(voice_bus if voice_bus.ndim == 1 else voice_bus.mean(axis=1)).astype(np.float32)
+        envv = smooth(v, max(1, int(0.02 * SR)))
+        ref = float(np.percentile(envv, 99)) or 1.0
+        thr = ref * (10.0 ** (float(duck_threshold_db) / 20.0))
+        act = np.clip((envv - thr) / (0.10 * ref - thr + 1e-9), 0.0, 1.0)
+        act = smooth(act, max(1, int(float(duck_release_s) * SR)))
+        gain = 10.0 ** (-float(duck_db) * act / 20.0)
+        bed = bed * gain[:, None]
+        duck_stats = {
+            "duck_db": float(duck_db),
+            "max_reduction_db": round(float(duck_db) * float(act.max()), 3),
+            "active_ratio": round(float(np.mean(act > 0.5)), 3),
+            "paused_ratio": round(float(np.mean(act < 0.1)), 3),
+            "release_ms": round(float(duck_release_s) * 1000, 1),
+            "threshold_db": float(duck_threshold_db),
+        }
+
     write_wav(out_dir / "music_bed.wav", bed)
+    final_measured = measure_lufs(out_dir / "music_bed.wav") if np.any(bed) else float("nan")
+    final_lufs = float(final_measured) if np.isfinite(final_measured) else None
+    peak = float(np.max(np.abs(bed))) if bed.size else 0.0
+    (out_dir / "music_level.json").write_text(json.dumps({
+        "mode": mode,
+        "target_lufs": music_target_lufs,
+        "measured_lufs_preduck": pre_lufs,
+        "measured_lufs_final": final_lufs,
+        "target_music_peak_db": target_peak_db,
+        "range_db": range_db,
+        "voice_peak_db": voice_peak_db,
+        "music_peak_db": round(20.0 * np.log10(peak), 3) if peak > 0 else None,
+        "relative_peak_db": round(20.0 * np.log10(peak) - voice_peak_db, 3)
+        if peak > 0 and voice_peak_db is not None else None,
+        "duck": duck_stats,
+    }, indent=2) + "\n")
     return bed
 
 
-def build_sfx_bus(frames, routing, n_total, out_dir):
+def build_sfx_bus(frames, routing, n_total, out_dir, visual=None):
     allowed = set(routing.get("sfx_allowed") or [])
     transient = [k for k in (routing.get("sfx_transient") or []) if k in allowed]
     ambient = set(routing.get("sfx_ambient") or [])
@@ -468,6 +513,8 @@ def build_sfx_bus(frames, routing, n_total, out_dir):
         bus += hum * (10 ** (-34.0 / 20.0)) / peak
 
     fallback = "sub_thud" if "sub_thud" in transient else (transient[0] if transient else None)
+    vmap = {f["id"]: f for f in ((visual or {}).get("frames") or [])}
+    events = 0
     for f in frames:
         a = float(f["from"])
         typ = str(f.get("type") or "")
@@ -476,14 +523,34 @@ def build_sfx_bus(frames, routing, n_total, out_dir):
             kind = fallback
         if kind is None:
             continue
-        times = be.content_event_times(f)
-        if not times and typ in ("card", "вердикт-карточка"):
-            times = [0.0]
-        gain = -5.0 if typ in ("card", "вердикт-карточка") else -16.0
+        vf = vmap.get(f.get("id"))
+        if vf is not None:
+            vtype = str(vf.get("type") or "")
+            if vtype == "doc":
+                stages = (vf.get("doc") or {}).get("stages") or []
+                times = [float(st["at"]) for st in stages] if stages else [0.0]
+            elif vtype == "type":
+                lines = (vf.get("typeSpec") or {}).get("lines") or []
+                times = [0.0] if any(str(x).strip() for x in lines) else []
+            else:  # card, graph, artifact, live
+                times = [0.0]
+        else:
+            times = be.content_event_times(f)
         for t in times:
-            place(kind, a + float(t), gain)
+            place(kind, a + float(t), -13.0)
+            events += 1
 
+    cap_db = float((routing.get("constraints") or {}).get("sfx_level_static_db_peak", -13.0))
+    peak_before = float(np.max(np.abs(bus))) if bus.size else 0.0
+    if peak_before > 0:
+        bus *= (10.0 ** (cap_db / 20.0)) / peak_before
     write_wav(out_dir / "sfx_bus.wav", bus)
+    (out_dir / "sfx_level.json").write_text(json.dumps({
+        "target_peak_db": cap_db,
+        "peak_before_db": round(20.0 * np.log10(peak_before), 3) if peak_before > 0 else None,
+        "events": events,
+        "visual_only": bool(vmap),
+    }, indent=2) + "\n")
     return bus
 
 
@@ -522,6 +589,12 @@ def main() -> int:
     ap.add_argument("--out", default=str(ROOT / "out" / "episode"))
     ap.add_argument("--output", default=None,
                     help="final mix path (default: public/audio/episode_final.wav)")
+    ap.add_argument("--music-target-lufs", type=float, default=None,
+                    help="override static music peak with target bed LUFS (smoke experiment)")
+    ap.add_argument("--music-duck-db", type=float, default=None,
+                    help="override routing music_level.sidechain_db (0 disables)")
+    ap.add_argument("--visual-data", default=str(ROOT / "src" / "forensic" / "episode" / "hsbc_v32.json"),
+                    help="built visual data for SFX placement (doc stages, type/card appearances)")
     ap.add_argument("--dry-run", action="store_true",
                     help="load + validate routing/episode and print the plan, no audio")
     args = ap.parse_args()
@@ -531,6 +604,11 @@ def main() -> int:
 
     routing = load_json(Path(args.routing))
     validate_routing(routing)
+    music_cfg = routing.get("music_level") or {}
+    music_target = args.music_target_lufs if args.music_target_lufs is not None else music_cfg.get("target_lufs")
+    music_duck = args.music_duck_db if args.music_duck_db is not None else float(music_cfg.get("sidechain_db") or 0.0)
+    duck_release = float(music_cfg.get("sidechain_release_ms", 150)) / 1000.0
+    duck_threshold = float(music_cfg.get("sidechain_threshold_db", -35.0))
     try:
         ep = bj.load_brief(Path(args.episode))
     except bj.BriefFormatError as exc:
@@ -570,8 +648,12 @@ def main() -> int:
 
     voice_bus, voice_rows = build_voice_bus(frames, out_dir, n_total)
     voice_peak_db = 20.0 * np.log10(max(1e-9, float(np.max(np.abs(voice_bus)))))
-    bed = build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir, voice_peak_db)
-    sfx_bus = build_sfx_bus(frames, routing, n_total, out_dir)
+    bed = build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir,
+                          voice_peak_db=voice_peak_db, voice_bus=voice_bus,
+                          music_target_lufs=music_target, duck_db=music_duck,
+                          duck_release_s=duck_release, duck_threshold_db=duck_threshold)
+    visual = json.loads(Path(args.visual_data).read_text()) if Path(args.visual_data).exists() else None
+    sfx_bus = build_sfx_bus(frames, routing, n_total, out_dir, visual)
     final_path = Path(args.output) if args.output else (ROOT / "public" / "audio" / "episode_final.wav")
     final, measured, gain_db, target_lufs, true_peak = mix_and_master(
         voice_bus, bed, sfx_bus, routing, out_dir, final_path
@@ -586,6 +668,8 @@ def main() -> int:
         "gain_db": round(float(gain_db), 3),
         "target_lufs": target_lufs,
         "target_tp": true_peak,
+        "music_target_lufs": music_target,
+        "music_duck_db": music_duck,
         "voices": voice_rows,
         "music_markers": {
             m: sum(1 for p in plan if p["marker"] == m) for m in ("BED", "DUCK", "SILENT")

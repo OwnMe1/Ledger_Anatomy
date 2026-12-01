@@ -5,7 +5,7 @@ Checks:
   1. schema_version == "v3.2"
   2. release_islands empty or absent
   3. music_markers.SILENT.max_duration_sec <= 1.5
-  4. music_markers.DUCK is an arrangement change, not volume ducking
+  4. music_markers.DUCK is an arrangement change; a light music_level sidechain is allowed by owner override
   5. every track in roles_to_tracks exists in catalog.json
   6. every sfx_allowed is a preset in synth_bed.py KINDS
   7. sfx_allowed does not intersect sfx_forbidden
@@ -18,6 +18,7 @@ Checks:
  13. word_sync: tolerance < escalation threshold
  14. verdict_card: screen time inside max_screen_time_sec (cards are exempt from
      SILENT.max_duration_sec), voice pause, SILENT music
+ 15. music_level: bed target -34..-36 LUFS, sidechain 0..3 dB; sfx peak -30..-6 dBFS
 Exit code 1 on any violation.
 """
 from __future__ import annotations
@@ -121,6 +122,24 @@ def main() -> int:
         errors.append(f"music_markers.DUCK.role {duck['role']!r} is not in roles_to_tracks")
     if duck.get("track") and duck["track"] not in bgm_ids:
         errors.append(f"music_markers.DUCK.track {duck['track']!r} is not a bgm id")
+
+    music_level = routing.get("music_level") or {}
+    if music_level:
+        tl = music_level.get("target_lufs")
+        if not isinstance(tl, (int, float)) or not (-36.0 <= float(tl) <= -34.0):
+            errors.append("music_level.target_lufs must be between -36 and -34 LUFS")
+        sd = music_level.get("sidechain_db")
+        if not isinstance(sd, (int, float)) or not (0.0 <= float(sd) <= 3.0):
+            errors.append("music_level.sidechain_db must be 0..3 dB")
+        rm = music_level.get("sidechain_release_ms")
+        if not isinstance(rm, (int, float)) or not (0 <= float(rm) <= 500):
+            errors.append("music_level.sidechain_release_ms must be 0..500 ms")
+    nvd = (routing.get("constraints") or {}).get("no_volume_ducking")
+    if nvd is True and float(music_level.get("sidechain_db") or 0.0) > 0:
+        errors.append("no_volume_ducking=true conflicts with music_level.sidechain_db")
+    sfx_peak = (routing.get("constraints") or {}).get("sfx_level_static_db_peak")
+    if sfx_peak is not None and (not isinstance(sfx_peak, (int, float)) or not (-30.0 <= float(sfx_peak) <= -6.0)):
+        errors.append("sfx_level_static_db_peak must be between -30 and -6 dBFS")
 
     roles = routing.get("roles_to_tracks") or {}
     for role, tracks in roles.items():

@@ -275,7 +275,8 @@ WORD-LEVEL SYNC:
   scope channel_level): master, music_markers, roles_to_tracks,
   role_scope, poles_restrictions/poles_policy, sfx_allowed,
   sfx_transient/sfx_ambient, sfx_forbidden, density,
-  evidence_ladder, word_sync, verdict_card, release_islands: [].
+  evidence_ladder, word_sync, verdict_card, music_level,
+  sfx_level_static_db_peak, release_islands: [].
 • Перед сборкой: ~/kokoro/venv/bin/python
   scripts/validate_audio_routing.py — должно быть OK; затем
   scripts/validate_brief.py --episode <brief.json> — status pass.
@@ -295,10 +296,11 @@ WORD-LEVEL SYNC:
   только Крах/Кража/Монополия; bgm_07 (act1_2_uplift) — только
   Взлёт/Объяснялка. Нарушение — эскалация до сборки.
 • DUCK — смена аранжировки/трека на более разреженный, НЕ
-  понижение громкости. Динамический дакинг отменён. Музыка под
-  непрерывной речью — статический уровень −28…−22 dB peak;
-  все треки до сведения выравниваются между собой по LUFS.
-  RMS-перенормализация всего bed запрещена; единый уровень — по routing.
+  понижение громкости. Базовый уровень — статический. Owner override:
+  music_level.sidechain_db 2–3 dB на речи; музыка возвращается в
+  паузах; DUCK — всё ещё аранжировка, не громкость. Owner target:
+  bed −34…−36 LUFS, пик музыки 13–15 dB ниже голоса. Все треки
+  LUFS-matched; RMS-перенормализация всего bed запрещена.
 • SILENT >1.5 s разрешён только вердикт-карточке
   (card.kind=verdict); вакуум ≤1.5 s перед финальной карточкой
   разрешён. Экранное время карточки 0.5–5 s для озвученных
@@ -309,8 +311,10 @@ WORD-LEVEL SYNC:
   визуальным событием (концепция §3).
 • SFX — только из sfx_allowed, синтез scripts/synth_bed.py.
   Внешние SFX запрещены. Транзиентные (sub_thud, hdd_click,
-  relay_click, marker_noise, paper_noise) — на каждое контентное
-  событие. Амбиентные (electrical_hum, pressure_rise) — фон,
+  relay_click, marker_noise, paper_noise) — на каждое РЕАЛЬНОЕ
+  визуальное событие (doc stage, type/card appearance, graph start,
+  artifact/live), не на паузах/инверсиях/HUD-only; пик −13 dBFS
+  (routing). Амбиентные (electrical_hum, pressure_rise) — фон,
   не per-event. Кэш синтеза по типу SFX, не по кадру.
 • Мастер: master.lufs / master.true_peak; LUFS — ffmpeg ebur128.
 • Локально допустим аудио-смоук ≤30 s; полный рендер — CI.

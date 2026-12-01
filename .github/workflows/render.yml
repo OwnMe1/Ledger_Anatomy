@@ -71,5 +71,6 @@ jobs:
             public/audio/hsbc_episode_final.wav
             out/episode/audio_report.json
             out/episode/music_level.json
+            out/episode/sfx_level.json
             reports/hsbc-sinaloa/**
           if-no-files-found: error
