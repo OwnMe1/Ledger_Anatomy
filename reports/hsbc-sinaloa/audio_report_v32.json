@@ -7,7 +7,7 @@
   "gain_db": 0.3,
   "target_lufs": -15.5,
   "target_tp": -1.4,
-  "music_target_lufs": -34.5,
+  "music_target_lufs": -32.5,
   "music_duck_db": 2.5,
   "voices": [
     {

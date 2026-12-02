@@ -301,6 +301,8 @@ WORD-LEVEL SYNC:
   паузах; DUCK — всё ещё аранжировка, не громкость. Owner target:
   bed −34…−36 LUFS, пик музыки 13–15 dB ниже голоса. Все треки
   LUFS-matched; RMS-перенормализация всего bed запрещена.
+• BGM: `loop_start`/`loop_end` из catalog отсекают тихие интро/аутро;
+  bed идёт непрерывным курсором, рестарт с 0 на каждом сегменте запрещён.
 • SILENT >1.5 s разрешён только вердикт-карточке
   (card.kind=verdict); вакуум ≤1.5 s перед финальной карточкой
   разрешён. Экранное время карточки 0.5–5 s для озвученных
@@ -313,7 +315,7 @@ WORD-LEVEL SYNC:
   Внешние SFX запрещены. Транзиентные (sub_thud, hdd_click,
   relay_click, marker_noise, paper_noise) — на каждое РЕАЛЬНОЕ
   визуальное событие (doc stage, type/card appearance, graph start,
-  artifact/live), не на паузах/инверсиях/HUD-only; пик −13 dBFS
+  artifact/live), не на паузах/инверсиях/HUD-only; пик −28 dBFS
   (routing). Амбиентные (electrical_hum, pressure_rise) — фон,
   не per-event. Кэш синтеза по типу SFX, не по кадру.
 • Мастер: master.lufs / master.true_peak; LUFS — ffmpeg ebur128.
@@ -372,6 +374,9 @@ WORD-LEVEL SYNC:
   В `event` меньше 3 контентных событий — warning.
 • Type — полноэкранная строка; дробление на 0.3–0.5 s биты не
   додумывать, если сценарист их не разметил (owner override пилота).
+• Появление кадра (FrameEntrance): doc — 4-кадровый scan-reveal;
+  graph/artifact/live — 3-кадровый pop; type/card — собственный вход.
+  Кроссфейды/вайпы запрещены.
 • Резкое утверждение на документе: читаемый кроп обязателен; нет
   читаемого кропа — блок. HUD (agency + case_number) — оверлей
   поверх всей лестницы, НЕ отдельный кадр.

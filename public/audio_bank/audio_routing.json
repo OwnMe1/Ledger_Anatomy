@@ -169,15 +169,15 @@
       -22
     ],
     "sidechain_allowed": true,
-    "sfx_level_static_db_peak": -13.0,
+    "sfx_level_static_db_peak": -28.0,
     "sfx_visual_only": true
   },
   "notes": "v3.2: метрика плотности — контентные события (40–60/мин, <30 блок), эффекты не считаются. role — на макро-блок (block_id), не на кадр. SFX: transient per-event, ambient — фон; SFX ставится только на реальные визуальные события, пик -13 dBFS. pillar обязателен для poles_restrictions. SILENT max 1.5 s вне карточек; экранное время вердикт-карточки 0.5–5 s (owner override). DUCK меняет трек/аранжировку, не громкость. Owner override: music_level sidechain 2.5 dB, bed -34.5 LUFS.",
   "music_level": {
-    "target_lufs": -34.5,
+    "target_lufs": -32.5,
     "sidechain_db": 2.5,
     "sidechain_release_ms": 150,
     "sidechain_threshold_db": -35,
-    "note": "owner override: light sidechain 2.5 dB during speech; DUCK remains arrangement change; base bed -34.5 LUFS"
+    "note": "owner override: pre-duck target -32.5; after 2.5 dB sidechain final bed ~-34..-36; DUCK remains arrangement change"
   }
 }

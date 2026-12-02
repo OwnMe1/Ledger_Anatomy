@@ -126,8 +126,8 @@ def main() -> int:
     music_level = routing.get("music_level") or {}
     if music_level:
         tl = music_level.get("target_lufs")
-        if not isinstance(tl, (int, float)) or not (-36.0 <= float(tl) <= -34.0):
-            errors.append("music_level.target_lufs must be between -36 and -34 LUFS")
+        if not isinstance(tl, (int, float)) or not (-36.0 <= float(tl) <= -31.0):
+            errors.append("music_level.target_lufs (pre-duck) must be between -36 and -31 LUFS")
         sd = music_level.get("sidechain_db")
         if not isinstance(sd, (int, float)) or not (0.0 <= float(sd) <= 3.0):
             errors.append("music_level.sidechain_db must be 0..3 dB")

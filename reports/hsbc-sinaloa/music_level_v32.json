@@ -1,13 +1,13 @@
 {
   "mode": "target_lufs",
-  "target_lufs": -34.5,
-  "measured_lufs_preduck": -27.5,
-  "measured_lufs_final": -36.1,
+  "target_lufs": -32.5,
+  "measured_lufs_preduck": -22.2,
+  "measured_lufs_final": -34.2,
   "target_music_peak_db": null,
   "range_db": null,
   "voice_peak_db": -2.8533497262283936,
-  "music_peak_db": -15.861,
-  "relative_peak_db": -13.007,
+  "music_peak_db": -17.773,
+  "relative_peak_db": -14.919,
   "duck": {
     "duck_db": 2.5,
     "max_reduction_db": 2.5,

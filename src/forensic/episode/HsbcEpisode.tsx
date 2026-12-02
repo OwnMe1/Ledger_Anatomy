@@ -8,6 +8,7 @@ import { ArtifactFrame } from './ArtifactFrame';
 import { CardFrame } from './Cards';
 import { DocFrame } from './PageDoc';
 import { StagedDocFrame } from './StagedDocFrame';
+import { FrameEntrance } from './FrameEntrance';
 import { HsbcGraph } from './HsbcGraph';
 import { TextDocFrame } from './TextDocFrame';
 import { TypeFrame } from './TypeFrame';
@@ -165,13 +166,15 @@ export const HsbcEpisode: React.FC = () => {
         const duration = Math.max(1, Math.round((frame.to - frame.from) * data.fps));
         return (
           <Sequence key={frame.id} from={from} durationInFrames={duration} name={frame.id}>
-            {duration >= Math.round(data.fps * 2.5) ? (
-              <MicroPush duration={duration}>
+            <FrameEntrance frame={frame}>
+              {duration >= Math.round(data.fps * 2.5) ? (
+                <MicroPush duration={duration}>
+                  <FrameView frame={frame} />
+                </MicroPush>
+              ) : (
                 <FrameView frame={frame} />
-              </MicroPush>
-            ) : (
-              <FrameView frame={frame} />
-            )}
+              )}
+            </FrameEntrance>
           </Sequence>
         );
       })}

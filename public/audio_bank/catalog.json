@@ -306,10 +306,16 @@
       "duration": 271.385,
       "character": "Плотный современный бит с четким снейром для удержания внимания в Акте 1.",
       "role": "act1_hook",
-      "poles": ["CRAH", "KRAZHA", "MONOPOLIYA"],
+      "poles": [
+        "CRAH",
+        "KRAZHA",
+        "MONOPOLIYA"
+      ],
       "notes": "Утвержден. Хук и стартовый метроном для КРАХ/КРАЖА/МОНОПОЛИЯ.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 0.0,
+      "loop_end": 260.0
     },
     {
       "id": "bgm_03",
@@ -330,10 +336,14 @@
       "duration": 139.326,
       "character": "Легкий, увлекательный инфотейнмент-грув с четкими транзиентами, не перебивает голос.",
       "role": "act2_3_universal",
-      "poles": ["ALL"],
+      "poles": [
+        "ALL"
+      ],
       "notes": "Универсальный бэд для Акта 2-3 во всех столпах.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 0.0,
+      "loop_end": 110.0
     },
     {
       "id": "bgm_04",
@@ -355,10 +365,14 @@
       "duration": 202.703,
       "character": "Технологичный, воздушный электронный грув для визуализации масштабных систем и графиков.",
       "role": "act3_scale",
-      "poles": ["ALL"],
+      "poles": [
+        "ALL"
+      ],
       "notes": "Ставить в Акт 3 на блоки с графиками и архитектурой систем.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 0.0,
+      "loop_end": 190.0
     },
     {
       "id": "bgm_07",
@@ -380,7 +394,10 @@
       "duration": 186.0,
       "character": "Бодрый, позитивный инфотейнмент-бит с четкими перкуссионными щелчками.",
       "role": "act1_2_uplift",
-      "poles": ["VZLYOT", "OBYASNYALKA"],
+      "poles": [
+        "VZLYOT",
+        "OBYASNYALKA"
+      ],
       "notes": "Только ВЗЛЁТ и ОБЪЯСНЯЛКА. Не использовать в КРАХ/КРАЖА.",
       "source_of_metadata": "gemini_brief_2026-12-01",
       "status": "ok"
@@ -408,10 +425,14 @@
       "duration": 182.857,
       "character": "Упругий минималистичный электронный пульс с ровной сеткой.",
       "role": "act2_docs",
-      "poles": ["ALL"],
+      "poles": [
+        "ALL"
+      ],
       "notes": "BPM вне диапазона (161.5 IBI / 103.4 tempogram). Требует решения владельца: atempo или монтаж по фактической сетке.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 50.0,
+      "loop_end": 160.0
     },
     {
       "id": "bgm_05",
@@ -436,10 +457,14 @@
       "duration": 186.703,
       "character": "Собранный, инженерный ритмический каркас с четким киком и хэтом для финального разбора.",
       "role": "act3_4_verdict",
-      "poles": ["ALL"],
+      "poles": [
+        "ALL"
+      ],
       "notes": "BPM 103.4, ниже 110 на 6.6. atempo ×1.064 или монтаж по фактической сетке.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 0.0,
+      "loop_end": 180.0
     },
     {
       "id": "bgm_06",
@@ -464,10 +489,14 @@
       "duration": 175.556,
       "character": "Чистый современный электронный пульс для смены регистра во второй половине выпуска.",
       "role": "rotation",
-      "poles": ["ALL"],
+      "poles": [
+        "ALL"
+      ],
       "notes": "BPM 143.6, выше 130 на 13.6. atempo ×0.905 или монтаж по фактической сетке.",
       "source_of_metadata": "gemini_brief_2026-12-01",
-      "status": "ok"
+      "status": "ok",
+      "loop_start": 100.0,
+      "loop_end": 170.0
     }
   ],
   "version": "v2"

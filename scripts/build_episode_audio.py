@@ -374,22 +374,28 @@ def build_voice_bus(frames: list[dict], out_dir: Path, n_total: int):
 def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir,
                     voice_peak_db=None, voice_bus=None, music_target_lufs=None, duck_db=0.0,
                     duck_release_s=0.15, duck_threshold_db=-35.0):
-    id_to_file = {
-        e["id"]: e["file"]
+    id_to_entry = {
+        e["id"]: e
         for e in catalog.get("entries", [])
         if str(e.get("id", "")).startswith("bgm") and e.get("file")
     }
     tracks = {}
     for tid in {p["track"] for p in plan}:
-        rel = id_to_file.get(tid)
-        if not rel:
+        entry = id_to_entry.get(tid)
+        if not entry:
             raise RuntimeError(f"bgm {tid} not found in catalog.json")
-        cleaned = clean_bgm(tid, rel, clean_dir)
+        cleaned = clean_bgm(tid, entry["file"], clean_dir)
         track = load_wav(cleaned)
+        dur = len(track) / SR
+        ls = float(entry.get("loop_start") if entry.get("loop_start") is not None else 0.0)
+        le = float(entry.get("loop_end") if entry.get("loop_end") is not None else dur)
+        i0 = max(0, int(round(ls * SR)))
+        i1 = min(len(track), int(round(le * SR)))
+        loop = track[i0:i1] if i1 > i0 else track
         lufs = measure_lufs(cleaned)
         if np.isfinite(lufs):
-            track = track * (10.0 ** ((TARGET_BGM_LUFS - lufs) / 20.0))
-        tracks[tid] = track.astype(np.float32)
+            loop = loop * (10.0 ** ((TARGET_BGM_LUFS - lufs) / 20.0))
+        tracks[tid] = loop.astype(np.float32)
 
     bed = np.zeros((n_total, 2), dtype=np.float32)
     i = 0
@@ -401,7 +407,9 @@ def build_music_bed(frames, plan, routing, catalog, n_total, clean_dir, out_dir,
         end = plan[j]["to"]
         n_seg = int(round((end - start) * SR))
         if n_seg > 0:
-            part = fade(tile_to(tracks[plan[i]["track"]], n_seg), 0.05, 0.05)
+            src = tracks[plan[i]["track"]]
+            offset = int(round(start * SR)) % len(src) if len(src) else 0
+            part = fade(tile_to(src, n_seg, offset), 0.05, 0.05)
             k = int(round(start * SR))
             m = min(len(part), n_total - k)
             if m > 0:
