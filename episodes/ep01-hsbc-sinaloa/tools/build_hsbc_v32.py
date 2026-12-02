@@ -1,0 +1,1 @@
+../../../scripts/build_hsbc_v32.py

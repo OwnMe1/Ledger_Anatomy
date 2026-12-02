@@ -1,0 +1,231 @@
+{
+  "episode": 1,
+  "case_slug": "hsbc-sinaloa",
+  "title": "HSBC and the Sinaloa Cartel: how a global bank became a laundry",
+  "render_duration_sec": 619.625,
+  "brief_duration_sec": 619.625,
+  "drift_percent": 0.0,
+  "duration_source": "built audio master + composition; final MP4 artifact not downloaded per request",
+  "chapters": [
+    {
+      "tc": "00:00",
+      "title": "Eight hundred eighty one million",
+      "block_id": "b01",
+      "source_scene": "f001"
+    },
+    {
+      "tc": "00:31",
+      "title": "Puebla and the $1.9 billion penalty",
+      "block_id": "b02",
+      "source_scene": "f009"
+    },
+    {
+      "tc": "01:32",
+      "title": "A pervasively polluted culture",
+      "block_id": "b04",
+      "source_scene": "f025"
+    },
+    {
+      "tc": "02:02",
+      "title": "No recognizable compliance function",
+      "block_id": "b05",
+      "source_scene": "f035"
+    },
+    {
+      "tc": "02:21",
+      "title": "Four counts in the DPA",
+      "block_id": "b08",
+      "source_scene": "f042"
+    },
+    {
+      "tc": "03:28",
+      "title": "Seventeen thousand alerts",
+      "block_id": "b10",
+      "source_scene": "f059"
+    },
+    {
+      "tc": "04:26",
+      "title": "Five years and the fine",
+      "block_id": "b11",
+      "source_scene": "f076"
+    },
+    {
+      "tc": "05:21",
+      "title": "The door and the funnel",
+      "block_id": "b15",
+      "source_scene": "f096"
+    },
+    {
+      "tc": "06:59",
+      "title": "Cooperation, monitor, dismissal",
+      "block_id": "b25",
+      "source_scene": "f136"
+    },
+    {
+      "tc": "08:58",
+      "title": "The order outlived the case",
+      "block_id": "b38",
+      "source_scene": "f201"
+    }
+  ],
+  "chapters_qc": {
+    "first_is_zero": true,
+    "min_3_chapters": true,
+    "all_ge_10s": true,
+    "monotonic": true,
+    "last_before_end_minus_10": true
+  },
+  "sources": [
+    {
+      "agency": "PACER / DOJ",
+      "case_number": "Cr. No. 12-763 (E.D.N.Y.)",
+      "title": "Deferred Prosecution Agreement, United States v. HSBC Bank USA, N.A. and HSBC Holdings plc",
+      "filed_date": "2012-12-11",
+      "url": "https://www.justice.gov/sites/default/files/opa/legacy/2012/12/11/dpa-executed.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "U.S. Senate PSI",
+      "case_number": "PSI Report — July 16, 2012",
+      "title": "U.S. Vulnerabilities to Money Laundering, Drugs, and Terrorist Financing: HSBC Case History",
+      "filed_date": "2012-07-16",
+      "url": "https://www.hsgac.senate.gov/imo/media/doc/PSI%20REPORT-HSBC%20CASE%20HISTORY%20(9.6)2.pdf",
+      "archive_url": "https://web.archive.org/web/20221126134915/https://www.hsgac.senate.gov/imo/media/doc/PSI%20REPORT-HSBC%20CASE%20HISTORY%20(9.6)2.pdf",
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "U.S. Senate PSI",
+      "case_number": "S. Hrg. 112-597",
+      "title": "Exhibits 1-99, July 17 2012 HSBC Hearing",
+      "filed_date": "2012-07-17",
+      "url": "https://www.hsgac.senate.gov/imo/media/doc/EXHIBITS%201-99%20for%20July%2017%202012%20HSBC%20HearingUR7.pdf",
+      "archive_url": "https://web.archive.org/web/20180923230657/https://www.hsgac.senate.gov/imo/media/doc/EXHIBITS%201-99%20for%20July%2017%202012%20HSBC%20HearingUR7.pdf",
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "U.S. Senate PSI press release",
+      "case_number": "PSI — July 16, 2012",
+      "title": "HSBC Exposed U.S. Financial System to Money Laundering, Drug, Terrorist Financing Risks",
+      "filed_date": "2012-07-16",
+      "url": "https://www.hsgac.senate.gov/subcommittees/investigations/rep/hsbc-exposed-u-s-financial-system-to-money-laundering-drug-terrorist-financing-risks/",
+      "archive_url": "http://web.archive.org/web/20260614002917/https://www.hsgac.senate.gov/subcommittees/investigations/rep/hsbc-exposed-u-s-financial-system-to-money-laundering-drug-terrorist-financing-risks/",
+      "document_status": "official_statement",
+      "in_manifest": true
+    },
+    {
+      "agency": "DOJ press release",
+      "case_number": "CRM-1478",
+      "title": "HSBC Holdings plc and HSBC Bank USA N.A. Admit to AML and Sanctions Violations",
+      "filed_date": "2012-12-11",
+      "url": "https://www.justice.gov/opa/pr/hsbc-holdings-plc-and-hsbc-bank-usa-na-admit-anti-money-laundering-and-sanctions-violations",
+      "archive_url": "https://web.archive.org/web/20141023045427/http://www.justice.gov/opa/pr/hsbc-holdings-plc-and-hsbc-bank-usa-na-admit-anti-money-laundering-and-sanctions-violations",
+      "document_status": "official_statement",
+      "in_manifest": true
+    },
+    {
+      "agency": "OCC order",
+      "case_number": "NR 2012-173 / AA-EC-2012-140",
+      "title": "OCC Consent Order — HSBC Bank USA, N.A. (AA-EC-2012-140)",
+      "filed_date": "2012-12-11",
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2012/nr-occ-2012-173a.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "OCC order",
+      "case_number": "NR 2012-173 / AA-EC-12-112",
+      "title": "OCC Consent Order for Assessment of Civil Money Penalty — HSBC Bank USA, N.A. (AA-EC-12-112)",
+      "filed_date": "2012-12-11",
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2012/nr-occ-2012-173b.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "OCC order",
+      "case_number": "NR 2012-173",
+      "title": "OCC related order (NR 2012-173c)",
+      "filed_date": "2012-12-11",
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2012/nr-occ-2012-173c.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "OCC order",
+      "case_number": "NR 2010-121",
+      "title": "OCC Cease and Desist Order — HSBC Bank USA, N.A. (October 6, 2010)",
+      "filed_date": "2010-10-06",
+      "url": "https://www.occ.treas.gov/news-issuances/news-releases/2010/nr-occ-2010-121a.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "FRB order",
+      "case_number": "FRB 20121211b",
+      "title": "Federal Reserve Consent Cease and Desist Order and Civil Money Penalty",
+      "filed_date": "2012-12-11",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/files/enf20121211a1.pdf",
+      "archive_url": null,
+      "document_status": "proven",
+      "in_manifest": true
+    },
+    {
+      "agency": "FRB press release",
+      "case_number": "FRB 2022-09-01",
+      "title": "Federal Reserve Board announces termination of enforcement action with HSBC Holdings plc",
+      "filed_date": "2022-09-01",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20220901a.htm",
+      "archive_url": null,
+      "document_status": "official_statement",
+      "in_manifest": true
+    },
+    {
+      "agency": "SEC EDGAR",
+      "case_number": "Form 6-K (CIK 0001089113)",
+      "title": "HSBC Holdings plc — Form 6-K — 2011 Results",
+      "filed_date": "2012-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/1089113/000119163812000216/hsba201202276k7.htm",
+      "archive_url": "http://web.archive.org/web/20240722093226/https://www.sec.gov/Archives/edgar/data/1089113/000119163812000216/hsba201202276k7.htm",
+      "document_status": "proven",
+      "in_manifest": true
+    }
+  ],
+  "sources_qc": {
+    "all_in_manifest": true,
+    "all_primary": true,
+    "no_dead_links": true,
+    "missing_excluded": [],
+    "verification": {
+      "http_200": [
+        "dpa",
+        "doj_crm1478",
+        "occ_2012_173a",
+        "occ_2012_173b",
+        "occ_2012_173c",
+        "occ_2010_121a",
+        "frb_2012",
+        "frb_2022"
+      ],
+      "http_403_with_archive": [
+        "psi_report",
+        "psi_exhibits",
+        "psi_press",
+        "sec_6k_2011_results"
+      ],
+      "archive_ok": [
+        "psi_report",
+        "psi_exhibits",
+        "psi_press",
+        "sec_6k_2011_results"
+      ]
+    },
+    "notes": "f053 teller-window quote is a frame-level source gap from manifest escalations, not a document URL; excluded from SOURCES."
+  }
+}
